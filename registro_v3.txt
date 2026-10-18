@@ -1,0 +1,112 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Dispositivo: NVIDIA GeForce RTX 4050 Laptop GPU
+nucleo: stage/float32=0.65ms stage2/float32=0.66ms stage/float64=2.42ms stage2/float64=1.42ms -> usa stage2
+autocomprobacion paso por cadena: diferencia tarjeta/procesador 2.2e-16 -> OK
+columnas: dispositivo,cadenas,tol,modo,eleccion,colchon,dictamen,error_medio,error_peor_cadena,evaluaciones_por_cadena,segundos
+Referencia (256 cadenas, 16 cifras, tol 1e-13)...
+residuo de precision 7 cifras: 1.18e-07
+NVIDIA GeForce RTX 4050 Laptop GPU,1,0.001,CPU/f64,CPU/f64,1.00,-,8.255e-06,8.255e-06,1164,0.0278
+NVIDIA GeForce RTX 4050 Laptop GPU,1,0.001,GPU/f64,GPU/f64,1.00,-,8.255e-06,8.255e-06,1164,0.0337
+NVIDIA GeForce RTX 4050 Laptop GPU,1,0.001,GPU/f32,GPU/f32,1.00,-,7.959e-06,7.959e-06,1224,0.0338
+NVIDIA GeForce RTX 4050 Laptop GPU,1,0.001,GPU/f32k,GPU/f32k,1.00,-,7.905e-06,7.905e-06,1212,0.0326
+NVIDIA GeForce RTX 4050 Laptop GPU,1,0.001,PX/v3,GPU/f32,20.00,NO_REVISADO,1.017e-04,1.017e-04,1188,0.0420  | residuo=1.2e-07 elige=GPU/f32 control=EVO colchon=20.00 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-05,CPU/f64,CPU/f64,1.00,-,5.706e-07,5.706e-07,1572,0.0318
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-05,GPU/f64,GPU/f64,1.00,-,5.706e-07,5.706e-07,1572,0.0409
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-05,GPU/f32,GPU/f32,1.00,-,1.173e-07,1.173e-07,1968,0.0522
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-05,GPU/f32k,GPU/f32k,1.00,-,1.019e-07,1.019e-07,1992,0.0492
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-05,PX/v3,GPU/f32k,20.00,NO_REVISADO,1.959e-06,1.959e-06,1740,0.0558  | residuo=1.2e-07 elige=GPU/f32k control=EVO colchon=20.00 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-07,CPU/f64,CPU/f64,1.00,-,1.142e-09,1.142e-09,2688,0.0532
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-07,GPU/f64,GPU/f64,1.00,-,1.142e-09,1.142e-09,2688,0.0705
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-07,GPU/f32,GPU/f32,1.00,-,3.814e-08,3.814e-08,4452,0.1165
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-07,GPU/f32k,GPU/f32k,1.00,-,2.699e-08,2.699e-08,4584,0.1174
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-07,PX/v3,GPU/f64,2.73,NO_REVISADO,2.511e-09,2.511e-09,2328,0.1162  | residuo=1.2e-07 elige=GPU/f64 control=EVO colchon=2.73 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-09,CPU/f64,CPU/f64,1.00,-,1.160e-11,1.160e-11,4332,0.0841
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-09,GPU/f64,GPU/f64,1.00,-,1.160e-11,1.160e-11,4332,0.1128
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-09,GPU/f32,NO_TERMINA,1.00,-,nan,nan,13032,0.3446
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-09,GPU/f32k,NO_TERMINA,1.00,-,nan,nan,13032,0.3309
+NVIDIA GeForce RTX 4050 Laptop GPU,1,1e-09,PX/v3,GPU/f64,23.92,NO_REVISADO,1.906e-10,1.906e-10,2928,0.1491  | residuo=1.2e-07 elige=GPU/f64 control=EVO colchon=23.92 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,64,0.001,CPU/f64,CPU/f64,1.00,-,7.952e-06,1.111e-05,1164,0.4682
+NVIDIA GeForce RTX 4050 Laptop GPU,64,0.001,GPU/f64,GPU/f64,1.00,-,7.952e-06,1.111e-05,1164,0.0469
+NVIDIA GeForce RTX 4050 Laptop GPU,64,0.001,GPU/f32,GPU/f32,1.00,-,7.580e-06,1.030e-05,1224,0.0362
+NVIDIA GeForce RTX 4050 Laptop GPU,64,0.001,GPU/f32k,GPU/f32k,1.00,-,7.672e-06,1.043e-05,1212,0.0424
+NVIDIA GeForce RTX 4050 Laptop GPU,64,0.001,PX/v3,GPU/f32,20.00,NO_REVISADO,1.039e-04,1.537e-04,1176,0.0509  | residuo=1.2e-07 elige=GPU/f32 control=EVO colchon=20.00 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-05,CPU/f64,CPU/f64,1.00,-,2.550e-07,4.225e-07,1620,0.6542
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-05,GPU/f64,GPU/f64,1.00,-,2.550e-07,4.225e-07,1620,0.0863
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-05,GPU/f32,GPU/f32,1.00,-,1.185e-07,1.751e-07,1932,0.0559
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-05,GPU/f32k,GPU/f32k,1.00,-,1.174e-07,1.775e-07,1944,0.0626
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-05,PX/v3,GPU/f32k,20.00,NO_REVISADO,1.994e-06,2.751e-06,1776,0.0805  | residuo=1.2e-07 elige=GPU/f32k control=EVO colchon=20.00 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-07,CPU/f64,CPU/f64,1.00,-,1.203e-09,1.719e-09,2676,1.0742
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-07,GPU/f64,GPU/f64,1.00,-,1.203e-09,1.719e-09,2676,0.0949
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-07,GPU/f32,GPU/f32,1.00,-,2.521e-08,4.053e-08,5640,0.1763
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-07,GPU/f32k,GPU/f32k,1.00,-,2.240e-08,3.521e-08,5604,0.1708
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-07,PX/v3,GPU/f32k,6.58,NO_REVISADO,2.955e-08,5.102e-08,3600,0.1301  | residuo=1.2e-07 elige=GPU/f32k control=EVO colchon=6.58 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-09,CPU/f64,CPU/f64,1.00,-,9.626e-12,1.399e-11,4464,1.7663
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-09,GPU/f64,GPU/f64,1.00,-,9.626e-12,1.399e-11,4464,0.3317
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-09,GPU/f32,NO_TERMINA,1.00,-,nan,nan,13428,0.3664
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-09,GPU/f32k,NO_TERMINA,1.00,-,nan,nan,13428,0.4370
+NVIDIA GeForce RTX 4050 Laptop GPU,64,1e-09,PX/v3,GPU/f64,23.92,NO_REVISADO,2.098e-10,3.032e-10,2904,0.1618  | residuo=1.2e-07 elige=GPU/f64 control=EVO colchon=23.92 paso_por_cadena=False | reviewer omitido: costaria casi lo mismo que la corrida
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,CPU/f64,CPU/f64,1.00,-,8.088e-06,1.149e-05,1164,14.6459
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,GPU/f64,GPU/f64,1.00,-,8.088e-06,1.149e-05,1164,0.6158
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,GPU/f32,GPU/f32,1.00,-,7.550e-06,1.057e-05,1200,0.1082
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,GPU/f32k,GPU/f32k,1.00,-,7.554e-06,1.058e-05,1200,0.1673
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,GPU/f64/pc,GPU/f64/pc,1.00,-,7.917e-06,8.705e-06,1162,7.0343
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,GPU/f32/pc,GPU/f32/pc,1.00,-,8.006e-06,1.616e-05,1236,0.3337
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,0.001,PX/v3,GPU/f32k/pc,20.00,DENTRO,1.712e-04,3.117e-04,1218,4.0434  | residuo=1.2e-07 elige=GPU/f32k control=I colchon=20.00 paso_por_cadena=True | reviewer=1.7e-04 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,CPU/f64,CPU/f64,1.00,-,2.600e-07,4.313e-07,1596,19.9807
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,GPU/f64,GPU/f64,1.00,-,2.600e-07,4.313e-07,1596,0.8750
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,GPU/f32,GPU/f32,1.00,-,1.187e-07,1.814e-07,1920,0.1465
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,GPU/f32k,GPU/f32k,1.00,-,1.186e-07,1.750e-07,1896,0.2041
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,GPU/f64/pc,GPU/f64/pc,1.00,-,3.862e-07,6.608e-07,1568,0.4761
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,GPU/f32/pc,GPU/f32/pc,1.00,-,1.322e-07,2.826e-07,1946,0.2798
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-05,PX/v3,GPU/f32/pc,20.00,DENTRO,2.268e-06,3.499e-06,1744,0.3688  | residuo=1.2e-07 elige=GPU/f32 control=I colchon=20.00 paso_por_cadena=True | reviewer=2.1e-06 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,CPU/f64,CPU/f64,1.00,-,1.245e-09,1.831e-09,2652,32.8582
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,GPU/f64,GPU/f64,1.00,-,1.245e-09,1.831e-09,2652,0.9731
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,GPU/f32,GPU/f32,1.00,-,2.486e-08,4.668e-08,5556,0.3316
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,GPU/f32k,GPU/f32k,1.00,-,2.178e-08,3.532e-08,5568,0.4201
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,GPU/f64/pc,GPU/f64/pc,1.00,-,1.054e-09,1.191e-09,2702,0.7382
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,GPU/f32/pc,GPU/f32/pc,1.00,-,2.683e-08,5.861e-08,4903,0.7803
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-07,PX/v3,GPU/f32k/pc,6.03,DENTRO,3.015e-08,4.865e-08,3751,0.7600  | residuo=1.2e-07 elige=GPU/f32k control=I colchon=6.03 paso_por_cadena=True | reviewer=2.9e-08 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,CPU/f64,CPU/f64,1.00,-,1.026e-11,1.534e-11,4476,55.4357
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,GPU/f64,GPU/f64,1.00,-,1.026e-11,1.534e-11,4476,1.2896
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,GPU/f32,NO_TERMINA,1.00,-,nan,nan,13464,0.7624
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,GPU/f32k,NO_TERMINA,1.00,-,nan,nan,13464,0.8469
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,GPU/f64/pc,GPU/f64/pc,1.00,-,1.043e-11,1.264e-11,4349,1.1489
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,GPU/f32/pc,NO_TERMINA,1.00,-,nan,nan,13464,1.3797
+NVIDIA GeForce RTX 4050 Laptop GPU,1024,1e-09,PX/v3,GPU/f64/pc,20.00,DENTRO,2.152e-10,3.177e-10,3669,1.0725  | residuo=1.2e-07 elige=GPU/f64 control=I colchon=20.00 paso_por_cadena=True | reviewer=2.1e-10 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,0.001,GPU/f64,GPU/f64,1.00,-,8.107e-06,1.152e-05,1164,8.8262
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,0.001,GPU/f32,GPU/f32,1.00,-,7.603e-06,1.060e-05,1200,5.4239
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,0.001,GPU/f32k,GPU/f32k,1.00,-,7.616e-06,1.066e-05,1200,7.4241
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,0.001,GPU/f64/pc,GPU/f64/pc,1.00,-,7.917e-06,8.705e-06,1162,13.1724
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,0.001,GPU/f32/pc,GPU/f32/pc,1.00,-,8.006e-06,1.616e-05,1235,5.9174
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,0.001,PX/v3,GPU/f32/pc,20.00,DENTRO,1.718e-04,3.313e-04,993,6.5536  | residuo=1.2e-07 elige=GPU/f32 control=I colchon=20.00 paso_por_cadena=True | reviewer=1.7e-04 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-05,GPU/f64,GPU/f64,1.00,-,2.506e-07,4.208e-07,1608,11.8818
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-05,GPU/f32,GPU/f32,1.00,-,1.191e-07,1.773e-07,1920,7.6911
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-05,GPU/f32k,GPU/f32k,1.00,-,1.189e-07,1.905e-07,1920,9.9673
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-05,GPU/f64/pc,GPU/f64/pc,1.00,-,3.862e-07,6.608e-07,1568,12.3632
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-05,GPU/f32/pc,GPU/f32/pc,1.00,-,1.322e-07,2.826e-07,1946,8.7387
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-05,PX/v3,GPU/f32k/pc,20.00,DENTRO,2.264e-06,2.846e-06,1415,11.6769  | residuo=1.2e-07 elige=GPU/f32k control=I colchon=20.00 paso_por_cadena=True | reviewer=2.1e-06 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-07,GPU/f64,GPU/f64,1.00,-,1.321e-09,1.941e-09,2640,18.0754
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-07,GPU/f32,GPU/f32,1.00,-,2.437e-08,4.084e-08,5568,19.8301
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-07,GPU/f32k,GPU/f32k,1.00,-,2.188e-08,3.671e-08,5568,23.3462
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-07,GPU/f64/pc,GPU/f64/pc,1.00,-,1.054e-09,1.191e-09,2704,20.0465
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-07,GPU/f32/pc,GPU/f32/pc,1.00,-,2.683e-08,5.861e-08,4907,20.3201
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-07,PX/v3,GPU/f32k/pc,6.03,DENTRO,3.015e-08,4.865e-08,2849,17.6793  | colchon desde memoria | residuo=1.2e-07 elige=GPU/f32k control=I colchon=6.03 paso_por_cadena=True | reviewer=2.9e-08 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-09,GPU/f64,GPU/f64,1.00,-,1.027e-11,1.536e-11,4488,29.8547
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-09,GPU/f32,NO_TERMINA,1.00,-,nan,nan,13500,46.4207
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-09,GPU/f32k,NO_TERMINA,1.00,-,nan,nan,13500,51.7263
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-09,GPU/f64/pc,GPU/f64/pc,1.00,-,1.043e-11,1.264e-11,4350,31.6484
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-09,GPU/f32/pc,NO_TERMINA,1.00,-,nan,nan,13500,51.2926
+NVIDIA GeForce RTX 4050 Laptop GPU,32768,1e-09,PX/v3,GPU/f64/pc,20.00,DENTRO,2.152e-10,3.177e-10,3012,23.9984  | colchon desde memoria | residuo=1.2e-07 elige=GPU/f64 control=I colchon=20.00 paso_por_cadena=True | reviewer=2.1e-10 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,0.001,GPU/f64,GPU/f64,1.00,-,8.110e-06,1.152e-05,1164,37.0683
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,0.001,GPU/f32,GPU/f32,1.00,-,7.602e-06,1.061e-05,1200,23.3046
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,0.001,GPU/f32k,GPU/f32k,1.00,-,7.604e-06,1.061e-05,1200,32.2900
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,0.001,PX/v3,GPU/f32/pc,20.00,DENTRO,1.718e-04,3.313e-04,986,25.9023  | colchon desde memoria | residuo=1.2e-07 elige=GPU/f32 control=I colchon=20.00 paso_por_cadena=True | reviewer=1.7e-04 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-05,GPU/f64,GPU/f64,1.00,-,2.503e-07,4.204e-07,1608,47.4957
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-05,GPU/f32,GPU/f32,1.00,-,1.191e-07,1.844e-07,1920,32.6460
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-05,GPU/f32k,GPU/f32k,1.00,-,1.191e-07,1.794e-07,1920,42.2755
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-05,PX/v3,GPU/f32/pc,20.00,DENTRO,2.268e-06,3.499e-06,1405,32.1603  | colchon desde memoria | residuo=1.2e-07 elige=GPU/f32 control=I colchon=20.00 paso_por_cadena=True | reviewer=2.1e-06 DENTRO cambios=-
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-07,GPU/f64,GPU/f64,1.00,-,1.321e-09,1.940e-09,2642,75.5094
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-07,GPU/f32,GPU/f32,1.00,-,2.484e-08,4.590e-08,5580,80.4551
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-07,GPU/f32k,GPU/f32k,1.00,-,2.192e-08,3.723e-08,5571,96.5576
+NVIDIA GeForce RTX 4050 Laptop GPU,131072,1e-07,PX/v3,GPU/f32/pc,5.23,DENTRO,3.077e-08,5.195e-08,2911,54.9573  | residuo=1.2e-07 elige=GPU/f32 control=I colchon=5.23 paso_por_cadena=True | reviewer=3.0e-08 DENTRO cambios=-
