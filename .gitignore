@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+_to_delete/
+*.npy
+*.zip
+*.dll
+*.lib
+*.pdb
+*.sqlite
+*.sqlite-journal
+llm_prueba/resultados/
+general/monitor_px.csv
+general/biblioteca/libros/
+PARAR.txt

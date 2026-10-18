@@ -1,0 +1,80 @@
+flowchart TB
+  U["Usuario · tolerancia pedida · problema"] --> PX
+
+  subgraph EQ["ECUACIONES (problemas de prueba)"]
+    A["A · cadena FPU golpeada<br/>256 masas, amortiguación 0,6"]
+    B["B · mitad derecha rígida<br/>amortiguación 500"]
+    Cc["C · zona central rígida<br/>amortiguación 2000"]
+    L1["LI-1 · 5 ecuaciones<br/>x1, x2, memoria H1, H2, A"]
+    EX["Soluciones exactas publicadas<br/>(banco de pruebas futuro)"]
+  end
+
+  subgraph PX["PX · CONDUCTOR (patente CA 3,324,737)"]
+    direction TB
+    MED["Medición<br/>residuo de error · residuo de precisión · rigidez (16 eval.)"]
+    SEL["Selector PX v4<br/>contribución × confianza ÷ coste<br/>un cambio a la vez"]
+    REG["Reglas<br/>bloqueo 2 bloques · devolución tras 3 sanos"]
+    CAL["Autocalibración<br/>colchón de tolerancia · control de paso I/PI"]
+    MEM["Memoria entre bloques<br/>paso medio etapas 3–4"]
+    REV["Reviewer LI-X<br/>64 cadenas por otro camino"]
+    DIC{"Dictamen TraceCore<br/>DENTRO · INDETERMINADO · FUERA"}
+    MED --> SEL --> REG --> CAL --> MEM --> REV --> DIC
+    DIC -- FUERA --> Q["Cuarentena<br/>repetir en 16 cifras"]
+  end
+
+  EQ --> PX
+
+  subgraph REC["RECURSOS QUE GOBIERNA LA PX"]
+    direction TB
+    subgraph MOT["MOTOR (familia)"]
+      direction LR
+      subgraph EXP["Explícitos · problemas suaves"]
+        E1["LI-C99 Euler"]
+        E2["Verlet · Heun · RK3 · RK4"]
+        E3["RK45 · DOP853 ✔ base"]
+        E4["Bulirsch–Stoer (GBS)"]
+      end
+      subgraph IMP["Implícitos · problemas rígidos"]
+        I1["LI-C99 implícito = BDF1"]
+        I2["BDF 1–5 ✔ base"]
+        I3["Radau IIA · LSODA · ROS2W<br/>(competidores)"]
+      end
+    end
+    subgraph PRE["PRECISIÓN"]
+      direction LR
+      P1["7 cifras (f32)"]
+      P2["7 cifras + Kahan"]
+      P3["16 cifras (f64)"]
+      P4["19 cifras (long double)"]
+      P5["34 cifras (cuádruple)"]
+    end
+    subgraph HW["HARDWARE (HAL LI-Madre)"]
+      direction LR
+      H1["Procesador · C99 / NumPy"]
+      H2["Tarjeta RTX 4050 · CUDA en C"]
+    end
+    subgraph RAMV["MEMORIA"]
+      direction LR
+      M1["VRAM · rápida"]
+      M2["RAM · media (por tandas)"]
+      M3["Disco · fría"]
+    end
+  end
+
+  SEL --> MOT
+  SEL --> PRE
+  SEL --> HW
+  SEL --> RAMV
+
+  subgraph VER["VERIFICACIÓN"]
+    R1["Referencias: cuádruple 9,5e-32 · Radau 1e-13"]
+    R2["Competidores: SciPy DOP853, BDF, Radau, LSODA"]
+  end
+  DIC --> VER
+
+  classDef medido fill:#e8f5e9,stroke:#2e7d32
+  classDef nuevo fill:#fff8e1,stroke:#f9a825,stroke-dasharray: 5 5
+  classDef idea fill:#f3e5f5,stroke:#8e24aa,stroke-dasharray: 2 4
+  class A,B,Cc,E1,E2,E3,E4,I1,I2,I3,P1,P3,P4,P5,H1,H2,M1,CAL,MEM,MED,R1,R2 medido
+  class SEL,REG,REV,DIC,Q,P2,M2 nuevo
+  class EX,M3,L1 idea
