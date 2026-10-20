@@ -1,0 +1,116 @@
+modelos: contable-qwen3-4b:latest (2.3 GB), qwen2.5vl:3b (3.0 GB), qwen3:4b-instruct (2.3 GB), qwen3:4b (2.3 GB)
+modelos elegidos: ['qwen3:4b-instruct', 'qwen2.5vl:3b']
+qwen3:4b-instruct f16   ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1735
+qwen3:4b-instruct f16   ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1735
+qwen3:4b-instruct f16   ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1730
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 672.3699989318848, "lectura_tok_s": 713.1, "escritura_tok_s": 10.9, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct f16   ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6751
+qwen3:4b-instruct f16   ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6777
+qwen3:4b-instruct f16   ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6766
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 588.5099992752075, "lectura_tok_s": 855.9, "escritura_tok_s": 6.1, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct f16   ctx=16384 aguja=0.1 acierto=True resp='4031-F18' leidos=13554
+qwen3:4b-instruct f16   ctx=16384 aguja=0.5 acierto=True resp='1321-G12' leidos=13537
+qwen3:4b-instruct f16   ctx=16384 aguja=0.9 acierto=True resp='2597-K29' leidos=13565
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 16384, "aciertos_aguja": "3/3", "vram_modelo_MB": 675.7799987792969, "lectura_tok_s": 683.3, "escritura_tok_s": 3.6, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct f16   ctx=32768 aguja=0.1 acierto=True resp='4976-G38' leidos=26974
+qwen3:4b-instruct f16   ctx=32768 aguja=0.5 acierto=True resp='6182-H74' leidos=27038
+qwen3:4b-instruct f16   ctx=32768 aguja=0.9 acierto=True resp='6607-A59' leidos=27014
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 32768, "aciertos_aguja": "3/3", "vram_modelo_MB": 505.91999912261963, "lectura_tok_s": 405.5, "escritura_tok_s": 2.2, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct q8_0  ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1735
+qwen3:4b-instruct q8_0  ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1735
+qwen3:4b-instruct q8_0  ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1730
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 459.82999897003174, "lectura_tok_s": 878.3, "escritura_tok_s": 9.9, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.897}
+q8_0 ctx=8192 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=8192 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=8192 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 8192, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q8_0 ctx=16384 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=16384 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=16384 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 16384, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q8_0 ctx=32768 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=32768 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=32768 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 32768, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+qwen3:4b-instruct q4_0  ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1735
+qwen3:4b-instruct q4_0  ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1735
+qwen3:4b-instruct q4_0  ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1730
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 463.0999984741211, "lectura_tok_s": 928.1, "escritura_tok_s": 15.4, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.086}
+qwen3:4b-instruct q4_0  ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6751
+qwen3:4b-instruct q4_0  ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6777
+qwen3:4b-instruct q4_0  ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6766
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 415.1499996185303, "lectura_tok_s": 965.6, "escritura_tok_s": 9.4, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.118}
+q4_0 ctx=16384 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=16384 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=16384 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 16384, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q4_0 ctx=32768 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=32768 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=32768 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 32768, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": 17.0, "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": 0.19}
+f16 ctx=2048 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=2048 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=2048 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 2048, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+f16 ctx=8192 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=8192 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=8192 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 8192, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+f16 ctx=16384 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=16384 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=16384 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 16384, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+f16 ctx=32768 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=32768 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+f16 ctx=32768 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 32768, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q8_0 ctx=2048 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=2048 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=2048 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 2048, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q8_0 ctx=8192 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=8192 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=8192 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 8192, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q8_0 ctx=16384 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=16384 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=16384 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 16384, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q8_0 ctx=32768 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=32768 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q8_0 ctx=32768 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 32768, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q4_0 ctx=2048 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=2048 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=2048 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 2048, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q4_0 ctx=8192 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=8192 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=8192 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 8192, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q4_0 ctx=16384 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=16384 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=16384 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 16384, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+q4_0 ctx=32768 pos=0.1: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=32768 pos=0.5: ERROR HTTP Error 500: Internal Server Error
+q4_0 ctx=32768 pos=0.9: ERROR HTTP Error 500: Internal Server Error
+libre ERROR HTTP Error 500: Internal Server Error
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 32768, "aciertos_aguja": "0/3", "vram_modelo_MB": NaN, "lectura_tok_s": "", "escritura_tok_s": "invalida", "parecido_aguja_con_f16": "", "parecido_texto_libre_con_f16": NaN}
+Ollama vuelto a abrir como estaba.
+LISTO

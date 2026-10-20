@@ -1,0 +1,36 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 0.0001, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: DENTRO   |   10.00 s   |   2706 evaluaciones por sistema
+  umbral_rigidez=2.0 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:544 2.0:521 3.0:521 4.0:521 prueba0:704 prueba1:786 h0x1:521 h0x3:509 h0x10:496) | precision=16 colchon=0.001 (nuevo) repeticiones=2 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=1.9e-05 DENTRO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li1_resultado.csv
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 1e-06, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: DENTRO   |   0.28 s   |   4155 evaluaciones por sistema
+  umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x1 (muestra: 1.5:752 2.0:752 3.0:752 4.0:752 prueba0:1004 prueba1:1098 h0x1:752 h0x3:760 h0x10:740) | precision=16 colchon=0.001 (nuevo) repeticiones=2 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.0e-07 DENTRO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li1_resultado.csv
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 1e-08, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: INDETERMINADO   |   0.28 s   |   4914 evaluaciones por sistema
+  umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:873 2.0:873 3.0:873 4.0:873 prueba0:1201 prueba1:1288 h0x1:873 h0x3:869 h0x10:841) | precision=16 colchon=0.000 (nuevo) repeticiones=2 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.8e-08 INDETERMINADO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li1_resultado.csv
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 0.0001, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: DENTRO   |   0.14 s   |   1216 evaluaciones por sistema
+  precision=16 colchon=0.001 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.8e-05 DENTRO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li1_resultado.csv
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 1e-06, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: DENTRO   |   0.33 s   |   5927 evaluaciones por sistema
+  precision=16 colchon=0.000 (recordado) repeticiones=2 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=3.2e-07 DENTRO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li1_resultado.csv
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 1e-08, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: INDETERMINADO   |   0.24 s   |   4902 evaluaciones por sistema
+  precision=16 colchon=0.000 (nuevo) repeticiones=2 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.8e-08 INDETERMINADO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li1_resultado.csv

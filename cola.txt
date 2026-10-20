@@ -1,0 +1,3 @@
+# un trabajo por linea; se corren uno detras de otro
+# EJECUTAR_PX_V38.bat
+# general\EJECUTAR_PX_GENERAL.bat

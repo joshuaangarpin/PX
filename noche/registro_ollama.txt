@@ -1,0 +1,40 @@
+modelos: contable-qwen3-4b:latest (2.3 GB), qwen2.5vl:3b (3.0 GB), qwen3:4b-instruct (2.3 GB), qwen3:4b (2.3 GB)
+modelo elegido: qwen2.5vl:3b
+f16   ctx= 2048 aguja=0.1 acierto=True resp='6305-C60' leidos=1746
+f16   ctx= 2048 aguja=0.5 acierto=True resp='1791-B78' leidos=1746
+f16   ctx= 2048 aguja=0.9 acierto=True resp='2542-F84' leidos=1741
+{"cache_kv": "f16", "contexto": 2048, "aciertos_aguja": "3/3", "vram_MB": 4011.0, "lectura_tok_s": 2229.7, "escritura_tok_s": 69.9, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+f16   ctx= 8192 aguja=0.1 acierto=True resp='1950-J37' leidos=6762
+f16   ctx= 8192 aguja=0.5 acierto=True resp='1614-B65' leidos=6788
+f16   ctx= 8192 aguja=0.9 acierto=True resp='7851-B40' leidos=6777
+{"cache_kv": "f16", "contexto": 8192, "aciertos_aguja": "3/3", "vram_MB": 4235.0, "lectura_tok_s": 2702.1, "escritura_tok_s": 64.3, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+f16   ctx=16384 aguja=0.1 acierto=True resp='2486-J64' leidos=13565
+f16   ctx=16384 aguja=0.5 acierto=True resp='1968-K25' leidos=13548
+f16   ctx=16384 aguja=0.9 acierto=True resp='4657-K17' leidos=13576
+{"cache_kv": "f16", "contexto": 16384, "aciertos_aguja": "3/3", "vram_MB": 4531.0, "lectura_tok_s": 2538.3, "escritura_tok_s": 51.0, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+q8_0  ctx= 2048 aguja=0.1 acierto=True resp='7499-A38' leidos=1746
+q8_0  ctx= 2048 aguja=0.5 acierto=True resp='1763-J27' leidos=1746
+q8_0  ctx= 2048 aguja=0.9 acierto=True resp='5744-G28' leidos=1741
+{"cache_kv": "q8_0", "contexto": 2048, "aciertos_aguja": "3/3", "vram_MB": 5848.0, "lectura_tok_s": 2106.5, "escritura_tok_s": 63.3, "parecido_aguja_con_f16": 0.292, "parecido_texto_libre_con_f16": 0.326}
+q8_0  ctx= 8192 aguja=0.1 acierto=True resp='9858-B83' leidos=6762
+q8_0  ctx= 8192 aguja=0.5 acierto=True resp='6054-J97' leidos=6788
+q8_0  ctx= 8192 aguja=0.9 acierto=True resp='3961-B84' leidos=6777
+{"cache_kv": "q8_0", "contexto": 8192, "aciertos_aguja": "3/3", "vram_MB": 5776.0, "lectura_tok_s": 2781.3, "escritura_tok_s": 64.4, "parecido_aguja_con_f16": 0.458, "parecido_texto_libre_con_f16": 0.326}
+q8_0  ctx=16384 aguja=0.1 acierto=True resp='4078-F22' leidos=13565
+q8_0  ctx=16384 aguja=0.5 acierto=True resp='9974-B82' leidos=13548
+q8_0  ctx=16384 aguja=0.9 acierto=True resp='1976-K36' leidos=13576
+{"cache_kv": "q8_0", "contexto": 16384, "aciertos_aguja": "3/3", "vram_MB": 5746.0, "lectura_tok_s": 2467.2, "escritura_tok_s": 56.4, "parecido_aguja_con_f16": 0.292, "parecido_texto_libre_con_f16": 0.326}
+q4_0  ctx= 2048 aguja=0.1 acierto=False resp='' leidos=1746
+q4_0  ctx= 2048 aguja=0.5 acierto=False resp='The' leidos=1746
+q4_0  ctx= 2048 aguja=0.9 acierto=False resp='' leidos=1741
+{"cache_kv": "q4_0", "contexto": 2048, "aciertos_aguja": "0/3", "vram_MB": 5883.0, "lectura_tok_s": 1089.9, "escritura_tok_s": 500002.9, "parecido_aguja_con_f16": 0.0, "parecido_texto_libre_con_f16": 0.0}
+q4_0  ctx= 8192 aguja=0.1 acierto=False resp='The code "507"99" appears in the text.' leidos=6762
+q4_0  ctx= 8192 aguja=0.5 acierto=False resp='4499-B83' leidos=6788
+q4_0  ctx= 8192 aguja=0.9 acierto=False resp='' leidos=6777
+{"cache_kv": "q4_0", "contexto": 8192, "aciertos_aguja": "0/3", "vram_MB": 5807.0, "lectura_tok_s": 2416.9, "escritura_tok_s": 500027.9, "parecido_aguja_con_f16": 0.168, "parecido_texto_libre_con_f16": 0.0}
+q4_0  ctx=16384 aguja=0.1 acierto=False resp='Lo siento que,' leidos=13565
+q4_0  ctx=16384 aguja=0.5 acierto=False resp='275' leidos=13548
+q4_0  ctx=16384 aguja=0.9 acierto=False resp='El código el el el' leidos=13576
+{"cache_kv": "q4_0", "contexto": 16384, "aciertos_aguja": "0/3", "vram_MB": 5769.0, "lectura_tok_s": 2464.2, "escritura_tok_s": 250040.2, "parecido_aguja_con_f16": 0.121, "parecido_texto_libre_con_f16": 0.0}
+Ollama vuelto a abrir como estaba.
+LISTO

@@ -1,0 +1,106 @@
+modelos: contable-qwen3-4b:latest (2.3 GB), qwen2.5vl:3b (3.0 GB), qwen3:4b-instruct (2.3 GB), qwen3:4b (2.3 GB)
+modelos elegidos: ['qwen3:4b-instruct', 'qwen2.5vl:3b']
+tarjeta usada antes de cargar qwen3:4b-instruct f16: 40 MB (todo el PC)
+qwen3:4b-instruct f16   ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1735
+qwen3:4b-instruct f16   ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1735
+qwen3:4b-instruct f16   ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1730
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 2742.9199991226196, "lectura_tok_s": 1701.0, "escritura_tok_s": 56.1, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct f16   ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6751
+qwen3:4b-instruct f16   ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6777
+qwen3:4b-instruct f16   ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6766
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 3697.9399995803833, "lectura_tok_s": 2150.7, "escritura_tok_s": 46.6, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct f16   ctx=16384 aguja=0.1 acierto=True resp='4031-F18' leidos=13554
+qwen3:4b-instruct f16   ctx=16384 aguja=0.5 acierto=True resp='1321-G12' leidos=13537
+qwen3:4b-instruct f16   ctx=16384 aguja=0.9 acierto=True resp='2597-K29' leidos=13565
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 16384, "aciertos_aguja": "3/3", "vram_modelo_MB": 3953.46999835968, "lectura_tok_s": 1189.1, "escritura_tok_s": 17.3, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct f16   ctx=32768 aguja=0.1 acierto=True resp='4976-G38' leidos=26974
+qwen3:4b-instruct f16   ctx=32768 aguja=0.5 acierto=True resp='6182-H74' leidos=27038
+qwen3:4b-instruct f16   ctx=32768 aguja=0.9 acierto=True resp='6607-A59' leidos=27014
+{"modelo": "qwen3:4b-instruct", "cache_kv": "f16", "contexto": 32768, "aciertos_aguja": "3/3", "vram_modelo_MB": 4034.659998893738, "lectura_tok_s": 618.8, "escritura_tok_s": 7.5, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+tarjeta usada antes de cargar qwen3:4b-instruct q8_0: 40 MB (todo el PC)
+qwen3:4b-instruct q8_0  ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1735
+qwen3:4b-instruct q8_0  ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1735
+qwen3:4b-instruct q8_0  ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1730
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 2607.9999990463257, "lectura_tok_s": 2216.7, "escritura_tok_s": 51.6, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen3:4b-instruct q8_0  ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6751
+qwen3:4b-instruct q8_0  ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6777
+qwen3:4b-instruct q8_0  ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6766
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 3158.0199995040894, "lectura_tok_s": 1995.1, "escritura_tok_s": 46.0, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.167}
+qwen3:4b-instruct q8_0  ctx=16384 aguja=0.1 acierto=True resp='4031-F18' leidos=13554
+qwen3:4b-instruct q8_0  ctx=16384 aguja=0.5 acierto=True resp='1321-G12' leidos=13537
+qwen3:4b-instruct q8_0  ctx=16384 aguja=0.9 acierto=True resp='2597-K29' leidos=13565
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 16384, "aciertos_aguja": "3/3", "vram_modelo_MB": 3715.9999990463257, "lectura_tok_s": 1485.5, "escritura_tok_s": 39.3, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.362}
+qwen3:4b-instruct q8_0  ctx=32768 aguja=0.1 acierto=True resp='4976-G38' leidos=26974
+qwen3:4b-instruct q8_0  ctx=32768 aguja=0.5 acierto=True resp='6182-H74' leidos=27038
+qwen3:4b-instruct q8_0  ctx=32768 aguja=0.9 acierto=True resp='6607-A59' leidos=27014
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q8_0", "contexto": 32768, "aciertos_aguja": "3/3", "vram_modelo_MB": 3995.399998664856, "lectura_tok_s": 768.0, "escritura_tok_s": 13.3, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.654}
+tarjeta usada antes de cargar qwen3:4b-instruct q4_0: 40 MB (todo el PC)
+qwen3:4b-instruct q4_0  ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1735
+qwen3:4b-instruct q4_0  ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1735
+qwen3:4b-instruct q4_0  ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1730
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 2535.9999990463257, "lectura_tok_s": 2311.9, "escritura_tok_s": 52.8, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.442}
+qwen3:4b-instruct q4_0  ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6751
+qwen3:4b-instruct q4_0  ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6777
+qwen3:4b-instruct q4_0  ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6766
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 2870.0199995040894, "lectura_tok_s": 2034.7, "escritura_tok_s": 45.8, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.281}
+qwen3:4b-instruct q4_0  ctx=16384 aguja=0.1 acierto=True resp='4031-F18' leidos=13554
+qwen3:4b-instruct q4_0  ctx=16384 aguja=0.5 acierto=True resp='1321-G12' leidos=13537
+qwen3:4b-instruct q4_0  ctx=16384 aguja=0.9 acierto=True resp='2597-K29' leidos=13565
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 16384, "aciertos_aguja": "3/3", "vram_modelo_MB": 3139.9999990463257, "lectura_tok_s": 1493.8, "escritura_tok_s": 39.4, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.363}
+qwen3:4b-instruct q4_0  ctx=32768 aguja=0.1 acierto=True resp='4976-G38' leidos=26974
+qwen3:4b-instruct q4_0  ctx=32768 aguja=0.5 acierto=True resp='6182-H74' leidos=27038
+qwen3:4b-instruct q4_0  ctx=32768 aguja=0.9 acierto=True resp='6607-A59' leidos=27014
+{"modelo": "qwen3:4b-instruct", "cache_kv": "q4_0", "contexto": 32768, "aciertos_aguja": "3/3", "vram_modelo_MB": 3867.9999990463257, "lectura_tok_s": 1002.5, "escritura_tok_s": 31.9, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.318}
+tarjeta usada antes de cargar qwen2.5vl:3b f16: 40 MB (todo el PC)
+qwen2.5vl:3b f16   ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1746
+qwen2.5vl:3b f16   ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1746
+qwen2.5vl:3b f16   ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1741
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 2558.9199991226196, "lectura_tok_s": 2264.9, "escritura_tok_s": 72.1, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen2.5vl:3b f16   ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6762
+qwen2.5vl:3b f16   ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6788
+qwen2.5vl:3b f16   ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6777
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 2780.9199991226196, "lectura_tok_s": 2903.6, "escritura_tok_s": 66.2, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen2.5vl:3b f16   ctx=16384 aguja=0.1 acierto=True resp='4031-F18' leidos=13565
+qwen2.5vl:3b f16   ctx=16384 aguja=0.5 acierto=True resp='1321-G12' leidos=13548
+qwen2.5vl:3b f16   ctx=16384 aguja=0.9 acierto=True resp='2597-K29' leidos=13576
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 16384, "aciertos_aguja": "3/3", "vram_modelo_MB": 3076.9199991226196, "lectura_tok_s": 2552.3, "escritura_tok_s": 50.9, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+qwen2.5vl:3b f16   ctx=32768 aguja=0.1 acierto=True resp='4976-G38' leidos=26985
+qwen2.5vl:3b f16   ctx=32768 aguja=0.5 acierto=True resp='6182-H74' leidos=27049
+qwen2.5vl:3b f16   ctx=32768 aguja=0.9 acierto=True resp='6607-A59' leidos=27025
+{"modelo": "qwen2.5vl:3b", "cache_kv": "f16", "contexto": 32768, "aciertos_aguja": "3/3", "vram_modelo_MB": 3224.239999771118, "lectura_tok_s": 1688.5, "escritura_tok_s": 28.8, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 1.0}
+tarjeta usada antes de cargar qwen2.5vl:3b q8_0: 40 MB (todo el PC)
+qwen2.5vl:3b q8_0  ctx= 2048 aguja=0.1 acierto=True resp='3824-A66' leidos=1746
+qwen2.5vl:3b q8_0  ctx= 2048 aguja=0.5 acierto=True resp='2866-G14' leidos=1746
+qwen2.5vl:3b q8_0  ctx= 2048 aguja=0.9 acierto=True resp='2471-H68' leidos=1741
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 2048, "aciertos_aguja": "3/3", "vram_modelo_MB": 2525.279998779297, "lectura_tok_s": 2678.8, "escritura_tok_s": 67.2, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.326}
+qwen2.5vl:3b q8_0  ctx= 8192 aguja=0.1 acierto=True resp='7987-F65' leidos=6762
+qwen2.5vl:3b q8_0  ctx= 8192 aguja=0.5 acierto=True resp='5562-H88' leidos=6788
+qwen2.5vl:3b q8_0  ctx= 8192 aguja=0.9 acierto=True resp='1065-G93' leidos=6777
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 8192, "aciertos_aguja": "3/3", "vram_modelo_MB": 2646.029998779297, "lectura_tok_s": 2825.2, "escritura_tok_s": 64.3, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.326}
+qwen2.5vl:3b q8_0  ctx=16384 aguja=0.1 acierto=True resp='4031-F18' leidos=13565
+qwen2.5vl:3b q8_0  ctx=16384 aguja=0.5 acierto=True resp='1321-G12' leidos=13548
+qwen2.5vl:3b q8_0  ctx=16384 aguja=0.9 acierto=True resp='2597-K29' leidos=13576
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 16384, "aciertos_aguja": "3/3", "vram_modelo_MB": 2807.029998779297, "lectura_tok_s": 2442.3, "escritura_tok_s": 57.5, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.326}
+qwen2.5vl:3b q8_0  ctx=32768 aguja=0.1 acierto=True resp='4976-G38' leidos=26985
+qwen2.5vl:3b q8_0  ctx=32768 aguja=0.5 acierto=True resp='6182-H74' leidos=27049
+qwen2.5vl:3b q8_0  ctx=32768 aguja=0.9 acierto=True resp='6607-A59' leidos=27025
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q8_0", "contexto": 32768, "aciertos_aguja": "3/3", "vram_modelo_MB": 3129.029998779297, "lectura_tok_s": 1973.6, "escritura_tok_s": 48.6, "parecido_aguja_con_f16": 1.0, "parecido_texto_libre_con_f16": 0.161}
+tarjeta usada antes de cargar qwen2.5vl:3b q4_0: 40 MB (todo el PC)
+qwen2.5vl:3b q4_0  ctx= 2048 aguja=0.1 acierto=False resp='user' leidos=1746
+qwen2.5vl:3b q4_0  ctx= 2048 aguja=0.5 acierto=False resp='The' leidos=1746
+qwen2.5vl:3b q4_0  ctx= 2048 aguja=0.9 acierto=False resp='' leidos=1741
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 2048, "aciertos_aguja": "0/3", "vram_modelo_MB": 2507.269998550415, "lectura_tok_s": 3031.6, "escritura_tok_s": "invalida", "parecido_aguja_con_f16": 0.0, "parecido_texto_libre_con_f16": 0.0}
+qwen2.5vl:3b q4_0  ctx= 8192 aguja=0.1 acierto=False resp='No' leidos=6762
+qwen2.5vl:3b q4_0  ctx= 8192 aguja=0.5 acierto=False resp='5556' leidos=6788
+qwen2.5vl:3b q4_0  ctx= 8192 aguja=0.9 acierto=False resp='' leidos=6777
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 8192, "aciertos_aguja": "0/3", "vram_modelo_MB": 2574.019998550415, "lectura_tok_s": 2828.4, "escritura_tok_s": "invalida", "parecido_aguja_con_f16": 0.167, "parecido_texto_libre_con_f16": 0.0}
+qwen2.5vl:3b q4_0  ctx=16384 aguja=0.1 acierto=False resp='Lo siento que,' leidos=13565
+qwen2.5vl:3b q4_0  ctx=16384 aguja=0.5 acierto=False resp='El código secreto es 1..' leidos=13548
+qwen2.5vl:3b q4_0  ctx=16384 aguja=0.9 acierto=False resp='El código el el el' leidos=13576
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 16384, "aciertos_aguja": "0/3", "vram_modelo_MB": 2663.019998550415, "lectura_tok_s": 2481.9, "escritura_tok_s": "invalida", "parecido_aguja_con_f16": 0.021, "parecido_texto_libre_con_f16": 0.0}
+qwen2.5vl:3b q4_0  ctx=32768 aguja=0.1 acierto=False resp='It' leidos=26985
+qwen2.5vl:3b q4_0  ctx=32768 aguja=0.5 acierto=False resp='' leidos=27049
+qwen2.5vl:3b q4_0  ctx=32768 aguja=0.9 acierto=False resp='' leidos=27025
+{"modelo": "qwen2.5vl:3b", "cache_kv": "q4_0", "contexto": 32768, "aciertos_aguja": "0/3", "vram_modelo_MB": 2841.019998550415, "lectura_tok_s": 1978.1, "escritura_tok_s": "invalida", "parecido_aguja_con_f16": 0.0, "parecido_texto_libre_con_f16": 0.0}
+Ollama vuelto a abrir como estaba.
+LISTO

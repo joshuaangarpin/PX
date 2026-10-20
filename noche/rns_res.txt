@@ -1,0 +1,8 @@
+dispositivo: GPU; M tiene 47 cifras
+factores de 20 cifras (producto ~40): exactos solo con restos 2000/2000 | con el entero aparte 2000/2000 | procesador 67 ms, GPU 1.5 ms por millon de productos
+factores de 23 cifras (producto ~46): exactos solo con restos 2000/2000 | con el entero aparte 2000/2000 | procesador 85 ms, GPU 1.5 ms por millon de productos
+factores de 26 cifras (producto ~52): exactos solo con restos 0/2000 | con el entero aparte 2000/2000 | procesador 99 ms, GPU 24.6 ms por millon de productos
+factores de 29 cifras (producto ~58): exactos solo con restos 0/2000 | con el entero aparte 2000/2000 | procesador 102 ms, GPU 14.8 ms por millon de productos
+factores de 31 cifras (producto ~62): exactos solo con restos 0/2000 | con el entero aparte 2000/2000 | procesador 95 ms, GPU 35.3 ms por millon de productos
+factores de 33 cifras (producto ~66): exactos solo con restos 0/2000 | con el entero aparte 4/2000 | procesador 97 ms, GPU 35.3 ms por millon de productos
+LISTO
