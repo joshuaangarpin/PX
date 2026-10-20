@@ -1,0 +1,9 @@
+# Robertson: quimica, muy rigido
+problema robertson
+variables  y1 = 1, y2 = 0, y3 = 0
+parametro  k1 entre 0.02 y 0.08
+tiempo     de 0 a 40
+d y1 = -k1*y1 + 1e4*y2*y3
+d y2 =  k1*y1 - 1e4*y2*y3 - 3e7*y2^2
+d y3 =  3e7*y2^2
+tolerancia 1e-6

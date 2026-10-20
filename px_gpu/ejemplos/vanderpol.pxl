@@ -1,0 +1,7 @@
+# Van der Pol: rigidez mezclada (mu de 1 a 1000)
+problema vanderpol
+variables  x = 2, v = 0
+parametro  mu log entre 1 y 1000
+tiempo     de 0 a 6
+d x = v
+d v = mu*(1 - x^2)*v - x

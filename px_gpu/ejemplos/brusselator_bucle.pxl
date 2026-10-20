@@ -1,0 +1,13 @@
+# Brusselator 1D escrito con bucles: N puntos, 2N variables (reaccion-difusion, rigido)
+problema brusselator12
+constante N = 12
+vector u de 1 a N = 1 + 0.5*sin(3.14159*i/(N+1))
+vector v de 1 a N = 3
+borde u = 1
+borde v = 3
+parametro a log entre 2 y 40
+tiempo de 0 a 10
+para i de 1 a N
+  d u[i] = 1 + u[i]^2*v[i] - 4*u[i] + a*(u[i-1] - 2*u[i] + u[i+1])
+  d v[i] = 3*u[i] - u[i]^2*v[i] + a*(v[i-1] - 2*v[i] + v[i+1])
+fin

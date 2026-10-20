@@ -1,0 +1,5 @@
+problema prueba_errores
+variables  x = 1, v = 0
+tiempo     de 0 a 5
+d x = v
+d v = -k*x

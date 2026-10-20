@@ -1,0 +1,6 @@
+# Prothero-Robinson: rigido y dependiente del tiempo; solucion exacta y = sin(t)
+problema prothero
+variables  y = 0
+parametro  L log entre 100 y 100000
+tiempo     de 0 a 10
+d y = -L*(y - sin(t)) + cos(t)

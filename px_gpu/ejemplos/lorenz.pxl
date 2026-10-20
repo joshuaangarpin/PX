@@ -1,0 +1,8 @@
+# Lorenz: caotico, no rigido
+problema lorenz
+variables  x = 1, y = 1, z = 1
+parametro  rho entre 20 y 30
+tiempo     de 0 a 5
+d x = 10*(y - x)
+d y = x*(rho - z) - y
+d z = x*y - 8/3*z
