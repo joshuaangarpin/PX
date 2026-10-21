@@ -246,6 +246,17 @@ def traducir(d, jac_exacto=True):
     dep_t = any(usa_t(a) for a in d['arb'])
     mapa = {v: f'y[{i}]' for i, v in enumerate(V)}; mapa.update({p: f'p[{k}]' for k, p in enumerate(Pn)}); mapa['t'] = 't'
     rhs = '\n'.join(f'    dy[{i}] = {a_c(a, mapa)};' for i, a in enumerate(d['arb']))
+    # v4.5: PUNTOS DE QUIEBRE. max(a,b) y min(a,b) cambian de rama cuando a-b cruza cero; ahi la ecuacion tiene una esquina
+    # (en LI-1: sqrt(max(0, ...))) y el estimador de error de un metodo de orden alto no la ve. Se le pasa al motor la lista
+    # de esas funciones a-b para que acorte el paso y cruce cada esquina con un paso diminuto.
+    quiebres = []
+    def junta(n):
+        if isinstance(n, tuple):
+            if n[0] in ('max', 'min') and len(n) == 3:
+                g = simp(('-', n[1], n[2]))
+                if g[0] != 'num' and a_c(g, mapa) not in [a_c(q, mapa) for q in quiebres]: quiebres.append(g)
+            for c in n[1:]: junta(c)
+    for a in d['arb']: junta(a)
     jac = None
     if jac_exacto:
         cols = V+(['t'] if dep_t else []); N = len(cols); lin = []
@@ -272,6 +283,10 @@ def traducir(d, jac_exacto=True):
               y0=lambda S: np.tile(d['ini'], (S, 1)), params=params, NOMBRE=d['nombre'],
               TOL=d['tol'], ATOL=d['atol'], IMPORTANCIA=d['importancia'], SISTEMAS=d['sistemas'])
     if dep_t: pb['DEPENDE_T'] = True
+    if quiebres:
+        pb['NSW'] = len(quiebres)
+        pb['SW'] = ('__device__ __forceinline__ void sw(T t, const T* y, const T* p, double* g){ (void)t; (void)p;\n'
+                    + '\n'.join(f'  g[{k}] = (double)({a_c(q, mapa)});' for k, q in enumerate(quiebres)) + ' }')
     if jac: pb['JAC'] = jac
     return pb
 

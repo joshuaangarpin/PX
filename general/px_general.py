@@ -51,7 +51,7 @@ PX_GLOBAL void resolver(int S, const T* Y0, const T* P, double t0, double t1, co
     if(d0>1e-5&&d1>1e-5){ h=0.01*d0/d1; }
     h*=h0fac;   /* v4.4: memoria del paso inicial (factor aprendido por problema) */
     if(h>t1-t0){ h=t1-t0; } }
-  int rej=0;
+  int rej=0, cruzo_sw=0; double hsave_sw=0; (void)cruzo_sw; (void)hsave_sw;
   /* NUCLEO COMUN C99 (px_nucleo.h): una clase de recurso = METODO (0 explicito, 1 implicito), bloqueo 10 pasos,
      devolucion tras 15 pasos con margen. Asi cada sistema sube al implicito Y vuelve al explicito cuando deja de ser rigido. */
   px_estado E; { double cs=1; int a0=0,a1=1,n0=metodo==2?0:metodo; px_init(&E,1,&cs,&a0,&a1,&n0,10,15,1.0); }
@@ -60,19 +60,44 @@ PX_GLOBAL void resolver(int S, const T* Y0, const T* P, double t0, double t1, co
     if(t+h>t1){ h=t1-t; }
     if(h<=0){ break; }
     if(metodo==0){ /* ---------- DOP853 ---------- */
+      double th_et=2; (void)th_et;
+#if NSW>0
+      double gq0[NSW], gq[NSW]; sw((T)t,y,p,gq0);
+#endif
       for(int st_=1;st_<12;st_++){ for(int i=0;i<NV;i++){ double a=0; for(int j=0;j<st_;j++) a+=A[st_*13+j]*(double)K[j][i]; tmp[i]=y[i]+(T)(h*a);}
-        rhs((T)(t+h*0),tmp,K[st_],p); if(st_==11) for(int i=0;i<NV;i++) ys11[i]=tmp[i]; }
+        rhs((T)(t+h*0),tmp,K[st_],p); if(st_==11) for(int i=0;i<NV;i++) ys11[i]=tmp[i];
+#if NSW>0
+        /* v4.5: la esquina tambien se busca en los puntos intermedios del paso (si la funcion toca cero y vuelve dentro del paso,
+           el principio y el final tienen el mismo signo y no se veria) */
+        { double ci=0; for(int j=0;j<st_;j++) ci+=A[st_*13+j]; sw((T)(t+h*ci),tmp,p,gq);
+          for(int k_=0;k_<NSW;k_++) if((gq0[k_]<0)!=(gq[k_]<0) && ci<th_et) th_et=ci; }
+#endif
+      }
       for(int i=0;i<NV;i++){ double a=0; for(int j=0;j<12;j++) a+=Bv[j]*(double)K[j][i]; yn[i]=y[i]+(T)(h*a);}
       rhs((T)(t+h),yn,K[12],p); nf+=12;
       double s5=0,s3=0; for(int i=0;i<NV;i++){ double a5=0,a3=0; for(int j=0;j<13;j++){a5+=E5[j]*(double)K[j][i]; a3+=E3[j]*(double)K[j][i];}
         double sc=atol+fmax(fabs((double)y[i]),fabs((double)yn[i]))*rtol; s5+=pow(a5/sc,2); s3+=pow(a3/sc,2);}
       double en=(s5==0&&s3==0)?0:h*s5/sqrt((s5+.01*s3)*NV); if(!(en==en)) en=1e10;
-      if(en<1){
+      int quiebre=0;
+#if NSW>0
+      /* v4.5: PUNTOS DE QUIEBRE (max/min de PXL). Si una esquina cae dentro del paso, el paso se acorta para llegar justo
+         antes y la esquina se cruza con un paso diminuto (hsw). Asi el error en la esquina queda por debajo de lo pedido. */
+      if(en<1){ double g0[NSW], g1[NSW], th=2; sw((T)t,y,p,g0); sw((T)(t+h),yn,p,g1);
+        for(int k_=0;k_<NSW;k_++) if((g0[k_]<0)!=(g1[k_]<0)){ double q_=g0[k_]/(g0[k_]-g1[k_]); if(q_<th) th=q_; }
+        if(th_et<=1 && th>1) th=th_et*0.5;   /* toca cero dentro del paso y vuelve: se acorta hasta antes del primer punto que lo vio */
+        double hsw=(t1-t0)*fmax(rtol*1e-2,1e-15);
+        if(th<=1 && h>4*hsw){ double dist=th*h; if(hsave_sw<h) hsave_sw=h;
+          h = (dist>hsw) ? 0.98*dist : dist+hsw; quiebre=1; nrej++; }
+        else if(th<=1) cruzo_sw=1; }
+#endif
+      if(quiebre){ /* paso rehecho mas corto: se vuelve a intentar desde el mismo punto */ }
+      else if(en<1){
         /* detector de rigidez (Hairer): h*|f(yn)-f(y11)|/|yn-y11| */
         double num=0,den=0; for(int i=0;i<NV;i++){ num+=pow((double)K[12][i]-(double)K[11][i],2); den+=pow((double)yn[i]-(double)ys11[i],2);}
         double hl=(den>0)?h*sqrt(num/den):0.0; if(hl>hlim){ rig++; nosti=0; } else if(++nosti>=6){ rig=0; }   /* regla original de Hairer: se borra tras 6 pasos no rigidos seguidos */
         double fac=en==0?10:fmin(10.,.9*pow(en,-1./8)); if(rej) fac=fmin(1.,fac);
         t+=h; for(int i=0;i<NV;i++){ y[i]=yn[i]; K[0][i]=K[12][i]; } h*=fac; nst++; rej=0;
+        if(cruzo_sw){ if(SW_RESTAURA && hsave_sw>h) h=hsave_sw; hsave_sw=0; cruzo_sw=0; }   /* cruzada la esquina, vuelve al paso de antes */
         if(modo==1){ double conf=(rig>=3)?1.0:0.0; int cl; if(px_decidir(&E,hl/hlim,&uno,&conf,&cl)==1){ metodo=PX_IMP; cambio++; rj_ok=0; rsol=0; rh_prev=-1;
           if(cambio>1 && E.N_bloqueo<100000) E.N_bloqueo*=4; /* rebote: el bloqueo crece (histeresis adaptativa) */ } }      /* la PX decide: este sistema es rigido */
         /* v4.4: PRUEBA POR COSTE. Si hay algo de rigidez (h*lambda > 0.3*umbral) pero no basta para el umbral, la PX PRUEBA el
@@ -243,6 +268,8 @@ def fuente(pb, T, cuda=True):
                                               ' if(!(fabs((double)J[i_][j_])<1e300)) malo_=1; if(malo_){ ' + m.group(0) + ' } else nf+=1; }'), plantilla)
         assert n == 5, n
         rhs = rhs+'\n'+pb['JAC']
+    nsw = int(pb.get('NSW', 0)) if os.environ.get('PXG_QUIEBRES', '1') == '1' else 0
+    rhs = rhs+'\n#define SW_RESTAURA %s\n' % os.environ.get('PXG_SWR','0')+'#define NSW %d\n' % nsw + (pb['SW'] if nsw else '')
     src = plantilla.replace(LINEA_RHS, rhs).replace('@NV@', str(nv)).replace('@NP@', str(pb['NP'])).replace('@T@', T)
     imp = int(os.environ.get('PXG_IMP', '3'))   # motor implicito de la PX: 1 = EXT3, 3 = RADAU IIA
     return cab+'#define PX_IMP %d\n' % imp+NUCLEO+src
@@ -298,8 +325,13 @@ def referencia(pb, Y0, P):
     return np.array(out)
 
 def error(Y, R, piso=1e-6): return float(np.sqrt(np.mean(((Y-R)/(np.abs(R)+piso))**2, 1)).max())   # peor sistema, error relativo (piso: ver tolerancia_absoluta)
+def escala(R, piso=1e-6):
+    """v4.5 (decision de Josh, 20 oct: opcion A): el error se mide frente al TAMANO NORMAL de cada variable (como SciPy y los demas),
+    no frente al valor de ese instante: un resultado que cae cerca de cero (p. ej. 0,002) ya no infla el error relativo.
+    Tamano normal = mediana de |valor| de esa variable en la referencia; nunca menos que el piso de antes."""
+    return np.maximum(np.median(np.abs(R), 0), piso)
 
-MEMO = 'pxg_memoria_v44.json'   # v4.4: memoria nueva (guarda tambien si conviene la prueba por coste)
+MEMO = 'pxg_memoria_v45.json'   # v4.4: memoria nueva (guarda tambien si conviene la prueba por coste)
 def memo_lee():
     try: return json.load(open(MEMO))
     except Exception: return {}
@@ -321,6 +353,19 @@ def px(be, pb, Y0, P, tol, log, nombre='?', cuenta=None):
       4. guarda el colchon aprendido para la proxima vez (memoria por problema y tolerancia).
     Precision: 7 cifras solo si la muestra lo permite; el sistema que se atasca en 7 cifras se repite solo en 16."""
     S = Y0.shape[0]; m = min(32, S); i = np.linspace(0, S-1, m).astype(int); T0, T1 = pb['T0'], pb['T1']
+    # v4.5 (20 oct, medido con LI-1 en tu tarjeta): el Reviewer miraba solo 32 sistemas repartidos por NUMERO de sistema.
+    # En LI-1 un 2 % de los sistemas (k cerca de 1,03-1,05) tenia 66 veces el error pedido y la muestra no los vio: dijo DENTRO.
+    # Ahora la muestra del Reviewer es mas grande (hasta 256, ~1-2 % de coste) y se reparte por los PARAMETROS del problema
+    # (ordenando los sistemas por sus parametros), para cubrir todo el rango de k y no solo el orden en que estan guardados.
+    mv = min(S, max(m, min(256, S//64)))
+    NPr = int(pb.get('NP') or 0)
+    if NPr > 0 and S > mv:
+        Pn = P[:, :NPr]; Pn = (Pn-Pn.min(0))/(np.ptp(Pn, 0)+1e-300)
+        orden = np.lexsort(Pn.T[::-1]) if NPr > 1 else np.argsort(Pn[:, 0], kind='stable')
+        iv = np.unique(orden[np.linspace(0, S-1, mv).astype(int)])
+    else: iv = np.unique(np.linspace(0, S-1, mv).astype(int))
+    mv = len(iv)
+    REF_MIN = 1e-13     # v4.5: por debajo de esto la referencia de 16 cifras empeora (medido en LI-1: a 1e-13 tenia MAS error que a 1e-12)
     cuenta = cuenta if cuenta is not None else [0]
     HL = [None]; PR = [None]; H0 = [1.0]
     # v4.4: TOLERANCIA ABSOLUTA opcional (PXL: 'tolerancia_absoluta X'): una variable que tiende a cero (p. ej. la 'a' de LI-1)
@@ -368,18 +413,29 @@ def px(be, pb, Y0, P, tol, log, nombre='?', cuenta=None):
         if rung == np.float32:
             Y, st = run(np.float32, Y0, P, tol*c); mal = st[:, 2] < 0
             if mal.any(): Y2, st2 = run(np.float64, Y0[mal], P[mal], tol*c); Y[mal] = Y2; st[mal] = st2
-            a, sa = run(np.float64, Y0[i], P[i], tol*c*1e-1)
+            a, sa = run(np.float64, Y0[iv], P[iv], max(tol*c*1e-1, REF_MIN))
             log.append(f'subieron_a_16_cifras={mal.sum()}/{S}')
             return Y, st, a, sa
-        Yx, stx = run(np.float64, np.r_[Y0, Y0[i]], np.r_[P, P[i]], np.r_[np.full(S, tol*c), np.full(m, tol*c*1e-1)])
+        Yx, stx = run(np.float64, np.r_[Y0, Y0[iv]], np.r_[P, P[iv]], np.r_[np.full(S, tol*c), np.full(mv, max(tol*c*1e-1, REF_MIN))])
         return Yx[:S], stx[:S], Yx[S:], stx[S:]
+    cmin = 10*REF_MIN/tol                                                  # colchon mas fino que todavia se puede comprobar
+    cush = max(cush, cmin)
     Y, st, a, sa = completa(cush); okr = sa[:, 2] >= 0
-    d = error(Y[i][okr], a[okr], PISO) if okr.any() else float('nan'); rep = 0
+    # v4.5: el REVIEWER decide con la medida ESTRICTA (frente al valor de cada instante), aunque los resultados se informen con la
+    # opcion A (frente al tamano normal de cada variable). Medido el 20 oct con 4 096 sistemas: si el Reviewer usa la opcion A, la
+    # muestra deja pasar sistemas que no ve (Van der Pol 1e-8: 3,3 veces lo pedido; Prothero 1e-4: 15 veces). La medida estricta
+    # sobre la muestra deja el margen que cubre a los sistemas que la muestra no ve (todos <= 0,90 con la opcion A).
+    ESC = PISO
+    d = error(Y[iv][okr], a[okr], ESC) if okr.any() else float('nan'); rep = 0; limite = False
     while okr.all() and d > tol and rep < 2:                               # mejorar SOLO si hace falta
-        cush = cush*float(np.clip(.5*tol/d, 1e-3, .9)); rep += 1
-        Y, st, a, sa = completa(cush); okr = sa[:, 2] >= 0; d = error(Y[i][okr], a[okr], PISO)
+        if cush <= cmin*1.0001: limite = True; break                       # ya no se puede comprobar mas fino en 16 cifras
+        cush = max(cush*float(np.clip(.5*tol/d, 1e-3, .9)), cmin); rep += 1
+        Y, st, a, sa = completa(cush); okr = sa[:, 2] >= 0; d = error(Y[iv][okr], a[okr], ESC)
+    if okr.all() and d > tol and cush <= cmin*1.0001: limite = True
     if not okr.all(): dic = 'INDETERMINADO(referencia interna incompleta)'
-    else: dic = 'DENTRO' if d <= tol else ('INDETERMINADO' if d <= 3*tol else 'FUERA')
+    elif d <= tol: dic = 'DENTRO'
+    elif limite: dic = 'LIMITE_16_CIFRAS'      # honesto: con 16 cifras no se puede comprobar esta tolerancia en este problema
+    else: dic = 'INDETERMINADO' if d <= 3*tol else 'FUERA'
     if okr.all() and d <= tol:                                              # aprender: la proxima vez arranca con este colchon,
         memo = {**memo_lee(), **{k: v for k, v in memo.items() if k.endswith(('|hl', '|pr', '|h0', '|prev', '|tope'))}}
         # afloja poco y solo si sobro mucho margen; v4.4: si al aflojar el error paso del 50% de lo pedido, vuelve al colchon
@@ -390,7 +446,7 @@ def px(be, pb, Y0, P, tol, log, nombre='?', cuenta=None):
         memo[clave+'|prev'] = cush; memo[clave] = float(np.clip(nuevo, 1e-3, 30.))
         memo_guarda(memo)
     log.append(f'precision={"7" if rung == np.float32 else "16"} colchon={cush:.3f} {"(recordado)" if aprendido else "(nuevo)"} repeticiones={rep} '
-               f'terminan_implicito={(st[:,2]>=1).sum()}/{S} cambios_de_motor={st[:,3].sum()} reviewer={d:.1e} {dic}')
+               f'terminan_implicito={(st[:,2]>=1).sum()}/{S} cambios_de_motor={st[:,3].sum()} reviewer={d:.1e} ({mv} sistemas) {dic}')
     return Y, st, dic
 
 def main():
@@ -417,7 +473,7 @@ def main():
                 if etq == 'PX': Y, st, dic = px(be, pb, Y0, P, tol, log, nombre, cuenta)
                 else: Y, st = be.resolver(pb, np.float64, Y0, P, pb['T0'], pb['T1'], tol, tol*1e-3, modo, 50000); dic = '-'; cuenta[0] = int(st[:, 0].sum())
                 sec = time.perf_counter()-t0; ok = st[:, 2] >= 0
-                e = error(Y[idx][ok[idx]], R[ok[idx]]) if ok[idx].any() else float('nan')
+                e = error(Y[idx][ok[idx]], R[ok[idx]], escala(R)) if ok[idx].any() else float('nan')   # v4.5: opcion A
                 linea = f'{nombre},{S},{tol:g},{etq},{e:.2e},{cuenta[0]/S:.0f},{(st[:,2]>=1).sum()},{(~ok).sum()},{sec:.3f},{dic},{time.strftime("%H:%M:%S")}'
                 print(linea+('  | '+' | '.join(log) if log else ''), flush=True); out.write(linea+'\n'); out.flush()
 
