@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biblioteca de la PX</title><style>
+:root{--papel:#f4f1ea;--tinta:#2b2118;--suave:#76695c;--linea:#ddd3c4;--marca:#7a4b2a}
+@media (prefers-color-scheme:dark){:root{--papel:#1c1814;--tinta:#ede5d8;--suave:#a89a89;--linea:#3a322a;--marca:#d29a6a}}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.55 Georgia,"Iowan Old Style",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 40px}h1{font-size:30px;margin:0 0 4px;font-weight:normal}
+.lead{color:var(--suave);margin:0 0 18px;font-family:system-ui,sans-serif;font-size:15px}
+input{width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid var(--linea);border-radius:8px;background:transparent;color:var(--tinta)}
+input:focus-visible{outline:3px solid var(--marca);outline-offset:2px}
+article{border-bottom:1px solid var(--linea);padding:18px 2px}h2{font-size:21px;margin:0;font-weight:normal}
+.autor{color:var(--marca);margin:2px 0 8px;font-style:italic}.resumen{margin:0 0 8px;max-width:70ch}
+.meta{font:13px system-ui,sans-serif;color:var(--suave)}a{color:var(--marca)}
+</style></head><body><main><h1>Biblioteca de la PX</h1><p class="lead">0 libros guardados, 0 con el libro entero. Todo queda en este computador.</p>
+<label for="q" class="lead">Buscar por título, autor o resumen</label><input id="q" type="search" autocomplete="off">
+<div id="lista"><p class="lead">Todavía no hay libros.</p></div></main><script>
+const q=document.getElementById('q'),items=[...document.querySelectorAll('article')];
+q.oninput=()=>{const t=q.value.toLowerCase();items.forEach(a=>a.hidden=t&&!a.textContent.toLowerCase().includes(t))};
+</script></body></html>
