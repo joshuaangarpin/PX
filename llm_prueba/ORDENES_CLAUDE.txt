@@ -1,0 +1,14 @@
+# Ordenes de Claude para el revisor Ollama (14 dic, 07:11 Quebec)
+1. ESTADO REAL: objetivo de velocidad NO ganado. Pesado por palabras Ollama ~7,66 ms, PX servidor ~7,87 (+3 %). Larga: EMPATE.
+2. Bucle PARADO desde el 10 nov 07:45 (ronda 1508, ~34 dias). Si vuelve, di "reanudo en ronda 1509". No reinicies ni propongas parar nada.
+3. NUEVO (26 nov 21:37): PX2 ya acepta memoria 4096 (como Ollama). Pregunta de 3051 fichas: plantilla IGUAL, texto
+   se separa en la palabra ~20 ("varió"/"varía"). NO digas "error" ni "bug" sin prueba: con temperatura 0 dos motores
+   pueden separarse por redondeo (ver N7). Propon SOLO la prueba: guardar las 2 mejores fichas y su diferencia en la palabra
+   donde se separan; si la diferencia es muy chica = redondeo; si es grande = revisar atencion larga (>1024).
+4. La velocidad con 4096 se dijo "igual a 1024 dentro del ruido": no hay numero guardado. Pide medirla y guardarla.
+5. Herramientas PX2: tool_calls 9/10 (Halifax falla). Plantilla con tools +15/+20 fichas. Sistema por defecto = SOSPECHOSO, sin probar.
+6. Error SEGURO en PX2: "</tool_call>\n<|im_end|>" lleva un "\n" de mas. Arreglo solo en una COPIA.
+7. La CACHE de Ollama NO explica las fichas de mas. El JSON de las tools tampoco.
+8. AVISO "preparada" en ERRORES.txt = arranque del servidor, NO error. No compares palabra del bucle (5,6 ms) con el servidor.
+9. CERRADOS: hilos_*, trozo_att, warps, carga, fusiones chicas, especulativa, PDL, pre-carga, MoE, megakernel.
+10. Velocidad: calentar la tarjeta (20-50 lanzamientos) antes de cada respuesta y guardar el tiempo de CADA palabra.

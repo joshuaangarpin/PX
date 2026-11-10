@@ -1,0 +1,20 @@
+== where py / python ==
+C:\Users\joshu\AppData\Local\Programs\Python\Launcher\py.exe
+C:\Users\joshu\AppData\Local\Microsoft\WindowsApps\py.exe
+C:\Users\joshu\AppData\Local\Programs\Python\Python313\python.exe
+C:\Users\joshu\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\joshu\AppData\Local\Python\bin\python.exe
+== py -0p ==
+ -V:3.14 *        C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\python.exe
+ -V:3.13          C:\Users\joshu\AppData\Local\Programs\Python\Python313\python.exe
+ -V:3.11          C:\Users\joshu\AppData\Local\Python\pythoncore-3.11-64\python.exe
+== py -3 ==
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\python.exe
+2.5.4
+== python ==
+C:\Users\joshu\AppData\Local\Programs\Python\Python313\python.exe
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import numpy;print(numpy.__version__)
+    ^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'numpy'

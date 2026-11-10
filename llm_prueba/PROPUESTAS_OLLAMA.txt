@@ -1,0 +1,88 @@
+2026-11-09 00:05  Proporcionar un ajuste para la capa_final, probar un tamaño de bloque de 32 y un valor de 256 para el trozo.
+2026-11-09 00:51  Mejora_real2_q6k_palabras: {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 4} -> 1.0544 ms, 182 GB/s, variacion 1 % (antes 1.0545 ms, -0.0 %)
+2026-11-09 01:34  Mejora_real2_q6k_palabras: {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 4} -> 1.0544 ms, 182 GB/s, variación 1 % (antes 1.0545 ms, -0.0 %)
+2026-11-09 01:55  Mejora_real2_q6k_palabras: {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 4} -> 1.0544 ms, 182 GB/s, variación 1 % (antes 1.0545 ms, -0.0 %)
+2026-11-09 02:06  Mejora_real2_q6k_palabras: {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 4} -> 1.0544 ms, 182 GB/s, variación 1 % (antes 1.0545 ms, -0.0 %)
+2026-11-09 02:16  Mejora_real2_q6k_palabras: {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 4} -> 1.0544 ms, 182 GB/s, variación 1 % (antes 1.0545 ms, -0.0 %)
+2026-11-09 03:31  No se produjeron errores o variaciones mayores a 5%.
+2026-11-09 03:41  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 03:52  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 04:03  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 04:14  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 04:25  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 04:36  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 04:46  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 04:57  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 05:08  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 05:19  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 05:30  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 05:41  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 05:52  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 06:03  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 06:13  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 06:25  No se produjeron errores o variaciones mayores a 5 %, GB/s mayores a 192.
+2026-11-09 06:34  juntar Q+K+V con compuerta+subida en la capa final (mejora_fusion_qkv_compuerta), ya que en ERRORES.txt se dice "preparada; capas con Q+K+V juntas 14, solo Q+K 14, compuerta+subida juntas 28 de 28"
+2026-11-09 06:48  juntar Q+K+V con compuerta+subida en la capa de atención (mejora_fusion_qkv_compuerta), usando 14 capas pegadas y 28 de compuerta, para reducir nucleos por capa y ganar velocidad, como en ERRORES.txt: "preparada; capas con Q+K+V juntas 14, solo Q+K 14, compuerta+subida juntas 28 de 28"
+2026-11-09 07:02  juntar Q+K+V con compuerta+subida en la capa de atención (mejora_fusion_qkv_compuerta), ya que en ERRORES.txt dice "preparada; capas con Q+K+V juntas 14, solo Q+K 14, compuerta+subida juntas 28 de 28", y esto reduce nucleos por capa, mejorando velocidad sin perder precisión.
+2026-11-09 07:15  juntar Q+K+V con compuerta+subida en la capa de atención (mejora_fusion_qkv_compuerta), usando 14 capas pegadas y 28 de compuerta, para reducir nucleos por capa y acelerar la palabra real3, ya que en ERRORES.txt se dice "preparada; capas con Q+K+V juntas 14".
+2026-11-09 07:29  Probar mejora_fusion_gu_silu con filas_gu=4, hilos_fila_gu=4, hilos_grupo_gu=128, para ver si baja bajo 7,6 ms. Esto junta compuerta+subida+SiLU en un nucleo, como prueba en llama.cpp, y puede mejorar velocidad sin perder precisión.
+2026-11-09 07:43  Probar mejora_fusion_gu_silu con filas_gu=4, hilos_fila_gu=4, hilos_grupo_gu=128, ya que en la última ronda alcanzó 7.6706 ms y está en el rango objetivo, y es la única que baja por debajo de 7.6 ms sin trampa de cache.
+2026-11-09 07:57  Probar mejora_fusion_gu_silu con filas_gu=4, hilos_fila_gu=4, hilos_grupo_gu=128, para ver si baja por debajo de 7,6 ms
+2026-11-09 08:10  Probar mejora_fusion_gu_silu con filas_gu=4, hilos_fila_gu=4, hilos_grupo_gu=128, para ver si baja de 7,6 ms. Es la única mejora que ya está en el modelo y que puede ganar en precisión sin perder calidad.
+2026-11-09 08:23  probar mejora_fusion_qkv_rope con filas_qkv=4, hilos_fila_qkv=4, hilos_grupo_qkv=128, porque mezcla Q+K+V+RoPE en un nucleo y se ha probado que mejora en tarjetas similares.
+2026-11-09 08:35  probar mejora_fusion_qkv_rope con Q+K+V + sesgo + RoPE + guardado K/V en un nucleo, usando 14 capas con V aparte, y verificar si baja de 7,6 ms con pesos REALES. Esto sigue la idea del mercado y evita bajar la precision.
+2026-11-09 08:47  Probar mejora_fusion_qkv_rope con Q+K+V + sesgo + RoPE + guardado K/V en un nucleo, usando 14 capas con V aparte, y verificar si baja de 7,6 ms. Esto sigue la idea del mercado y mejora el rendimiento sin perder precisión.
+2026-11-09 09:00  probar mejora_fusion_qkv_rope con Q+K+V + sesgo + RoPE + guardado K/V en un nucleo, usando 14 capas con V aparte, y verificar si baja de 7,6 ms con pesos REALES. Esto sigue la idea del mercado y evita baja de precision.
+2026-11-09 09:13  probar mejora_fusion_qkv_rope con Q+K+V + sesgo + RoPE + guardado K/V en un nucleo, usando 14 capas con V aparte, y verificar si baja de 7,6 ms
+2026-11-09 09:25  probar mejora_fusion_qkv_rope con hilos_fila_qkv=16, hilos_grupo_qkv=128, ya que es el eje real medido en la tarjeta y puede reducir escrituras, según el backend Vulkan que optimiza RoPE en K/V.
+2026-11-09 09:37  probar mejora_fusion_qkv_rope con hilos_fila_qkv=16, hilos_grupo_qkv=128, ya que es el eje real validado y puede ahorrar escrituras como RoPE en Vulkan, sin exceder 192 GB/s.
+2026-11-09 09:49  probar mejora_fusion_qkv_rope con hilos_fila_qkv=16, hilos_grupo_qkv=128, ya que es el eje real medido en la tarjeta y puede reducir escrituras, según el backend Vulkan que optimiza RoPE en K/V.
+2026-11-09 10:03  probar hilos_fila_qkv=8, hilos_grupo_qkv=64 con mejora_fusion_qkv_rope, porque en la ronda 870 ya usaba 16/64 y bajó 0.3% en tiempo, y el eje 8/64 está en el rango real (8,16) según datos.
+2026-11-09 10:17  probar hilos_fila_qkv=8, hilos_grupo_qkv=128 con mejora_fusion_qkv_rope, porque en el estado actual con 16/64 da 7.6322 ms y no baja de 7.6, y el ajuste podría mejorar el rendimiento sin exceder el límite de 192 GB/s.
+2026-11-09 10:30  hilos_grupo_gu=64 (de 128) para reducir carga y probar si baja la palabra por debajo de 7,62 ms
+2026-11-09 10:44  mejora_fusion_salida_norma con hilos_grupo_chicas=64 (como en qkv_rope) para probar si baja de 7,62 ms, porque elimina 56 res_norma y se basa en el mismo patrón de fusión.
+2026-11-09 10:57  mejora_fusion_salida_norma con hilos_grupo_chicas=64 (como en qkv_rope) para probar si baja de 7,62 ms, porque en ERRORES.txt dice "preparada; salida y bajada hacen x += y + norma al final" y la fusión de salida norma puede ser más eficiente con esa configuración.
+2026-11-09 11:11  mejora_fusion_salida_norma con hilos_grupo_chicas=64 (como en qkv_rope) para probar si baja de 7,62 ms, porque en ERRORES.txt dice "salida y bajada hacen x += y + norma al final" y la fusión actual no mejora.
+2026-11-09 11:24  hilos_grupo_gu=256 con {'hilos_grupo_gu': 256} para mejora_fusion_norma_bloque, porque puede mejorar la paralelización en compuerta+subida sin afectar Q+K+V, y se midió antes en otros ejes.
+2026-11-09 11:38  hilos_grupo_gu=256 con mejora_fusion_norma_bloque, porque puede mejorar la norma en compuerta+subida sin afectar Q+K+V, y ya se midió en ronda 917 (7.8320 ms) sin ganar, pero con más hilos podría bajar. NO SE
+2026-11-09 11:52  hilos_grupo_gu=256 con hilos_grupo_qkv=128, para probar si mejora_fusion_norma_bloque baja bajo 7,6322 ms
+2026-11-09 12:05  hilos_grupo_gu=256 con mejora_fusion_norma_bloque, porque puede reducir espera en compuerta+subida y mejorar la norma sin usar contador, según el diseño de la fusión.
+2026-11-09 12:18  NO SE
+2026-11-09 12:31  NO SE
+2026-11-09 12:45  NO SE
+2026-11-09 12:58  NO SE
+2026-11-09 13:12  NO SE
+2026-11-09 13:25  aumentar trozo_att a 128, warps_att a 8, carga_att a 8 (para probar si baja de 7.6371 ms), porque en la misma ronda se usó trozo_att 128 y mejoró ligeramente, y más datos por hilo podrían reducir espera de memoria.
+2026-11-09 13:39  aumentar trozo_att a 128, warps_att a 8, y carga_att a 8, para probar si baja de 7.6371 ms y 7.62 ms, porque más datos por hilo y más warps mejoran el acceso a memoria sin exceder el límite de registros.
+2026-11-09 13:53  aumentar trozo_att a 128, warps_att a 8, carga_att a 8 (en mejora_atencion_ancha) porque puede reducir espera de memoria y mejorar rendimiento en decodificación, según estudios de NVIDIA y flash decoding.
+2026-11-09 14:07  NO SE
+2026-11-09 14:20  trozo_att 32, porque en ronda 971 se usó 32 y aumentó el tiempo (7.8261 ms), y el análisis muestra que trozos más pequeños no siempre mejoran; el valor 64 ya fue probado y es más eficiente.
+2026-11-09 14:33  trozo_att 32, warps_att 4, carga_att 8 — porque en ronda 971, trozo_att 32 fue probado y dio 7.8261 ms, pero el valor 64 fue mejor en ronda 969 (7.6189 ms), y el análisis muestra que trozos más pequeños no mejoran velocidad; mantener 64 es más preciso.
+2026-11-09 14:45  trozo_att 32, porque en ronda 971 se usó 32 y aumentó el tiempo (7.8261 ms), y el análisis muestra que trozos más pequeños no siempre mejoran; el valor 64 ya fue probado y es más eficiente.
+2026-11-09 14:57  trozo_att 32, porque en ronda 971 se usó 32 y aumentó el tiempo (7.8261 ms), y el análisis muestra que trozos más pequeños no siempre mejoran; el valor 64 ya fue probado y es más eficiente.
+2026-11-09 15:10  trozo_att 32, porque en ronda 971 se usó 32 y aumentó el tiempo (7.8261 ms), y el análisis muestra que trozos más pequeños no siempre mejoran; el valor 64 ya fue probado y es más eficiente.
+2026-11-09 15:22  NO SE.
+2026-11-09 15:34  NO SE.
+2026-11-09 15:47  aumentar el contexto a 2048 palabras (trozo_att 128) para mejorar el uso de la memoria compartida y reducir latencia por bloques.
+2026-11-09 15:59  NO SE.
+2026-11-09 16:11  NO SE.
+2026-11-09 16:25  NO SE.
+2026-11-09 16:38  NO SE
+2026-11-09 16:52  reducir el tamaño de atencion (trozo_att) de 128 a 64, porque un trozo más pequeño reduce el uso de memoria K/V y evita sobrecargar la tarjeta, lo que puede acelerar la generación de palabra sin aumentar el tiempo de acceso.
+2026-11-09 17:06  reducir el tamaño de trozo_att de 128 a 64, ya que un trozo más pequeño reduce el uso de memoria y puede mejorar la velocidad en tarjetas con límites de banda.
+2026-11-09 17:20  probar mejora_fusion_qkv_rope con 'hilos_grupo_qkv' en 128 y 'trozo_att' en 32, para mejorar el flujo de atención y reducir latencia sin exceder el límite de 192 GB/s.
+2026-11-09 17:33  probar mejora_fusion_qkv_rope con hilos_grupo_qkv=128 y hilos_fila_qkv=32, para mejorar el flujo de datos y reducir latencia en el QKV, ya que en el estado actual alcanza 7.6322 ms con 16 hilos, y el RTX 4050 tiene capacidad para más paralelismo.
+2026-11-09 17:47  ajustar mejora_fusion_qkv_rope a 7.60 ms con hilos_grupo_qkv=64, porque en el mismo momento que Ollama (7.6 ms) y con precisión mantenida, y es el mejor candidato actual para ganar.
+2026-11-09 18:00  aumentar hilos_grupo_qkv de 64 a 128 para mejorar el paralelismo en QKV, ya que en el estado actual el valor de 64 no alcanza el rendimiento máximo de la tarjeta y el bucle sigue en 7.6322 ms en fusion_qkv_rope.
+2026-11-09 18:14  probar mejora_fusion_qkv_rope con hilos_grupo_qkv=128 y hilos_fila_chicas=16, para aumentar la eficiencia del QKV y reducir latencia, ya que en el estado actual mantiene 7.6322 ms con 132 GB/s y es el mejor rendimiento registrado en el eje de atención.
+2026-11-09 18:28  probar hilo_grupo_qkv=64 con el bucle detenido, porque en el estado actual 64 dio 7.6322 ms (mejor que 128) y el bucle ya prueba solo 64.
+2026-11-09 18:42  probar hilos_grupo_qkv=64 con {'grafo': 1} porque en el estado actual 64 dio 7.6322 ms (mejor que 64 en 128), y el bucle ya prueba 64 mejor que 128.
+2026-11-09 18:56  NO SE
+2026-11-09 19:10  NO SE
+2026-11-09 19:27  "no esperar al procesador entre palabras" (lanzar la siguiente palabra antes de leerla). Esto da ~0.3 ms por palabra, mejorando el tiempo actual de 7.6743 ms a ~7.3743 ms, por encima de Ollama en 7.6 ms.
+2026-11-09 19:43  no esperar al procesador entre palabras (lanzar la siguiente palabra antes de leer la actual) porque puede ahorrar ~0,3 ms por palabra, como en Moondream con RTX 3090.
+2026-11-09 20:02  "no esperar al procesador entre palabras" (lanzar la siguiente palabra antes de leer la actual) – ya que el modelo está en RTX 4050 (sm_89) y no tiene PDL, este truco puede ahorrar ~0,3 ms por palabra sin necesidad de hardware nuevo.
+2026-11-09 20:17  NO SE
+2026-11-09 20:31  NO SE
+2026-11-09 20:46  NO SE
+2026-11-09 21:00  NO SE

@@ -1,0 +1,31 @@
+===== Pieza MLP con 4 bits - forma PX =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+Pesos comprimidos por bloque: 23.2 MB (en 16 bits eran 82.6 MB)
+B4) forma PX con 4 bits: 0.288 ms por bloque | 81 GB/s efectivos
+Diferencia con la referencia descomprimida: 1.06e-04 | error que mete la compresion en los pesos: 9.7%
+28 bloques MLP: 8.07 ms por palabra
+Ollama (prueba 1): 986 MB por palabra en 7.6 ms = 130 GB/s efectivos con el modelo completo
+
+===== Pieza MLP con 4 bits - forma PX v2 =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+Pesos comprimidos por bloque: 23.2 MB (en 16 bits eran 82.6 MB)
+B4 v2) forma PX con 4 bits (lectura en bloque): 0.091 ms por bloque | 254 GB/s efectivos
+Diferencia con la referencia descomprimida: 1.06e-04 | error que mete la compresion en los pesos: 9.7%
+28 bloques MLP: 2.56 ms por palabra
+Ollama (prueba 1): 986 MB por palabra en 7.6 ms = 130 GB/s efectivos con el modelo completo
+
+===== Pieza MLP con 16 bits - para comparar =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+Pesos leidos por bloque: 82.6 MB
+A) forma comun (CuPy/cuBLAS, ~9 pasadas): 0.589 ms por bloque | 140 GB/s
+B) forma PX (2 nucleos fusionados):       0.452 ms por bloque | 183 GB/s
+B es 1.30 veces la velocidad de A (mas rapida)
+Diferencia de resultado entre A y B: 2.14e-04 (relativa al mayor valor; con fp16, menos de 1e-2 es normal)
+Un modelo de 28 bloques: A 16.5 ms/palabra solo en MLP, B 12.7 ms/palabra
+LISTO 

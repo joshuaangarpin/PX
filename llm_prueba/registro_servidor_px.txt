@@ -1,0 +1,21 @@
+SERVIDOR PX (11435) vs OLLAMA (11434), formato chat  (2026-11-09 21:12)
+
+PREGUNTA: ¿Cuál es la capital de Francia?
+  Ollama  7.39 ms  'La capital de Francia es París.'
+  PX      8.12 ms  'La capital de Francia es París.'
+  -> IGUAL
+
+PREGUNTA: Explica en una frase qué es una viga de acero.
+  Ollama  7.90 ms  'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios. Es una estructura de acero que se utiliza para soportar cargas y transfer'
+  PX      7.68 ms  'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios. Es una estructura de acero que se utiliza para soportar cargas y transfer'
+  -> IGUAL
+
+PREGUNTA: Write a haiku about winter in Quebec.
+  Ollama  7.16 ms  "Snowflakes dance in Quebec,\nFrosty trees whisper in the night,\nWinter's embrace tight."
+  PX      7.36 ms  "Snowflakes dance in Quebec,\nFrosty trees whisper in the night,\nWinter's embrace tight."
+  -> IGUAL
+
+Prueba en trozos (stream) con la PX: 10 trozos, texto 'La capital de Francia es París.', done_reason stop
+
+RESUMEN: Ollama 7.48 ms por palabra, PX 7.72 ms por palabra (cada uno con su cronometro), textos iguales 3 de 3
+======================================================================

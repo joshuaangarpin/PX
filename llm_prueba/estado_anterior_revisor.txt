@@ -1,0 +1,20 @@
+6, 'hilos_grupo_qkv': 128}
+mejora_fusion_qkv_compuerta 7.8001 ms    129 GB/s  x 1  rondas  57  variacion   4 %  mejor desde ronda 831  {'grafo': 1, 'hilos_fila_chicas': 16, 'hilos_grupo_chicas': 64, 'filas_chicas': 4, 'hilos_fila_bajada_q4': 4}
+mejora_fusion_qkv_rope 7.6322 ms    132 GB/s  x 1  rondas  57  variacion   2 %  mejor desde ronda 876  {'grafo': 1, 'hilos_fila_chicas': 16, 'hilos_grupo_chicas': 64, 'filas_chicas': 4, 'hilos_fila_bajada_q4': 4, 'filas_gu': 4, 'hilos_fila_gu': 4, 'hilos_grupo_gu': 128, 'filas_qkv': 4, 'hilos_fila_qkv': 16, 'hilos_grupo_qkv': 64}
+mejora_fusion_salida_norma 7.9081 ms    128 GB/s  x 1  rondas  56  variacion   0 %  mejor desde ronda 883  {'grafo': 1, 'hilos_fila_chicas': 16, 'hilos_grupo_chicas': 128, 'filas_chicas': 4, 'hilos_fila_bajada_q4': 4, 'filas_gu': 4, 'hilos_fila_gu': 4, 'hilos_grupo_gu': 128, 'filas_qkv': 4, 'hilos_fila_qkv': 16, 'hilos_grupo_qkv': 64}
+mejora_mlp_q4k   0.1419 ms    168 GB/s  x28  rondas  75  variacion   0 %  mejor desde ronda 496  {'hilos_fila': 16, 'hilos_grupo': 128}
+mejora_palabra_real 8.3309 ms    121 GB/s  x 1  rondas  75  variacion nan %  mejor desde ronda 689  {'grafo': 1, 'hilos_fila_chicas': 16}
+mejora_palabra_real2 8.3948 ms    120 GB/s  x 1  rondas  57  variacion   4 %  mejor desde ronda 798  {'grafo': 1, 'hilos_fila_chicas': 8}
+mejora_palabra_real3 7.8900 ms    128 GB/s  x 1  rondas  57  variacion   2 %  mejor desde ronda 809  {'grafo': 1, 'hilos_fila_chicas': 16, 'hilos_grupo_chicas': 64, 'filas_chicas': 2, 'hilos_fila_bajada_q4': 4}
+mejora_real2_q4k_compuerta 0.0461 ms    168 GB/s  x28  rondas  75  variacion   2 %  mejor desde ronda 403  {'hilos_fila': 4, 'hilos_grupo': 256, 'filas': 4}
+mejora_real2_q6k_bajada 0.0691 ms    163 GB/s  x14  rondas  76  variacion   0 %  mejor desde ronda 447  {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 1}
+mejora_real2_q6k_palabras 1.0499 ms    182 GB/s  x 1  rondas  75  variacion   1 %  mejor desde ronda 449  {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 4}
+mejora_real3_q4k_compuerta 0.0464 ms    167 GB/s  x28  rondas  75  variacion   1 %  mejor desde ronda 507  {'hilos_fila': 4, 'hilos_grupo': 256, 'filas': 2}
+mejora_real4_q6k_bajada_soa 0.0660 ms    171 GB/s  x14  rondas  76  variacion   4 %  mejor desde ronda 750  {'hilos_fila': 8, 'hilos_grupo': 64, 'filas': 1}
+mejora_real_q4k_compuerta 0.0645 ms    120 GB/s  x28  rondas  76  variacion   0 %  mejor desde ronda 444  {'hilos_fila': 4, 'hilos_grupo': 512}
+mejora_real_q6k_bajada 0.0793 ms    142 GB/s  x14  rondas  76  variacion   7 %  mejor desde ronda 373  {'hilos_fila': 8, 'hilos_grupo': 128}
+mejora_real_q6k_palabras 1.5084 ms    127 GB/s  x 1  rondas  75  variacion   3 %  mejor desde ronda 464  {'hilos_fila': 8, 'hilos_grupo': 256}
+
+PALABRA COMPLETA MEDIDA (28 capas + capa final, en la tarjeta): 5.63 ms con {'grafo': 1} | Ollama: 7.6 ms
+
+ESTIMADO por palabra (memoria de 1 024): 5.59 ms de calculo | Ollama completo: 7.6 ms | falta el costo de arrancar ~200 nucleos por palabra (~1 ms)

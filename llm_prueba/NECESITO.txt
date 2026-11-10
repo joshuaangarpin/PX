@@ -1,0 +1,6 @@
+# Pedido de Ollama 2026-11-09 20:02 (Claude lo busca en internet)
+- ¿Existe un truco para fusionar Q+K+V y RoPE en una sola capa en Qwen2.5-1.5b con Q4_K_M?
+- ¿Cómo se implementa "no esperar al procesador" en llama.cpp para modelos 4 bits en RTX 4050?
+- ¿Qué valores de hilos_grupo_qkv dan mejor rendimiento en Qwen2.5-1.5b con 4 bits en RTX 4050?
+- ¿Hay datos de rendimiento de "pipelined decoding" en modelos pequeños en RTX 4050?
+- ¿Qué otros ajustes de hilos o grupos mejoran la velocidad en modelos 4 bits en tarjetas sm_89?

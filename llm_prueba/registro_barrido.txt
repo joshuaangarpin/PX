@@ -1,0 +1,57 @@
+===== Prueba honesta de la v2 - 8 bloques distintos =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+Pesos comprimidos por bloque: 23.2 MB (en 16 bits eran 82.6 MB)
+B4 v2b) forma PX con 4 bits, 8 bloques distintos (sin ayuda de la cache): 0.143 ms por bloque | 162 GB/s efectivos
+Diferencia con la referencia descomprimida: 1.06e-04 | error que mete la compresion en los pesos: 9.7%
+28 bloques MLP: 4.01 ms por palabra
+Ollama (prueba 1): 986 MB por palabra en 7.6 ms = 130 GB/s efectivos con el modelo completo
+
+===== Barrido de 36 variantes =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+Pesos por bloque: 23.2 MB | 8 bloques distintos que se turnan (186 MB) | referencia Ollama: 130 GB/s
+variante | hilos/fila | bytes/hilo | hilos/grupo | desenrollar | ms/bloque | GB/s | resultado
+ 1 |  8 |  4 | 128 | 1 | 0.3054 |    76 | OK
+ 2 |  8 |  4 | 128 | 2 | 0.1786 |   130 | OK
+ 3 |  8 |  4 | 256 | 1 | 0.3162 |    73 | OK
+ 4 |  8 |  4 | 256 | 2 | 0.1860 |   125 | OK
+ 5 |  8 |  8 | 128 | 1 | 0.1683 |   138 | OK
+ 6 |  8 |  8 | 128 | 2 | 0.1680 |   138 | OK
+ 7 |  8 |  8 | 256 | 1 | 0.1770 |   131 | OK
+ 8 |  8 |  8 | 256 | 2 | 0.1774 |   131 | OK
+ 9 |  8 | 16 | 128 | 1 | 0.1507 |   154 | OK
+10 |  8 | 16 | 128 | 2 | 0.1566 |   148 | OK
+11 |  8 | 16 | 256 | 1 | 0.1975 |   118 | OK
+12 |  8 | 16 | 256 | 2 | 0.1839 |   126 | OK
+13 | 16 |  4 | 128 | 1 | 0.1634 |   142 | OK
+14 | 16 |  4 | 128 | 2 | 0.1352 |   172 | OK
+15 | 16 |  4 | 256 | 1 | 0.1684 |   138 | OK
+16 | 16 |  4 | 256 | 2 | 0.1429 |   162 | OK
+17 | 16 |  8 | 128 | 1 | 0.1367 |   170 | OK
+18 | 16 |  8 | 128 | 2 | 0.1355 |   171 | OK
+19 | 16 |  8 | 256 | 1 | 0.1394 |   167 | OK
+20 | 16 |  8 | 256 | 2 | 0.1414 |   164 | OK
+21 | 16 | 16 | 128 | 1 | 0.1534 |   151 | OK
+22 | 16 | 16 | 128 | 2 | 0.1592 |   146 | OK
+23 | 16 | 16 | 256 | 1 | 0.1679 |   138 | OK
+24 | 16 | 16 | 256 | 2 | 0.1720 |   135 | OK
+25 | 32 |  4 | 128 | 1 | 0.1453 |   160 | OK
+26 | 32 |  4 | 128 | 2 | 0.1355 |   171 | OK
+27 | 32 |  4 | 256 | 1 | 0.1422 |   163 | OK
+28 | 32 |  4 | 256 | 2 | 0.1454 |   160 | OK
+29 | 32 |  8 | 128 | 1 | 0.1365 |   170 | OK
+30 | 32 |  8 | 128 | 2 | 0.1375 |   169 | OK
+31 | 32 |  8 | 256 | 1 | 0.1398 |   166 | OK
+32 | 32 |  8 | 256 | 2 | 0.1453 |   160 | OK
+33 | 32 | 16 | 128 | 1 | 0.1622 |   143 | OK
+34 | 32 | 16 | 128 | 2 | 0.1610 |   144 | OK
+35 | 32 | 16 | 256 | 1 | 0.1840 |   126 | OK
+36 | 32 | 16 | 256 | 2 | 0.1876 |   124 | OK
+
+MEJOR: variante 14 (hilos/fila 16, bytes/hilo 4, hilos/grupo 128, desenrollar 2): 0.1352 ms por bloque, 172 GB/s
+28 bloques MLP: 3.79 ms por palabra | Ollama, modelo completo: 7.6 ms por palabra (130 GB/s)
+PEOR correcta: variante 3 con 73 GB/s
+LISTO 

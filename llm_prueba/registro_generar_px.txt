@@ -1,0 +1,112 @@
+GENERAR CON LA PX vs OLLAMA  (2026-11-09 16:13)
+64 palabras por pregunta, temperatura 0, pesos reales Q4_K_M de Ollama, mismo momento
+
+PREGUNTA: ¿Cuál es la capital de Francia?
+  PX:     'Clay Roobitementendon môüt�'
+  PX:     10.15 ms por palabra (9 palabras, reloj de pared)
+  Ollama: 'La capital de Francia es París.'
+  Ollama: 10.25 ms por palabra (10 palabras)
+  -> texto DIFERENTE desde la letra 1
+
+PREGUNTA: Explica en una frase qué es una viga de acero.
+  PX:     ':1/ 或将(/oj..V4那里起 �阳县还标淮评短注脚是错2007. 100% numericlicenseing/ and/ 12. \r\n'
+  PX:     10.07 ms por palabra (46 palabras, reloj de pared)
+  Ollama: 'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios.'
+  Ollama: 9.34 ms por palabra (47 palabras)
+  -> texto DIFERENTE desde la letra 1
+
+PREGUNTA: Write a haiku about winter in Quebec.
+  PX:     ", m. 132.'sow. B无文件死它的在拓叶儿黎20"
+  PX:     9.44 ms por palabra (22 palabras, reloj de pared)
+  Ollama: 'Snowflakes dance in the air,\nFrosty trees stand silent, proud,\nWinter whispers, Quebec.'
+  Ollama: 9.12 ms por palabra (23 palabras)
+  -> texto DIFERENTE desde la letra 1
+
+RESUMEN: PX 9.88 ms por palabra (reloj de pared, trayendo cada palabra)
+         PX solo la cuenta en la tarjeta: 9.95 ms
+         preparar la PX (cargar pesos, referencia, grafo): 2 s
+         Ollama 9.57 ms por palabra (su propio cronometro, eval_duration)
+         textos iguales: 0 de 3
+         PX MAS LENTA (+3.3 %)
+======================================================================
+GENERAR CON LA PX vs OLLAMA  (2026-11-09 16:21)
+64 palabras por pregunta, temperatura 0, pesos reales Q4_K_M de Ollama, mismo momento
+
+PREGUNTA: ¿Cuál es la capital de Francia?
+  PX:     'La capital de Francia es París.'
+  PX:     7.99 ms por palabra (9 palabras, reloj de pared)
+  Ollama: 'La capital de Francia es París.'
+  Ollama: 8.24 ms por palabra (10 palabras)
+  -> texto IGUAL
+
+PREGUNTA: Explica en una frase qué es una viga de acero.
+  PX:     'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios.'
+  PX:     8.26 ms por palabra (46 palabras, reloj de pared)
+  Ollama: 'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios.'
+  Ollama: 8.59 ms por palabra (47 palabras)
+  -> texto IGUAL
+
+PREGUNTA: Write a haiku about winter in Quebec.
+  PX:     "Snowflakes dance in the air,\nFrosty trees whisper to the night,\nQuebec's winter embrace."
+  PX:     8.08 ms por palabra (22 palabras, reloj de pared)
+  Ollama: 'Snowflakes dance in the air,\nFrosty trees stand silent, proud,\nWinter whispers, Quebec.'
+  Ollama: 8.31 ms por palabra (23 palabras)
+  -> texto DIFERENTE desde la letra 43
+
+RESUMEN: PX 8.11 ms por palabra (reloj de pared, trayendo cada palabra)
+         PX solo la cuenta en la tarjeta: 7.81 ms
+         preparar la PX (cargar pesos, referencia, grafo): 1 s
+         Ollama 8.38 ms por palabra (su propio cronometro, eval_duration)
+         textos iguales: 2 de 3
+         PX MAS RAPIDA (-3.2 %)
+======================================================================
+GENERAR PX v1 (half) y v2 (float32) vs OLLAMA  (2026-11-09 17:34)
+hasta 64 palabras por pregunta, temperatura 0, pesos reales, mismo momento
+
+PREGUNTA: ¿Cuál es la capital de Francia?
+  Ollama            8.74 ms  'La capital de Francia es París.'
+  PX v1 (half)      8.09 ms  'La capital de Francia es París.'  -> IGUAL a Ollama
+  PX v2 (float32)   8.12 ms  'La capital de Francia es París.'  -> IGUAL a Ollama
+
+PREGUNTA: Explica en una frase qué es una viga de acero.
+  Ollama            8.59 ms  'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios.'
+  PX v1 (half)      8.25 ms  'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios.'  -> IGUAL a Ollama
+  PX v2 (float32)   8.32 ms  'Una viga de acero es un tipo de estructura metálica utilizada para soportar cargas y transferir fuerzas en edificios, edificios, edificios y otros edificios.'  -> IGUAL a Ollama
+
+PREGUNTA: Write a haiku about winter in Quebec.
+  Ollama            9.19 ms  'Snowflakes dance in the air,\nFrosty trees stand silent, proud,\nWinter whispers, Quebec.'
+  PX v1 (half)      8.12 ms  "Snowflakes dance in the air,\nFrosty trees whisper to the night,\nQuebec's winter embrace."  -> DIFERENTE
+  PX v2 (float32)   8.27 ms  'Snowflakes dance in the air,\nFrosty trees stand silent, proud,\nWinter whispers, Quebec.'  -> IGUAL a Ollama
+
+RESUMEN (ms por palabra, reloj de pared):
+  Ollama           8.84 ms
+  PX v1 (half)     8.15 ms  (solo tarjeta 7.90 ms)  textos iguales a Ollama: 2 de 3
+  PX v2 (float32)  8.24 ms  (solo tarjeta 8.08 ms)  textos iguales a Ollama: 3 de 3
+======================================================================
+TEXTOS LARGOS: PX v2 (float32) vs OLLAMA  (2026-11-09 18:45)
+hasta 128 palabras de respuesta, temperatura 0, pesos reales, mismo momento
+
+CASO CORTO: 3 dias de bitacora, pregunta de 147 fichas (Ollama conto 147)
+  Ollama:  8.99 ms por palabra (120 palabras)
+  PX v2:   8.21 ms por palabra (119 palabras)  -> texto DIFERENTE desde la letra 195 de 370
+  Ollama dijo: 'Resumen de la bitacora:\n\n1. El trabajo se realizó en tres días.\n2. El clima varió: nieve en el primer día, soleado en el segundo y nublado en el tercer día.\n3. La cantidad de concreto utilizado varió: 8 m3 en el primer día, 30 m3 en el segundo y 5 m3 en el tercer día.\n\nDía con más trabajadores:\nEl d'
+  PX dijo:     'Resumen de la bitacora:\n\n1. El trabajo se realizó en tres días.\n2. El clima varió: nieve en el primer día, soleado en el segundo y nublado en el tercer día.\n3. La cantidad de concreto utilizado fue: 8 m³ en el primer día, 30 m³ en el segundo y 5 m³ en el tercer día.\n\nDía con más trabajadores:\nEl día'
+
+CASO MEDIO: 11 dias de bitacora, pregunta de 446 fichas (Ollama conto 446)
+  Ollama:  9.27 ms por palabra (117 palabras)
+  PX v2:   8.12 ms por palabra (117 palabras)  -> texto IGUAL
+  Ollama dijo: 'Resumen de la bitacora:\n\n1. La obra se realizó en Quebec durante 11 días.\n2. El clima varió significativamente, desde nieve y viento en algunos días hasta soleado y lluvia en otros.\n3. La cantidad de concreto utilizado varió entre 8 m3 en el primer día y 22 m3 en el último día.\n\nDía con más trabajad'
+  PX dijo:     'Resumen de la bitacora:\n\n1. La obra se realizó en Quebec durante 11 días.\n2. El clima varió significativamente, desde nieve y viento en algunos días hasta soleado y lluvia en otros.\n3. La cantidad de concreto utilizado varió entre 8 m3 en el primer día y 22 m3 en el último día.\n\nDía con más trabajad'
+
+CASO LARGO: 22 dias de bitacora, pregunta de 868 fichas (Ollama conto 868)
+  Ollama:  9.14 ms por palabra (115 palabras)
+  PX v2:   8.42 ms por palabra (98 palabras)  -> texto DIFERENTE desde la letra 40 de 390
+  Ollama dijo: 'Resumen de la bitacora:\n\n1. La obra se realizó en varias etapas, con diferentes tipos de trabajo y condiciones climáticas.\n2. El número de trabajadores varió según el tipo de trabajo y la temperatura.\n3. El día con más trabajadores fue el 12 de diciembre, con 21 m3 de concreto y 14 trabajadores.\n\nEl'
+  PX dijo:     'Resumen de la bitacora:\n\n1. La obra se desarrolló en 22 días.\n2. El clima varió significativamente, desde nieve y viento hasta lluvia y nublado.\n3. El número de trabajadores varió entre 5 y 13, dependiendo del día.\n\nDía con más trabajadores:\nDía 16: 12 trabajadores debido a la lluvia fuerte.'
+
+RESUMEN (ms por palabra):
+  corto  ( 147 fichas): Ollama  8.99  PX v2  8.21  -> PX -8.7 %
+  medio  ( 446 fichas): Ollama  9.27  PX v2  8.12  -> PX -12.3 %
+  largo  ( 868 fichas): Ollama  9.14  PX v2  8.42  -> PX -7.9 %
+  textos iguales a Ollama: 1 de 3
+======================================================================

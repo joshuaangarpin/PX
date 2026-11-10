@@ -1,0 +1,15 @@
+== Mon 11/09/2026  9:51:10.15 ==
+Corrida 1: 256 palabras en 2.60 s = 98.5 palabras/s
+Corrida 2: 256 palabras en 2.39 s = 107.3 palabras/s
+Corrida 3: 256 palabras en 2.20 s = 116.5 palabras/s
+Ollama (qwen2.5:1.5b): media 107.5 palabras por segundo = 9.3 ms por palabra (modelo completo, 28 bloques)
+== Mon 11/09/2026  9:52:02.36 ==
+Corrida 1: 256 palabras en 2.14 s = 119.4 palabras/s
+Corrida 2: 256 palabras en 2.21 s = 116.0 palabras/s
+Corrida 3: 256 palabras en 2.22 s = 115.5 palabras/s
+Ollama (qwen2.5:1.5b): media 117.0 palabras por segundo = 8.5 ms por palabra (modelo completo, 28 bloques)
+== Mon 11/09/2026  9:52:29.45 ==
+Corrida 1: 256 palabras en 2.15 s = 119.3 palabras/s
+Corrida 2: 256 palabras en 2.18 s = 117.5 palabras/s
+Corrida 3: 256 palabras en 2.17 s = 118.2 palabras/s
+Ollama (qwen2.5:1.5b): media 118.4 palabras por segundo = 8.4 ms por palabra (modelo completo, 28 bloques)

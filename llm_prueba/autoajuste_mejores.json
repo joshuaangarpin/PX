@@ -1,0 +1,1 @@
+{"mlp": {"hilos_fila": 32, "bytes_hilo": 4, "hilos_grupo": 512, "desenrollar": 2, "norma_aparte": 0}, "att1024": {"warps_bloque": 4, "trozo": 64, "L": 1024}, "att4096": {"warps_bloque": 4, "trozo": 128, "L": 4096}}

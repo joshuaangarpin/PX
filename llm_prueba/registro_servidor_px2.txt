@@ -1,0 +1,223 @@
+PRUEBA SERVIDOR PX2 (herramientas) vs OLLAMA  (2026-11-10 20:50)
+
+== Parte 1: plantilla (prompt_eval_count debe ser igual) ==
+  conversacion 1: Ollama 34 fichas, PX2 34 fichas -> IGUAL
+  conversacion 2: Ollama 185 fichas, PX2 200 fichas -> DIFERENTE
+  conversacion 3: Ollama 26 fichas, PX2 26 fichas -> IGUAL
+  conversacion 4: Ollama 185 fichas, PX2 200 fichas -> DIFERENTE
+  conversacion 5: Ollama 240 fichas, PX2 260 fichas -> DIFERENTE
+  resultado: 2 de 5 iguales
+
+== Parte 2: tool_calls (mismo nombre y argumentos, temperatura 0) ==
+  pregunta 1: 'Dime el clima de Quebec.'
+    Ollama tool_calls: [{'id': 'call_x9zuoaq6', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 2: 'Cual es la temperatura en Montreal en fahrenheit?'
+    Ollama tool_calls: [{'id': 'call_mv6ked64', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    -> IGUAL
+  pregunta 3: 'Necesito saber el clima de Paris.'
+    Ollama tool_calls: [{'id': 'call_xampisdv', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 4: 'Hola, como estas?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 5: 'Dame el clima de Tokio y de Nueva York.'
+    Ollama tool_calls: [{'id': 'call_f3cngvmh', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Tokio', 'unidad': 'celsius'}}}, {'id': 'call_b5ek9vti', 'function': {'index': 1, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    -> DIFERENTE
+  pregunta 6: 'Que clima hace en Toronto hoy?'
+    Ollama tool_calls: [{'id': 'call_ndhwntp4', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    -> IGUAL
+  pregunta 7: 'Cuanto es 2 + 2?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 8: 'Clima de Vancouver en celsius por favor.'
+    Ollama tool_calls: [{'id': 'call_k6zooc22', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 9: 'Dime el clima actual de Ottawa.'
+    Ollama tool_calls: [{'id': 'call_k4ckqvwc', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 10: 'Como esta el tiempo en Halifax?'
+    Ollama tool_calls: [{'id': 'call_gv7crjee', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Halifax', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: None
+    -> DIFERENTE
+
+  resultado: 8 de 10 iguales
+======================================================================
+PRUEBA SERVIDOR PX2 (herramientas) vs OLLAMA  (2026-11-10 20:52)
+
+== Parte 1: plantilla (prompt_eval_count debe ser igual) ==
+  conversacion 1: Ollama 34 fichas, PX2 34 fichas -> IGUAL
+  conversacion 2: Ollama 185 fichas, PX2 199 fichas -> DIFERENTE
+  conversacion 3: Ollama 26 fichas, PX2 26 fichas -> IGUAL
+  conversacion 4: Ollama 185 fichas, PX2 199 fichas -> DIFERENTE
+  conversacion 5: Ollama 240 fichas, PX2 259 fichas -> DIFERENTE
+  resultado: 2 de 5 iguales
+
+== Parte 2: tool_calls (mismo nombre y argumentos, temperatura 0) ==
+  pregunta 1: 'Dime el clima de Quebec.'
+    Ollama tool_calls: [{'id': 'call_rq466l10', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 2: 'Cual es la temperatura en Montreal en fahrenheit?'
+    Ollama tool_calls: [{'id': 'call_swpnn2cl', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    -> IGUAL
+  pregunta 3: 'Necesito saber el clima de Paris.'
+    Ollama tool_calls: [{'id': 'call_tdwf2ztj', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 4: 'Hola, como estas?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 5: 'Dame el clima de Tokio y de Nueva York.'
+    Ollama tool_calls: [{'id': 'call_8rauv7tv', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Tokio', 'unidad': 'celsius'}}}, {'id': 'call_h3cjzfkv', 'function': {'index': 1, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Tokio', 'unidad': 'celsius'}}}, {'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 6: 'Que clima hace en Toronto hoy?'
+    Ollama tool_calls: [{'id': 'call_5hbe6h7x', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto', 'unidad': 'celsius'}}}]
+    -> DIFERENTE
+  pregunta 7: 'Cuanto es 2 + 2?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 8: 'Clima de Vancouver en celsius por favor.'
+    Ollama tool_calls: [{'id': 'call_6znnv83r', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 9: 'Dime el clima actual de Ottawa.'
+    Ollama tool_calls: [{'id': 'call_0fij2cpj', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 10: 'Como esta el tiempo en Halifax?'
+    Ollama tool_calls: [{'id': 'call_garnhwsj', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Halifax', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: None
+    -> DIFERENTE
+
+  resultado: 8 de 10 iguales
+======================================================================
+PRUEBA SERVIDOR PX2 (herramientas) vs OLLAMA  (2026-11-10 21:11)
+
+== Parte 1: plantilla (prompt_eval_count debe ser igual) ==
+  conversacion 1: Ollama 34 fichas, PX2 34 fichas -> IGUAL
+  conversacion 2: Ollama 185 fichas, PX2 200 fichas -> DIFERENTE
+  conversacion 3: Ollama 26 fichas, PX2 26 fichas -> IGUAL
+  conversacion 4: Ollama 185 fichas, PX2 200 fichas -> DIFERENTE
+  conversacion 5: Ollama 240 fichas, PX2 260 fichas -> DIFERENTE
+  resultado: 2 de 5 iguales
+
+== Parte 2: tool_calls (mismo nombre y argumentos, temperatura 0) ==
+  pregunta 1: 'Dime el clima de Quebec.'
+    Ollama tool_calls: [{'id': 'call_s28bqs03', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'unidad': 'celsius', 'ciudad': 'Quebec'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 2: 'Cual es la temperatura en Montreal en fahrenheit?'
+    Ollama tool_calls: [{'id': 'call_q58skmh5', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    -> IGUAL
+  pregunta 3: 'Necesito saber el clima de Paris.'
+    Ollama tool_calls: [{'id': 'call_ehwkv8tf', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 4: 'Hola, como estas?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 5: 'Dame el clima de Tokio y de Nueva York.'
+    Ollama tool_calls: [{'id': 'call_la71xtuy', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'unidad': 'celsius', 'ciudad': 'Tokio'}}}, {'id': 'call_wfi5alni', 'function': {'index': 1, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Tokio', 'unidad': 'celsius'}}}, {'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 6: 'Que clima hace en Toronto hoy?'
+    Ollama tool_calls: [{'id': 'call_lk8wcwgq', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    -> IGUAL
+  pregunta 7: 'Cuanto es 2 + 2?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 8: 'Clima de Vancouver en celsius por favor.'
+    Ollama tool_calls: [{'id': 'call_3efp37ce', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'unidad': 'celsius', 'ciudad': 'Vancouver'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 9: 'Dime el clima actual de Ottawa.'
+    Ollama tool_calls: [{'id': 'call_x7dhgbxx', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 10: 'Como esta el tiempo en Halifax?'
+    Ollama tool_calls: [{'id': 'call_g4r0clnf', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'unidad': 'celsius', 'ciudad': 'Halifax'}}}]
+    PX2    tool_calls: None
+    -> DIFERENTE
+
+  resultado: 9 de 10 iguales
+======================================================================
+PRUEBA SERVIDOR PX2 (herramientas) vs OLLAMA  (2026-11-10 21:30)
+
+== Parte 1: plantilla (prompt_eval_count debe ser igual) ==
+  conversacion 1: Ollama 34 fichas, PX2 34 fichas -> IGUAL
+  conversacion 2: Ollama 185 fichas, PX2 200 fichas -> DIFERENTE
+  conversacion 3: Ollama 26 fichas, PX2 26 fichas -> IGUAL
+  conversacion 4: Ollama 185 fichas, PX2 200 fichas -> DIFERENTE
+  conversacion 5: Ollama 240 fichas, PX2 260 fichas -> DIFERENTE
+  resultado: 2 de 5 iguales
+
+== Parte 2: tool_calls (mismo nombre y argumentos, temperatura 0) ==
+  pregunta 1: 'Dime el clima de Quebec.'
+    Ollama tool_calls: [{'id': 'call_5p90trfp', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Quebec', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 2: 'Cual es la temperatura en Montreal en fahrenheit?'
+    Ollama tool_calls: [{'id': 'call_jwztwr3e', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Montreal', 'unidad': 'fahrenheit'}}}]
+    -> IGUAL
+  pregunta 3: 'Necesito saber el clima de Paris.'
+    Ollama tool_calls: [{'id': 'call_vp1k32xw', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Paris', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 4: 'Hola, como estas?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 5: 'Dame el clima de Tokio y de Nueva York.'
+    Ollama tool_calls: [{'id': 'call_4okyh9ef', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'unidad': 'celsius', 'ciudad': 'Tokio'}}}, {'id': 'call_3e8giupm', 'function': {'index': 1, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Tokio', 'unidad': 'celsius'}}}, {'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Nueva York', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 6: 'Que clima hace en Toronto hoy?'
+    Ollama tool_calls: [{'id': 'call_3g276iwa', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Toronto'}}}]
+    -> IGUAL
+  pregunta 7: 'Cuanto es 2 + 2?'
+    Ollama tool_calls: None
+    PX2    tool_calls: None
+    -> IGUAL
+  pregunta 8: 'Clima de Vancouver en celsius por favor.'
+    Ollama tool_calls: [{'id': 'call_3edce5nt', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Vancouver', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 9: 'Dime el clima actual de Ottawa.'
+    Ollama tool_calls: [{'id': 'call_z1g5ei86', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: [{'function': {'name': 'obtener_clima', 'arguments': {'ciudad': 'Ottawa', 'unidad': 'celsius'}}}]
+    -> IGUAL
+  pregunta 10: 'Como esta el tiempo en Halifax?'
+    Ollama tool_calls: [{'id': 'call_aa3r5rjf', 'function': {'index': 0, 'name': 'obtener_clima', 'arguments': {'ciudad': 'Halifax', 'unidad': 'celsius'}}}]
+    PX2    tool_calls: None
+    -> DIFERENTE
+
+  resultado: 9 de 10 iguales
+======================================================================
+PRUEBA CONTEXTO 4096 (80 dias, ~3000 fichas)
+Ollama prompt_eval_count=3051
+PX2    prompt_eval_count=3051
+Ollama: 'Resumen de la bitacora:\n\n1. **Cantidad de Trabajadores**: La cantidad de trabajadores varió de 4 a 14 trabajadores por día, con un promedio de 9 trabajadores.\n\n2. **Temperatura**: La temperatura varió de -9°C a 24°C, con un promedio de 10°C.\n\n3. **Tipo de Trabajo**: El trabajo se dividía en colado de concre'
+PX2   : 'Resumen de la bitacora:\n\n1. **Cantidad de Trabajadores**: La cantidad de trabajadores varía de 4 a 14 trabajadores por día, con un promedio de 9 trabajadores.\n\n2. **Temperatura**: La temperatura oscila entre -9°C y 24°C, con un promedio de 10°C.\n\n3. **Tipo de Trabajo**: El trabajo se divide principalmente entre colado de concre'
+IGUAL: False
+======================================================================

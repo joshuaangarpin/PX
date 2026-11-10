@@ -1,0 +1,18 @@
+
+===== 2026-10-20 22:17:09 | modelo qwen3:4b-instruct
+Descripcion: 5=5
+  intento 1: PXL y numeros correctos
+Ecuaciones propuestas (LEELAS: la PX comprueba los numeros, no si la fisica es la correcta):
+problema igualdad
+variables  x = 1, v = 0
+parametro  k entre 0.5 y 2
+parametro  mu log entre 1 y 1000
+parametro  g = 9.81
+tiempo     de 0 a 10
+d x = v
+d v = -k*x + mu*exp(-g*t) + 9.81*sin(max(0, x))
+tolerancia_absoluta 1e-12
+
+Motor C99 guardado: propuestas/motor_igualdad.c
+PX en NVIDIA GeForce RTX 4050 Laptop GPU: 2000 sistemas, tol 1e-06, 2.76 s, 3934 evaluaciones por sistema, Reviewer DENTRO
+Comparacion con SciPy Radau 1e-12 en 16 sistemas: peor error = 0.15 de lo pedido -> CUMPLE

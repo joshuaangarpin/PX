@@ -1,0 +1,24 @@
+1. entrada (embed) error max: 0.0  (debe ser ~0)
+2. rope cos/sin error max: 0.0 0.0
+3. palabra completa (sin grafo) contra la referencia: error 4.50e-06, misma palabra: True, est despues = [11692, 1024] (debe ser [11692, 1024])
+3. palabra completa (con grafo) contra la referencia: error 4.50e-06, misma palabra: True, est despues = [11692, 1024] (debe ser [11692, 1024])
+  sin grafo: tras leer ficha, est = [49713, 1]  top5 = [49713, 8088, 2986, 777, 61459]
+  sin grafo: tras leer ficha, est = [4756, 2]  top5 = [4756, 4849, 259, 24093, 1506]
+  sin grafo: tras leer ficha, est = [264, 3]  top5 = [264, 220, 279, 429, 458]
+  sin grafo: tras leer ficha, est = [11, 4]  top5 = [11, 320, 8204, 13, 1055]
+sin grafo: genero [2677, 14, 27057] (la referencia del procesador dio [12095, 13, 576])
+  con grafo: tras leer ficha, est = [5197, 1]  top5 = [5197, 11417, 58826, 2624, 4412]
+  con grafo: tras leer ficha, est = [354, 2]  top5 = [354, 3404, 291, 533, 5930]
+  con grafo: tras leer ficha, est = [279, 3]  top5 = [279, 264, 1817, 220, 458]
+  con grafo: tras leer ficha, est = [2717, 4]  top5 = [2717, 64, 11006, 220, 31724]
+con grafo: genero [5566, 264, 6672] (la referencia del procesador dio [12095, 13, 576])
+  sin grafo: tras leer ficha, est = [4226, 1]  top5 = [4226, 220, 1156, 2701, 2692]
+  sin grafo: tras leer ficha, est = [315, 2]  top5 = [315, 3283, 9720, 2783, 6524]
+  sin grafo: tras leer ficha, est = [279, 3]  top5 = [279, 264, 8907, 6323, 458]
+  sin grafo: tras leer ficha, est = [374, 4]  top5 = [374, 11, 323, 702, 572]
+sin grafo: genero [12095, 13, 576] (la referencia del procesador dio [12095, 13, 576])
+  con grafo: tras leer ficha, est = [4226, 1]  top5 = [4226, 220, 1156, 2701, 2692]
+  con grafo: tras leer ficha, est = [315, 2]  top5 = [315, 3283, 9720, 2783, 6524]
+  con grafo: tras leer ficha, est = [279, 3]  top5 = [279, 264, 8907, 6323, 458]
+  con grafo: tras leer ficha, est = [374, 4]  top5 = [374, 11, 323, 702, 572]
+con grafo: genero [12095, 13, 576] (la referencia del procesador dio [12095, 13, 576])

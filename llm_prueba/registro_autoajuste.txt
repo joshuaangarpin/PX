@@ -1,0 +1,702 @@
+Inicio: Sun 11/08/2026 21:19:22.58 
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU | pruebas: 1000 | MLP 4 bits: 23.2 MB por bloque, 8 bloques distintos
+[  25/1000] mlp      A {'hilos_fila': 4, 'bytes_hilo': 8, 'hilos_grupo': 64, 'desenrollar': 1, 'norma_aparte': 0} -> 0.3123 ms,    74 GB/s, error 2.3e-04 OK | 0.16 s esta prueba | 0.0 min en total | quedan ~1.9 min
+[  50/1000] mlp      A {'hilos_fila': 4, 'bytes_hilo': 16, 'hilos_grupo': 64, 'desenrollar': 1, 'norma_aparte': 1} -> 0.1819 ms,   128 GB/s, error 2.3e-04 OK | 0.02 s esta prueba | 0.1 min en total | quedan ~1.4 min
+[  75/1000] mlp      A {'hilos_fila': 8, 'bytes_hilo': 4, 'hilos_grupo': 64, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1787 ms,   130 GB/s, error 2.3e-04 OK | 0.23 s esta prueba | 0.1 min en total | quedan ~1.2 min
+[ 100/1000] mlp      A {'hilos_fila': 8, 'bytes_hilo': 8, 'hilos_grupo': 64, 'desenrollar': 2, 'norma_aparte': 1} -> 0.1698 ms,   137 GB/s, error 2.3e-04 OK | 0.02 s esta prueba | 0.1 min en total | quedan ~1.0 min
+[ 125/1000] mlp      A {'hilos_fila': 8, 'bytes_hilo': 16, 'hilos_grupo': 64, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1608 ms,   144 GB/s, error 1.1e-04 OK | 0.36 s esta prueba | 0.1 min en total | quedan ~1.0 min
+[ 150/1000] mlp      A {'hilos_fila': 16, 'bytes_hilo': 4, 'hilos_grupo': 64, 'desenrollar': 4, 'norma_aparte': 1} -> 0.1504 ms,   154 GB/s, error 1.1e-04 OK | 0.02 s esta prueba | 0.2 min en total | quedan ~0.9 min
+[ 175/1000] mlp      A {'hilos_fila': 16, 'bytes_hilo': 8, 'hilos_grupo': 128, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1392 ms,   167 GB/s, error 2.3e-04 OK | 0.02 s esta prueba | 0.2 min en total | quedan ~0.8 min
+[ 200/1000] mlp      A {'hilos_fila': 16, 'bytes_hilo': 16, 'hilos_grupo': 128, 'desenrollar': 1, 'norma_aparte': 1} -> 0.1645 ms,   141 GB/s, error 1.1e-04 OK | 0.02 s esta prueba | 0.2 min en total | quedan ~0.8 min
+[ 225/1000] mlp      A {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1383 ms,   168 GB/s, error 1.1e-04 OK | 0.02 s esta prueba | 0.2 min en total | quedan ~0.7 min
+[ 250/1000] mlp      A {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 1} -> 0.1434 ms,   162 GB/s, error 2.3e-04 OK | 0.02 s esta prueba | 0.2 min en total | quedan ~0.7 min
+[ 275/1000] mlp      A {'hilos_fila': 32, 'bytes_hilo': 16, 'hilos_grupo': 128, 'desenrollar': 4, 'norma_aparte': 0} -> 0.2041 ms,   114 GB/s, error 1.1e-04 OK | 0.02 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 289/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 290/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 291/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1366 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 292/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1376 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 293/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1374 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 294/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1368 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 295/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1377 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 296/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1389 ms,   167 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.2 min en total | quedan ~0.6 min
+[ 297/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1414 ms,   164 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 298/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1409 ms,   165 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 299/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1400 ms,   166 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 300/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1393 ms,   167 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 301/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1403 ms,   166 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 302/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1395 ms,   166 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 303/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1410 ms,   165 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 304/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1623 ms,   143 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 305/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1662 ms,   140 GB/s, error 1.1e-04 OK | 0.04 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 306/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1665 ms,   140 GB/s, error 1.1e-04 OK | 0.04 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 307/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1648 ms,   141 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 308/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 128, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1658 ms,   140 GB/s, error 1.1e-04 OK | 0.04 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 309/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 256, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1486 ms,   156 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 310/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 256, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1486 ms,   156 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 311/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 256, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1489 ms,   156 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 312/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 256, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1496 ms,   155 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 313/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 256, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1489 ms,   156 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 314/1000] mlp      B {'hilos_fila': 16, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1459 ms,   159 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 315/1000] mlp      B {'hilos_fila': 16, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1438 ms,   162 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 316/1000] mlp      B {'hilos_fila': 16, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1429 ms,   163 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 317/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1438 ms,   162 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 318/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1444 ms,   161 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 319/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 8, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1425 ms,   163 GB/s, error 2.3e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 320/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 256, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1419 ms,   164 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 321/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 256, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1418 ms,   164 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 322/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 256, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1437 ms,   162 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 323/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1457 ms,   159 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 324/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1462 ms,   159 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 325/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 1, 'norma_aparte': 0} -> 0.1454 ms,   160 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.6 min
+[ 326/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1419 ms,   164 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 327/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1423 ms,   163 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 328/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 4, 'norma_aparte': 0} -> 0.1411 ms,   165 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 329/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 1} -> 0.1404 ms,   165 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 330/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 1} -> 0.1403 ms,   166 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 331/1000] mlp      B {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 1} -> 0.1397 ms,   166 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 350/1000] atencion A {'warps_bloque': 8, 'trozo': 32, 'L': 1024} -> 0.0288 ms,    36 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 356/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0374 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 357/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0234 ms,    45 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 358/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0249 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 359/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0316 ms,    33 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 360/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0337 ms,    31 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 361/1000] atencion B {'warps_bloque': 8, 'trozo': 32, 'L': 1024} -> 0.0246 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 362/1000] atencion B {'warps_bloque': 8, 'trozo': 32, 'L': 1024} -> 0.0255 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 363/1000] atencion B {'warps_bloque': 8, 'trozo': 32, 'L': 1024} -> 0.0233 ms,    45 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 364/1000] atencion B {'warps_bloque': 8, 'trozo': 32, 'L': 1024} -> 0.0220 ms,    48 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 365/1000] atencion B {'warps_bloque': 8, 'trozo': 32, 'L': 1024} -> 0.0187 ms,    56 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 366/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 1024} -> 0.0227 ms,    46 GB/s, error 3.4e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 367/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 1024} -> 0.0236 ms,    44 GB/s, error 3.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 368/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 1024} -> 0.0243 ms,    43 GB/s, error 3.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 369/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 1024} -> 0.0170 ms,    62 GB/s, error 3.4e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 370/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 1024} -> 0.0365 ms,    29 GB/s, error 3.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 371/1000] atencion B {'warps_bloque': 1, 'trozo': 32, 'L': 1024} -> 0.0359 ms,    29 GB/s, error 2.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 372/1000] atencion B {'warps_bloque': 1, 'trozo': 32, 'L': 1024} -> 0.0359 ms,    29 GB/s, error 2.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 373/1000] atencion B {'warps_bloque': 1, 'trozo': 32, 'L': 1024} -> 0.0361 ms,    29 GB/s, error 2.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 374/1000] atencion B {'warps_bloque': 1, 'trozo': 32, 'L': 1024} -> 0.0356 ms,    29 GB/s, error 2.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 375/1000] atencion B {'warps_bloque': 1, 'trozo': 32, 'L': 1024} -> 0.0364 ms,    29 GB/s, error 2.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 376/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0272 ms,    38 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 377/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0301 ms,    35 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 378/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0222 ms,    47 GB/s, error 4.1e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.5 min
+[ 379/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0269 ms,    39 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 380/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0259 ms,    40 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 381/1000] atencion B {'warps_bloque': 4, 'trozo': 32, 'L': 1024} -> 0.0180 ms,    58 GB/s, error 2.0e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 382/1000] atencion B {'warps_bloque': 4, 'trozo': 32, 'L': 1024} -> 0.0253 ms,    42 GB/s, error 2.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 383/1000] atencion B {'warps_bloque': 4, 'trozo': 32, 'L': 1024} -> 0.0212 ms,    49 GB/s, error 2.0e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 384/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0204 ms,    51 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 385/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0194 ms,    54 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 386/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0377 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 387/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 1024} -> 0.0330 ms,    32 GB/s, error 2.3e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 388/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 1024} -> 0.0332 ms,    32 GB/s, error 2.3e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 389/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 1024} -> 0.0356 ms,    29 GB/s, error 2.3e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 390/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0300 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 391/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0296 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 392/1000] atencion B {'warps_bloque': 8, 'trozo': 64, 'L': 1024} -> 0.0196 ms,    53 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 393/1000] atencion B {'warps_bloque': 4, 'trozo': 32, 'L': 1024} -> 0.0233 ms,    45 GB/s, error 2.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 394/1000] atencion B {'warps_bloque': 4, 'trozo': 32, 'L': 1024} -> 0.0252 ms,    42 GB/s, error 2.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 395/1000] atencion B {'warps_bloque': 4, 'trozo': 32, 'L': 1024} -> 0.0350 ms,    30 GB/s, error 2.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 396/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0273 ms,    38 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 397/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0287 ms,    37 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 398/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 1024} -> 0.0296 ms,    35 GB/s, error 4.1e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 400/1000] atencion A {'warps_bloque': 1, 'trozo': 64, 'L': 4096} -> 0.0433 ms,    97 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 423/1000] atencion B {'warps_bloque': 8, 'trozo': 256, 'L': 4096} -> 0.0358 ms,   117 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 424/1000] atencion B {'warps_bloque': 8, 'trozo': 256, 'L': 4096} -> 0.0354 ms,   118 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 425/1000] atencion B {'warps_bloque': 8, 'trozo': 256, 'L': 4096} -> 0.0348 ms,   120 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 426/1000] atencion B {'warps_bloque': 8, 'trozo': 256, 'L': 4096} -> 0.0354 ms,   118 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 427/1000] atencion B {'warps_bloque': 8, 'trozo': 256, 'L': 4096} -> 0.0342 ms,   123 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 428/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0333 ms,   126 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 429/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0337 ms,   124 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 430/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0339 ms,   124 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 431/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0337 ms,   124 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 432/1000] atencion B {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0341 ms,   123 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 433/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 4096} -> 0.0366 ms,   115 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 434/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 4096} -> 0.0364 ms,   115 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 435/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 4096} -> 0.0363 ms,   115 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 436/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 4096} -> 0.0363 ms,   116 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 437/1000] atencion B {'warps_bloque': 2, 'trozo': 64, 'L': 4096} -> 0.0369 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 438/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0370 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 439/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0375 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 440/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0369 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 441/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0374 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 442/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0368 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 443/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0394 ms,   106 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 444/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0394 ms,   106 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 445/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 446/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 447/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0401 ms,   105 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 448/1000] atencion B {'warps_bloque': 2, 'trozo': 128, 'L': 4096} -> 0.0447 ms,    94 GB/s, error 4.8e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.4 min
+[ 449/1000] atencion B {'warps_bloque': 2, 'trozo': 128, 'L': 4096} -> 0.0447 ms,    94 GB/s, error 4.8e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 450/1000] atencion B {'warps_bloque': 2, 'trozo': 128, 'L': 4096} -> 0.0440 ms,    95 GB/s, error 4.8e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 451/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0363 ms,   116 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 452/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0361 ms,   116 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 453/1000] atencion B {'warps_bloque': 8, 'trozo': 128, 'L': 4096} -> 0.0364 ms,   115 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 454/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0390 ms,   108 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 455/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0396 ms,   106 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 456/1000] atencion B {'warps_bloque': 4, 'trozo': 64, 'L': 4096} -> 0.0397 ms,   106 GB/s, error 4.4e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 457/1000] atencion B {'warps_bloque': 4, 'trozo': 256, 'L': 4096} -> 0.0431 ms,    97 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 458/1000] atencion B {'warps_bloque': 4, 'trozo': 256, 'L': 4096} -> 0.0430 ms,    97 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 459/1000] atencion B {'warps_bloque': 4, 'trozo': 256, 'L': 4096} -> 0.0426 ms,    98 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 460/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1334 ms,   174 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 461/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0381 ms,    27 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 462/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0377 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 463/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1347 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 464/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0267 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 465/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0380 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 466/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1347 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 467/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0377 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 468/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0373 ms,   113 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 469/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1351 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 470/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0250 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 471/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0380 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 472/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1365 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 473/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0405 ms,    26 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 474/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0400 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 475/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 476/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0232 ms,    45 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 477/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0388 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 478/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 479/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0359 ms,    29 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 480/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0398 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 481/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 482/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0253 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 483/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0370 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 484/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 485/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0421 ms,    25 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 486/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0400 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 487/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 488/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0197 ms,    53 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 489/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 490/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1360 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 491/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0367 ms,    29 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 492/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0392 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 493/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1347 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 494/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0373 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 495/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 496/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 497/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0242 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 498/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0401 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 499/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1381 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 500/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0331 ms,    32 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 501/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0371 ms,   113 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 502/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1342 ms,   173 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 503/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0275 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 504/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0335 ms,   125 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 505/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1351 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 506/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0357 ms,    29 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 507/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0414 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 508/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 509/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0373 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 510/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0387 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 511/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 512/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0344 ms,    30 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 513/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 514/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 515/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0385 ms,    27 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 516/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0400 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 517/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1379 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 518/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0422 ms,    25 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 519/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 520/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1349 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 521/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0271 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 522/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0382 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 523/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1367 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 524/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0320 ms,    33 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 525/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0404 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 526/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 527/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0370 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 528/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0406 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 529/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 530/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0251 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 531/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0369 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 532/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1355 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 533/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0459 ms,    23 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 534/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 535/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 536/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0175 ms,    60 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 537/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0385 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 538/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 539/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0306 ms,    34 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 540/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0387 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 541/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 542/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0292 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 543/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0376 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 544/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 545/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0251 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 546/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0374 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 547/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 548/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0434 ms,    24 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 549/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0407 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 550/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 551/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0313 ms,    33 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 552/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 553/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1374 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.3 min
+[ 554/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0196 ms,    53 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 555/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0384 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 556/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 557/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0463 ms,    23 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 558/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0369 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 559/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1349 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 560/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0424 ms,    25 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 561/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0387 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 562/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1347 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 563/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0292 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 564/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0377 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 565/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 566/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0322 ms,    33 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 567/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0372 ms,   113 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 568/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 569/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0327 ms,    32 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 570/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0377 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 571/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1366 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 572/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0406 ms,    26 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 573/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0398 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 574/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1353 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 575/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0287 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 576/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0380 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 577/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 578/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0273 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 579/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0375 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 580/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 581/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0312 ms,    34 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 582/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0368 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 583/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1353 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 584/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0270 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 585/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0359 ms,   117 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 586/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 587/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0410 ms,    26 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 588/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0396 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 589/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 590/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0271 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 591/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0383 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 592/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 593/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0446 ms,    24 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 594/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0380 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 595/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1348 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 596/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0276 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 597/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0374 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 598/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 599/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0389 ms,    27 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 600/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 601/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 602/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0253 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 603/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0384 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 604/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1353 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 605/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0336 ms,    31 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 606/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0377 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 607/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1351 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 608/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0279 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 609/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0375 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 610/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 611/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0183 ms,    57 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 612/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0357 ms,   118 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 613/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 614/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0248 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 615/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0389 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 616/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 617/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0336 ms,    31 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 618/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0398 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 619/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 620/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0312 ms,    34 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 621/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0394 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 622/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 623/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0206 ms,    51 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 624/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0374 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 625/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1358 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 626/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0279 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 627/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0376 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 628/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1353 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 629/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0209 ms,    50 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 630/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0376 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 631/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 632/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0260 ms,    40 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 633/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0407 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 634/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 635/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0256 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 636/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 637/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1358 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 638/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0416 ms,    25 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 639/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 640/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 641/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0429 ms,    24 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 642/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0376 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 643/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 644/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0280 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 645/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 646/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 647/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0272 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 648/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0397 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 649/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 650/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0273 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 651/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0388 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 652/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 653/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0272 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 654/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 655/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 656/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0449 ms,    23 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 657/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0361 ms,   116 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 658/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1343 ms,   173 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 659/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0210 ms,    50 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 660/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0366 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 661/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 662/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0300 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 663/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0394 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 664/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 665/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0336 ms,    31 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 666/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 667/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 668/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0352 ms,    30 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 669/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0400 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 670/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 671/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0277 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 672/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0387 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 673/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 674/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0451 ms,    23 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 675/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 676/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 677/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0288 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 678/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0383 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 679/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1365 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 680/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0467 ms,    22 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 681/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 682/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1348 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 683/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0182 ms,    58 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 684/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0384 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 685/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 686/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0443 ms,    24 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 687/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0403 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 688/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1353 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 689/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0246 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 690/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0388 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 691/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 692/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0253 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 693/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 694/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 695/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0192 ms,    55 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 696/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.2 min
+[ 697/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 698/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0352 ms,    30 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 699/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 700/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1360 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 701/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0215 ms,    49 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 702/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 703/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 704/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0370 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 705/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 706/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 707/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0307 ms,    34 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 708/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0365 ms,   115 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 709/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 710/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0286 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 711/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0382 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 712/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 713/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0447 ms,    23 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 714/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0396 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 715/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1378 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 716/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0483 ms,    22 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 717/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0387 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.3 min en total | quedan ~0.1 min
+[ 718/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1352 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 719/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0186 ms,    56 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 720/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0372 ms,   113 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 721/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 722/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0395 ms,    27 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 723/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 724/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1350 ms,   172 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 725/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0288 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 726/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0388 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 727/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 728/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0257 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 729/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0382 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 730/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 731/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0205 ms,    51 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 732/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0372 ms,   113 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 733/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 734/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0356 ms,    29 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 735/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0379 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 736/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 737/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0250 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 738/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0410 ms,   102 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 739/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1365 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 740/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0358 ms,    29 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 741/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0406 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 742/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 743/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0293 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 744/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0384 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 745/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1355 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 746/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0274 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 747/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0369 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 748/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 749/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0257 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 750/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0382 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 751/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1367 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 752/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0281 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 753/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0407 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 754/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 755/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0296 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 756/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0404 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 757/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 758/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0476 ms,    22 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 759/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0386 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 760/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1355 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 761/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0283 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 762/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0371 ms,   113 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 763/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 764/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0234 ms,    45 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 765/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0407 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 766/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1367 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 767/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0280 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 768/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0403 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 769/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 770/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0363 ms,    29 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 771/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0392 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 772/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1354 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 773/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0376 ms,    28 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 774/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0377 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 775/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1360 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 776/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0222 ms,    47 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 777/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0368 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 778/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1373 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 779/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0203 ms,    52 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 780/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 781/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1371 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 782/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0276 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 783/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0403 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 784/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1367 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 785/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0246 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 786/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 787/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 788/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0198 ms,    53 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 789/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0376 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 790/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1360 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 791/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0208 ms,    51 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 792/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0383 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 793/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 794/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0242 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 795/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0379 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 796/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1357 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 797/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0271 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 798/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0384 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 799/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 800/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0189 ms,    55 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 801/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0385 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 802/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1395 ms,   166 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 803/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0296 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 804/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0397 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 805/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1377 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 806/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0292 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 807/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0404 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 808/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 809/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0287 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 810/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0386 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 811/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1355 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 812/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0283 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 813/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0385 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 814/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1355 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 815/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0218 ms,    48 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 816/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0365 ms,   115 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 817/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 818/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0254 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 819/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 820/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1370 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 821/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0218 ms,    48 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 822/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0404 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 823/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1369 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 824/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0234 ms,    45 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 825/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0406 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 826/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1370 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 827/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0268 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 828/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 829/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 830/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0284 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 831/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0374 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 832/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1358 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 833/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0227 ms,    46 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 834/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 835/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 836/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0275 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 837/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0400 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 838/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1369 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 839/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0281 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 840/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0401 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 841/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 842/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0277 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 843/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0396 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 844/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1375 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 845/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0257 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 846/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0394 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 847/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 848/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0244 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 849/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0378 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 850/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 851/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0279 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 852/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0406 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 853/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1373 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 854/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0266 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 855/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0414 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 856/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1374 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 857/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0227 ms,    46 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 858/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0376 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 859/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1374 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 860/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0342 ms,    31 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 861/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0417 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 862/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 863/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0292 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 864/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 865/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 866/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0258 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 867/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0397 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 868/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1374 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 869/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0255 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 870/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0409 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 871/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1404 ms,   165 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 872/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0221 ms,    48 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 873/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0399 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 874/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1371 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 875/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0284 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 876/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0398 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 877/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 878/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0300 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 879/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0392 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 880/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 881/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0212 ms,    49 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 882/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0386 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 883/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1379 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 884/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0219 ms,    48 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 885/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0374 ms,   112 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 886/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1382 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.1 min
+[ 887/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0201 ms,    52 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 888/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0416 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 889/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1383 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 890/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0279 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 891/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0414 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 892/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1375 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 893/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0266 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 894/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0400 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 895/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1365 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 896/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0222 ms,    47 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 897/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 898/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 899/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0256 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 900/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0381 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 901/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1360 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 902/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0279 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 903/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0401 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 904/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1374 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 905/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0246 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 906/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0410 ms,   102 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 907/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1372 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 908/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0265 ms,    40 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 909/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0407 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 910/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1376 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 911/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0202 ms,    52 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 912/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0381 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 913/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 914/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0211 ms,    50 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 915/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0385 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 916/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1362 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 917/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0236 ms,    44 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 918/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0389 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 919/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1380 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 920/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0206 ms,    51 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 921/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0408 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 922/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1388 ms,   167 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 923/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0242 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 924/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0417 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 925/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1380 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 926/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0271 ms,    39 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 927/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0385 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 928/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1387 ms,   167 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 929/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0290 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 930/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0418 ms,   100 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 931/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1366 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 932/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0260 ms,    40 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 933/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0390 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 934/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1355 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 935/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0257 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 936/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0397 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 937/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1363 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 938/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0255 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 939/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0408 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 940/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1396 ms,   166 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 941/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0233 ms,    45 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 942/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0403 ms,   104 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 943/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1366 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 944/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0242 ms,    43 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 945/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0395 ms,   106 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 946/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1360 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 947/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0225 ms,    47 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 948/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0381 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 949/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1358 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 950/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0258 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 951/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0381 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 952/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1370 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 953/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0279 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 954/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0385 ms,   109 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 955/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1381 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 956/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0258 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 957/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0409 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 958/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1369 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 959/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0283 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 960/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0401 ms,   105 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 961/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1365 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 962/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0250 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 963/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0391 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 964/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1365 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 965/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0274 ms,    38 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 966/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0387 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 967/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1368 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 968/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0294 ms,    36 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 969/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0379 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 970/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1356 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 971/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0236 ms,    44 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 972/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0408 ms,   103 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 973/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1371 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 974/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0433 ms,    24 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 975/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0415 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 976/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1358 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 977/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0254 ms,    41 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 978/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0388 ms,   108 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 979/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1361 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 980/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0282 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 981/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0380 ms,   110 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 982/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1386 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 983/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0313 ms,    33 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 984/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0417 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 985/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1389 ms,   167 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 986/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0206 ms,    51 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 987/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0369 ms,   114 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 988/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1359 ms,   171 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 989/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0252 ms,    42 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 990/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0415 ms,   101 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 991/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1364 ms,   170 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 992/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0302 ms,    35 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 993/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0393 ms,   107 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 994/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1371 ms,   169 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 995/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0196 ms,    54 GB/s, error 2.7e-07 OK | 0.00 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 996/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0377 ms,   111 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 997/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1397 ms,   166 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 998/1000] atencion D {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0286 ms,    37 GB/s, error 2.7e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[ 999/1000] atencion D {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0425 ms,    99 GB/s, error 4.0e-07 OK | 0.01 s esta prueba | 0.4 min en total | quedan ~0.0 min
+[1000/1000] mlp      D {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1383 ms,   168 GB/s, error 1.1e-04 OK | 0.03 s esta prueba | 0.4 min en total | quedan ~0.0 min
+AUTOAJUSTE PX - 2026-11-08 21:19 - NVIDIA GeForce RTX 4050 Laptop GPU
+Pruebas: 1000 | tiempo total: 0.4 min | mediana por prueba: 0.02 s | incorrectas: 0
+
+1) MLP 4 bits (por bloque; 28 bloques por palabra)
+   mejor: {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1366 ms, 170 GB/s, 28 bloques = 3.83 ms por palabra
+2) Atencion con 1024 palabras de memoria (por capa)
+   mejor: {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0204 ms (51 GB/s) | forma comun CuPy: 0.4615 ms | PX 22.6 veces mas rapida
+   28 capas = 0.57 ms por palabra
+2) Atencion con 4096 palabras de memoria (por capa)
+   mejor: {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0337 ms (124 GB/s) | forma comun CuPy: 1.3576 ms | PX 40.2 veces mas rapida
+   28 capas = 0.94 ms por palabra
+
+ESTIMADO por palabra (solo MLP + atencion, 1 024 de memoria): 4.40 ms | Ollama completo: 7.6 ms
+Falta para comparar el modelo entero: Q,K,V y salida de la atencion en 4 bits, capa final de palabras (151 936 x 1 536), y el bucle completo.
+
+Estabilidad (fase D, repeticiones de las mejores):
+   mlp: 181 repeticiones, de 0.1334 a 0.1404 ms (variacion 5.2 %)
+   att1024: 180 repeticiones, de 0.0175 a 0.0483 ms (variacion 111.6 %)
+   att4096: 180 repeticiones, de 0.0335 a 0.0425 ms (variacion 23.3 %)
+Fin: Sun 11/08/2026 21:19:48.84 
+LISTO 

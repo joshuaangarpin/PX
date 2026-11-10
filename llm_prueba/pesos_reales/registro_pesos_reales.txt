@@ -1,0 +1,32 @@
+REFERENCIA CON PESOS REALES vs OLLAMA  (2026-11-09 00:25)
+Modelo qwen2.5:1.5b: Q4_K_M (Q4_K en la mayoria; Q6_K en ffn_down, attn_v y la capa de palabras)
+Total: 2 de 3 respuestas iguales a Ollama
+
+PREGUNTA: ¿Cuál es la capital de Francia?
+  numeros de la pregunta: nuestro tokenizador 18 | Ollama conto 18
+  Ollama:     'La capital de Francia es París.'
+  Referencia: 'La capital de Francia es París.'
+  -> IGUAL  (10 palabras, 540 s en el procesador)
+  margen mas chico entre 1a y 2a opcion: 1.626
+
+PREGUNTA: Explica en una frase qué es una viga de acero.
+  numeros de la pregunta: nuestro tokenizador 22 | Ollama conto 22
+  Ollama:     'Una viga de acero es un tipo de estructura metálica utiliz'
+  Referencia: 'Una viga de acero es un tipo de estructura metálica utiliz'
+  -> IGUAL  (16 palabras, 555 s en el procesador)
+  margen mas chico entre 1a y 2a opcion: 0.240
+
+PREGUNTA: Write a haiku about winter in Quebec.
+  numeros de la pregunta: nuestro tokenizador 17 | Ollama conto 17
+  Ollama:     'Snowflakes dance in Quebec,\nFrosty trees whisper to the wind,\n'
+  Referencia: 'Snowflakes dance in the air,\nFrosty trees stand silent, proud'
+  -> DIFERENTE  (16 palabras, 1039 s en el procesador)
+  margen mas chico entre 1a y 2a opcion: 0.010
+  primera diferencia en la palabra 6: margen ahi 0.130 (si es menor que ~0.1 es empate por redondeo, no error)
+
+======================================================================
+JUEZ CASO LARGO (2026-11-09 18:59, 732 s en el procesador)
+  referencia exacta: 'Resumen de la bitacora:\n\n1. La obra se desarrolló en'
+  letras iguales con la PX v2: 52   con Ollama: 39   (de 52)
+  margen entre 1a y 2a opcion en cada palabra: [0.076, 5.616, 3.107, 5.738, 3.493, 1.068, 8.506, 1.879, 1.919, 7.172, 0.188, 0.419, 1.501, 0.014, 0.679, 0.728]
+======================================================================

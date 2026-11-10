@@ -1,0 +1,19 @@
+AUTOAJUSTE PX - 2026-11-08 21:19 - NVIDIA GeForce RTX 4050 Laptop GPU
+Pruebas: 1000 | tiempo total: 0.4 min | mediana por prueba: 0.02 s | incorrectas: 0
+
+1) MLP 4 bits (por bloque; 28 bloques por palabra)
+   mejor: {'hilos_fila': 32, 'bytes_hilo': 4, 'hilos_grupo': 512, 'desenrollar': 2, 'norma_aparte': 0} -> 0.1366 ms, 170 GB/s, 28 bloques = 3.83 ms por palabra
+2) Atencion con 1024 palabras de memoria (por capa)
+   mejor: {'warps_bloque': 4, 'trozo': 64, 'L': 1024} -> 0.0204 ms (51 GB/s) | forma comun CuPy: 0.4615 ms | PX 22.6 veces mas rapida
+   28 capas = 0.57 ms por palabra
+2) Atencion con 4096 palabras de memoria (por capa)
+   mejor: {'warps_bloque': 4, 'trozo': 128, 'L': 4096} -> 0.0337 ms (124 GB/s) | forma comun CuPy: 1.3576 ms | PX 40.2 veces mas rapida
+   28 capas = 0.94 ms por palabra
+
+ESTIMADO por palabra (solo MLP + atencion, 1 024 de memoria): 4.40 ms | Ollama completo: 7.6 ms
+Falta para comparar el modelo entero: Q,K,V y salida de la atencion en 4 bits, capa final de palabras (151 936 x 1 536), y el bucle completo.
+
+Estabilidad (fase D, repeticiones de las mejores):
+   mlp: 181 repeticiones, de 0.1334 a 0.1404 ms (variacion 5.2 %)
+   att1024: 180 repeticiones, de 0.0175 a 0.0483 ms (variacion 111.6 %)
+   att4096: 180 repeticiones, de 0.0335 a 0.0425 ms (variacion 23.3 %)

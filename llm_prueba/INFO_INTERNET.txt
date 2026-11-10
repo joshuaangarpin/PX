@@ -1,0 +1,45 @@
+# INFO DE INTERNET para el revisor (Claude, 28 nov 2026, 21:08 Quebec). NECESITO no cambio desde el 9 nov 20:02 (ya respondido).
+H1) HERRAMIENTAS - plantilla de Ollama (plantilla_qwen25.txt, leida aqui): despues de </tool_call> va "{{- end }}", que BORRA el
+    salto de linea: Ollama arma "</tool_call><|im_end|>". PX2 arma "</tool_call>\n<|im_end|>" = 1 ficha DE MAS por cada mensaje
+    assistant con tool_calls. Igual con texto: Ollama "{{ .Content }}" + "{{- else" = SIN "\n" al final; PX2 pone contenido+"\n".
+H2) Ollama qwen2.5 SI trae sistema por defecto ("You are Qwen, created by Alibaba Cloud...") como capa "system".
+    PX2 tambien lo pone. Por eso la conversacion 1 (sin tools) da 34 = 34. https://registry.ollama.ai/library/qwen2.5:latest
+H3) Estructuras Go de Ollama v0.16.3: parameters{type, $defs, items, required(omitempty), properties}; ToolProperty todo
+    omitempty. Con la herramienta de la prueba el JSON de Go y el de PX2 tienen las MISMAS fichas (solo cambia el orden).
+    Go escapa < > & como \u003c...; PX2 no (hoy no afecta). https://pkg.go.dev/github.com/ollama/ollama@v0.16.3-rc0/api
+H4) Las ~15 fichas de mas con tools: SOSPECHOSO (sin probar) = sistema por defecto de Qwen. Cuenta a mano (CONCEPTUAL,
+    sin tokenizador): con sistema "system\nYou are Qwen,...assistant.\n\n#" vs sin sistema "system\n\n#" = 15 fichas si
+    "Qwen" y ".\n\n" son una ficha cada uno: coincide con +15. PRECAUCION: de memoria, el codigo de Ollama pone el sistema
+    por defecto haya o no tools (no pude leer el codigo: GitHub bloqueado). Solo la prueba decide: conv. 2 y 4 con ese system.
+H6) CACHE DESCARTADA (razonado sobre registro_servidor_px2.txt): conv. 2 y 4 dan 185 en Ollama aunque la anterior
+    comparte ~17 y ~3 fichas; conv. 5 repite la 4 y cuenta 240. Las 15 fichas son TEXTO distinto, no efecto de medida.
+H7) Codigo Go de Ollama (routes.go/prompt.go): espejos bloqueados o ilegibles (jsdelivr devuelve binario). Sigue SIN leer (02:10: otra busqueda sin respuesta).
+H8) (12 nov 01:10) Confirmado en la pagina de la etiqueta EXACTA qwen2.5:1.5b: capa "system" 66b9ea09bd5b de 68 bytes =
+    "You are Qwen, created by Alibaba Cloud. You are a helpful assistant." La plantilla eb4402837c78 NO trae ese texto
+    dentro: abre el bloque system con "if or .System .Tools". O sea: el texto solo entra si el codigo Go lo pasa como .System.
+    https://ollama.com/library/qwen2.5:1.5b  https://ollama.com/library/qwen2.5/blobs/eb4402837c78
+H5) Ollama separa prompt_eval_cached_count de prompt_eval_count. Guardar los dos. https://docs.ollama.com/api/usage
+
+VELOCIDAD (sigue valiendo):
+N1) Primera tanda tras estar quieta = mas lenta (relojes suben despacio). Encaja con PX lenta en respuestas CORTAS y empatada
+    en LARGAS. https://forums.developer.nvidia.com/t/first-batch-after-idle-between-workloads-is-much-slower-even-with-preloaded-data/369077
+N2) TARJETA LLENA = TARJETA LENTA (memoria compartida por PCIe, 5-10x). Panel NVIDIA > python.exe y ollama.exe >
+    "CUDA - Sysmem Fallback Policy" = "Prefer No Sysmem Fallback". https://runaihome.com/blog/shared-gpu-memory-slow-local-ai-sysmem-fallback-fix-2026/
+    El servidor PX2 ya se niega a cargar con <1500 MB libres (10 nov 21:34: MemoryError con 1086 MB libres) = bien hecho.
+N3) Qwen3-1.7B en RTX 4060 con PyTorch/Triton: 8,9 ms/palabra = paridad con llama.cpp. Ayudo: grafo sin esperas, ajustar por
+    palabra ENTERA, memoria del tamano de la peticion. https://discuss.pytorch.org/t/batch-1-llm-decoding-in-pytorch-triton-approximately-at-parity-with-llama-cpp-on-an-rtx-4060-looking-for-independent-reproductions/225725
+N4) llama.cpp quito esperas entre palabras en CUDA (PR #17795): +3-10 % en Windows. https://github.com/ggml-org/llama.cpp/pull/17795
+N5) Windows (WDDM) varia cientos de us: medir varias veces, MEDIANA, con todo cerrado. Portatil enchufado y maximo rendimiento.
+N6) Ollama usa num_ctx 4096 por defecto: dar la MISMA memoria a la PX. https://docs.ollama.com/faq
+N7) Temperatura 0 NO garantiza el mismo texto entre dos motores: sumas en otro orden (FP16/BF16) cambian una ficha casi empatada
+    y desde ahi el texto se separa; pasa mas con preguntas LARGAS. Medir con logprobs/top-2, no solo "texto igual". https://arxiv.org/abs/2506.09501
+CERRADOS (no proponer): especulativa 1.5B, PDL (sm_90), pre-carga, fusiones chicas, hilos/trozo/warps/carga, MoE, megakernel.
+
+DATOS DEL PROYECTO (no de internet):
+- Velocidad 10 nov 19:18: pesado por palabras Ollama ~7,66 ms, PX servidor ~7,87 (+3 %). Respuesta larga: EMPATE (7,80 vs 7,89).
+- PX2 herramientas, 3 vueltas (10 nov 20:50, 20:52, 21:31): plantilla 2/5 (con tools +14/+15 y +19/+20 fichas); tool_calls
+  8/10, 9/10, 9/10. Halifax falla las 3 veces (Ollama llama, PX2 no).
+- 26 nov 21:37: PX2 con memoria 4096 (parche en servidor_px2.py). Pregunta de 3051 fichas: plantilla IGUAL (3051=3051),
+  texto se separa en la palabra ~20 ("varió" vs "varía"). Ambos textos correctos. Causa SIN PROBAR (ver N7).
+- Bucle PARADO desde el 10 nov 07:45 (ronda 1508). Revisor Ollama callado desde el 9 nov 21:00.
+- Record frio palabra base 5,6274 ms (pesos de prueba, NO se compara con Ollama).

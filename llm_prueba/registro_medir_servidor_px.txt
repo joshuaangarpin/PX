@@ -1,0 +1,19 @@
+DONDE SE PIERDE EL TIEMPO DEL SERVIDOR PX  (2026-11-10 19:18)
+3 vueltas alternadas, mediana; hasta 64 palabras; temperatura 0
+
+PREGUNTA: ¿Cuál es la capital de Francia?  (10 palabras Ollama, 9 PX, texto IGUAL)
+  Ollama 7.19  tarjeta 9.32  servidor 8.56  texto 0.01
+
+PREGUNTA: Explica en una frase qué es una viga de acero.  (64 palabras Ollama, 64 PX, texto IGUAL)
+  Ollama 7.89  tarjeta 7.80  servidor 7.88  texto 0.04
+
+PREGUNTA: Write a haiku about winter in Quebec.  (22 palabras Ollama, 21 PX, texto IGUAL)
+  Ollama 7.22  tarjeta 7.65  servidor 7.56  texto 0.01
+
+RESUMEN (ms por palabra, mediana de cada pregunta, promedio de las 3):
+  A Ollama                    7.43
+  B PX tarjeta sola           8.26   (+11.1 % contra Ollama)
+  C PX bucle del servidor     8.00   (+7.6 % contra Ollama)
+  C - B (lo que agrega el servidor fuera de la tarjeta)  -0.258 ms
+  D pasar fichas a texto (CPU)  0.022 ms por palabra
+======================================================================
