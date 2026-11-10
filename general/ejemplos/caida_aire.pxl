@@ -1,0 +1,19 @@
+# Lanzamiento con resistencia del aire (ejemplo del plugin de dibujo).
+# Bola lanzada a 30 m/s con 45 grados; k = resistencia del aire por unidad de masa (1/m), distinta en cada sistema.
+# Sin aire (k = 0) llegaria a unos 92 m; con aire llega menos lejos y cae mas empinado.
+# No hay choque con el suelo: pasado y = 0 la PX sigue la cuenta (la linea gruesa del dibujo marca el suelo).
+# dibujo: trayectoria x y
+# dibujo: grafica vy
+# dibujo: unidades x=m y=m vx=m/s vy=m/s t=s
+# dibujo: cuadros 80
+# dibujo: sistemas 5
+# dibujo: suelo
+problema caida_aire
+variables  x = 0, y = 0, vx = 21.2132, vy = 21.2132
+parametro  k entre 0 y 0.02
+tiempo     de 0 a 4.3
+d x  = vx
+d y  = vy
+d vx = -k*vx*sqrt(vx^2 + vy^2)
+d vy = -9.81 - k*vy*sqrt(vx^2 + vy^2)
+tolerancia 1e-9
