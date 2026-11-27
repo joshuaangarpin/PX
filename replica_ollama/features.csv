@@ -1,0 +1,44 @@
+feature,area,priority,original,clone,notes
+Chat con mensajes system/user/assistant (POST /api/chat),api,must,yes,yes,probado 9 nov: texto igual a Ollama 3/3
+Completar texto con prompt/system/raw (POST /api/generate),api,must,yes,yes,
+Respuesta en trozos NDJSON; stream true por defecto,api,must,yes,yes,probado 9 nov: 10 trozos
+Respuesta unica con stream false,api,must,yes,yes,
+done_reason stop o length,api,must,yes,yes,
+Estadisticas en nanosegundos (total/load/prompt_eval/eval),api,must,yes,yes,servidor_px2.py (11 nov): eval_count ahora cuenta la ficha de fin igual que Ollama (probado real: 5 de 5 preguntas iguales); load_duration da el tiempo real de carga en el primer pedido y 0 despues (probado real)
+Lista de modelos (GET /api/tags),api,must,yes,yes,
+Version (GET /api/version),api,must,yes,yes,
+Largo maximo de respuesta (options.num_predict),opciones,must,yes,yes,
+Llamar herramientas (tools; tool_calls; role tool; tool_name),api,must,yes,partial,servidor_px2.py (10 nov): 9 de 10 tool_calls iguales a Ollama a temperatura 0; sin tools la plantilla da el mismo numero exacto de fichas que Ollama (34=34; 26=26); con tools queda una diferencia de 15 fichas (185 contra 200) que no se pudo cerrar sin leer el codigo de Ollama (serializacion JSON de "function"); eso explica el unico caso que no coincide
+Secuencias de parada (options.stop),opciones,must,yes,yes,servidor_px2.py (10 nov): corta antes de la parada sin incluirla y pone done_reason "stop"; probado real con "options.stop" (texto o lista) y en modo trozos; 8 pruebas unitarias de aplicar_paradas() cubren parada en medio de una ficha y repartida entre varias fichas
+Contexto de al menos 4096 fichas (options.num_ctx),memoria,must,yes,yes,servidor_px2.py (11 nov): memoria subida a 4096 (parche a mejoras/palabra_real2.py en caliente; sin tocar generar_px.py ni generar_px2.py); options.num_ctx se acepta hasta 4096 y da 400 si se pide mas; velocidad igual a 1024 dentro del ruido normal; con 3030 fichas de pregunta real (80 dias de bitacora) el conteo de fichas coincide exacto con Ollama (3051=3051) y las primeras 4 fichas de la respuesta tambien (confirmado con el juez exacto de CPU float64; 865 s); el texto generado difiere mas adelante en una palabra casi empatada ("vario" vs "varia"); llegar ahi con el juez exacto habria tomado como una hora mas de CPU y no se corrio
+Muestreo: temperature top_k top_p min_p seed,opciones,should,yes,no,PX solo elige la mas probable; para la Central basta temperatura 0
+Penalizar repeticion (repeat_penalty repeat_last_n presence frequency),opciones,could,yes,no,
+Salida JSON o con esquema JSON (format),api,should,yes,no,util para propuestas de PX-Contable con campos fijos
+Pregunta procesada por lotes (prompt eval rapido),rendimiento,should,yes,no,PX pasa la pregunta ficha por ficha: lento con preguntas largas
+Probabilidades por ficha (logprobs top_logprobs),api,should,yes,no,base para el umbral de confianza y revision humana (idea de Vic.ai)
+Embeddings (POST /api/embed; truncate; dimensions),api,should,yes,no,buscar en biblioteca y bitacora; necesita un modelo de embeddings
+Varios modelos elegidos por el campo model,modelos,should,yes,no,hoy solo qwen2.5:1.5b; hace falta para modelos por rama
+Plantilla de chat por modelo (TEMPLATE),modelos,should,yes,partial,plantilla qwen2.5 fija dentro del servidor
+Detalles del modelo (POST /api/show),api,should,yes,no,
+Modelos cargados (GET /api/ps),api,should,yes,no,
+Cargar y descargar: keep_alive; prompt vacio carga; keep_alive 0 descarga,servidor,should,yes,no,PX queda cargada mientras corre el servidor
+Cola con limite y error 503 al llenarse (OLLAMA_MAX_QUEUE 512),servidor,should,yes,partial,servidor de un hilo: espera sin limite y sin 503
+Compatibilidad OpenAI (/v1/chat/completions /v1/models /v1/embeddings),compatibilidad,should,yes,no,muchas herramientas solo hablan OpenAI
+Errores claros (modelo inexistente; pedido mal formado),api,should,yes,partial,400 y 404 en espanol; falta 404 por modelo inexistente
+Solo escucha en este computador por defecto,seguridad,must,yes,yes,PX ademas rechaza Host ajenos
+Modo sin nube,seguridad,must,yes,yes,la PX nunca tuvo nube
+Atencion fusionada (flash attention),rendimiento,should,yes,partial,PX tiene su propia atencion fusionada float32
+Peticiones en paralelo por modelo (OLLAMA_NUM_PARALLEL; por defecto 1),servidor,could,yes,no,Ollama tambien atiende 1 por defecto
+Razonar antes de responder (think),api,could,yes,no,solo para modelos que razonan (qwen3)
+Imagenes en mensajes (vision),api,could,yes,no,
+Completar en medio (suffix),api,could,yes,no,
+Decodificacion especulativa con modelo borrador (draft_num_predict),rendimiento,could,yes,no,idea de velocidad: un modelo chico propone y el grande verifica
+Origenes web permitidos (OLLAMA_ORIGINS),seguridad,could,yes,no,
+Compatibilidad Anthropic (/v1/messages),compatibilidad,could,yes,no,
+Crear copiar y borrar modelos (create copy delete),modelos,could,yes,no,
+Consola: run ps stop,cli,could,yes,no,
+Cache K/V cuantizada (f16 q8_0 q4_0),memoria,could,yes,skip,PX guarda K/V en float32 por la regla de ganar precision; la propia doc de Ollama dice que Qwen2 pierde mas precision con cache cuantizada
+Bajar y subir modelos del registro (pull push blobs),modelos,could,yes,skip,es el registro de la empresa en internet; la PX lee el archivo GGUF que Ollama ya bajo
+Modelos de nube; busqueda web; cuenta ollama.com,nube,could,yes,skip,servicio de la empresa y contra la regla todo local
+Voz y transcripcion (/v1/audio),compatibilidad,could,yes,skip,fuera del alcance de la PX-IA
+Parametro context de /api/generate,api,could,yes,skip,Ollama lo marca como obsoleto
