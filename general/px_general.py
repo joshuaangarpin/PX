@@ -36,7 +36,7 @@ __device__ void sol_n(const T* W, int n, const int* piv, T* b){
   for(int r=n-1;r>=0;r--){ T a=b[r]; for(int k=r+1;k<n;k++) a-=W[r*n+k]*b[k]; b[r]=a/W[r*n+r]; } }
 __device__ T rmsn(const T* e){ double s=0; for(int i=0;i<NV;i++) s+=(double)e[i]*(double)e[i]; return (T)sqrt(s/NV); }
 PX_GLOBAL void resolver(int S, const T* Y0, const T* P, double t0, double t1, const double* RT, double atolf, double hlim, int prueba_on, double h0fac,
-    int modo, int maxpasos, const double* A, const double* Bv, const double* E5, const double* E3, T* Yout, int* st){
+    int modo, int maxpasos, const double* A, const double* Bv, const double* E5, const double* E3, T* Yout, int* st, double* PK){
   int s=blockIdx.x*blockDim.x+threadIdx.x; if(s>=S) return;
   const double rtol=RT[s], atol=RT[s]*atolf;   /* tolerancia PROPIA de cada sistema */
   T X[3][3][NV];
@@ -56,7 +56,45 @@ PX_GLOBAL void resolver(int S, const T* Y0, const T* P, double t0, double t1, co
      devolucion tras 15 pasos con margen. Asi cada sistema sube al implicito Y vuelve al explicito cuando deja de ser rigido. */
   px_estado E; { double cs=1; int a0=0,a1=1,n0=metodo==2?0:metodo; px_init(&E,1,&cs,&a0,&a1,&n0,10,15,1.0); }
   double uno=1.0;
+  int fin_pk=0; (void)fin_pk;
+#if NPK>0
+  /* v4.6: PAQUETES POR MEDIO CICLO. Tras cada paso aceptado se mira el tramo con un polinomio de Hermite (los valores y las
+     derivadas en los dos extremos, como la serie de Taylor del video): donde cruza cero (fin de un medio ciclo) y donde tiene su
+     maximo. Cada medio ciclo deja un paquete: [hora del cruce, cuanto duro, altura maxima, cambio del log-volumen de la nube]. */
+  double* pk=PK+(long long)s*(3+4*NPK); pk[0]=0; pk[1]=0; pk[2]=t1;
+  T ypk[NV], fpk[NV], fq[NV]; for(int i=0;i<NV;i++){ ypk[i]=y[i]; fpk[i]=K[0][i]; }
+  double tp=t, tcru=-1, lvcru=0, amax=0; int npk=0, parado=0;
+#endif
   while(t<t1 && nst<maxpasos){
+#if NPK>0
+    if(t>tp){ rhs((T)t,y,fq,p); nf++;
+      double hh=t-tp, y0=(double)ypk[PKV], y1=(double)y[PKV], f0=hh*(double)fpk[PKV], f1=hh*(double)fq[PKV];
+#define HER(th,a0,a1,b0,b1) ((2*(th)*(th)*(th)-3*(th)*(th)+1)*(a0)+((th)*(th)*(th)-2*(th)*(th)+(th))*(b0)+(-2*(th)*(th)*(th)+3*(th)*(th))*(a1)+((th)*(th)*(th)-(th)*(th))*(b1))
+#define DHER(th,a0,a1,b0,b1) ((6*(th)*(th)-6*(th))*(a0)+(3*(th)*(th)-4*(th)+1)*(b0)+(-6*(th)*(th)+6*(th))*(a1)+(3*(th)*(th)-2*(th))*(b1))
+      double the=-1; if((f0<0)!=(f1<0)){ double lo=0,hi=1; for(int it=0;it<60;it++){ double m=.5*(lo+hi); if((DHER(m,y0,y1,f0,f1)<0)==(f0<0)) lo=m; else hi=m; } the=.5*(lo+hi); }
+      double thc=-1; if((y0<0)!=(y1<0)){ double lo=0,hi=1; for(int it=0;it<60;it++){ double m=.5*(lo+hi); if((HER(m,y0,y1,f0,f1)<0)==(y0<0)) lo=m; else hi=m; } thc=.5*(lo+hi); }
+      double aext=-1;
+      if(the>=0){ /* v4.6: la altura maxima se afina con 16 subpasos RK4 desde el inicio del paso hasta el maximo (el polinomio
+                    de Hermite solo da ~1e-6; asi baja al error del propio paso) */
+        T z[NV], zk[4][NV], zt[NV]; for(int i=0;i<NV;i++) z[i]=ypk[i]; double hs=the*hh/16, tz=tp;
+        for(int m=0;m<16;m++){ rhs((T)tz,z,zk[0],p); for(int i=0;i<NV;i++) zt[i]=z[i]+(T)(.5*hs)*zk[0][i];
+          rhs((T)(tz+.5*hs),zt,zk[1],p); for(int i=0;i<NV;i++) zt[i]=z[i]+(T)(.5*hs)*zk[1][i];
+          rhs((T)(tz+.5*hs),zt,zk[2],p); for(int i=0;i<NV;i++) zt[i]=z[i]+(T)hs*zk[2][i];
+          rhs((T)(tz+hs),zt,zk[3],p); for(int i=0;i<NV;i++) z[i]+=(T)(hs/6)*(zk[0][i]+2*zk[1][i]+2*zk[2][i]+zk[3][i]); tz+=hs; }
+        nf+=64; aext=fabs((double)z[PKV]); }
+      if(the>=0 && (thc<0 || the<thc)) amax=fmax(amax,aext);
+      if(thc>=0){
+        double tc=tp+thc*hh, lv=0;
+        if(PKVOL>=0) lv=HER(thc,(double)ypk[PKVOL],(double)y[PKVOL],hh*(double)fpk[PKVOL],hh*(double)fq[PKVOL]);
+        if(tcru>=0 && npk<NPK){ double* q=pk+3+4*npk; q[0]=tc; q[1]=tc-tcru; q[2]=amax; q[3]=(PKVOL>=0)?lv-lvcru:0; npk++;
+          if(PKPARA && npk>=3){ double* r=q-8; /* v4.6: se compara con el medio ciclo de la MISMA polaridad (dos atras): los medios ciclos positivo y negativo pueden ser distintos */ if(fabs(q[1]-r[1])<=PKREP*fabs(q[1]) && fabs(q[2]-r[2])<=PKREP*fabs(q[2])) parado=1; } }
+        tcru=tc; lvcru=lv; amax=0;
+        if(the>thc) amax=aext; }
+      amax=fmax(amax,fabs(y1)*((thc>=0)?1:1));
+      pk[0]=npk; for(int i=0;i<NV;i++){ ypk[i]=y[i]; fpk[i]=fq[i]; } tp=t;
+      if(parado || (npk>=NPK && pk[2]==t1)){ pk[1]=parado; pk[2]=t; if(parado){ fin_pk=1; break; } }
+    }
+#endif
     if(t+h>t1){ h=t1-t; }
     if(h<=0){ break; }
     if(metodo==0){ /* ---------- DOP853 ---------- */
@@ -236,7 +274,7 @@ PX_GLOBAL void resolver(int S, const T* Y0, const T* P, double t0, double t1, co
     }
   }
   for(int i=0;i<NV;i++) Yout[(long long)s*NV+i]=y[i];
-  st[4*s]=nf; st[4*s+1]=nst; st[4*s+2]=(t<t1)?-1:metodo; st[4*s+3]=cambio;   /* cambios de motor hechos por el nucleo PX */
+  st[4*s]=nf; st[4*s+1]=nst; st[4*s+2]=(t<t1 && !fin_pk)?-1:metodo; st[4*s+3]=cambio;   /* cambios de motor hechos por el nucleo PX */
 }
 '''
 HLX = float(os.environ.get('PXG_HL', '3.0'))
@@ -269,6 +307,8 @@ def fuente(pb, T, cuda=True):
         assert n == 5, n
         rhs = rhs+'\n'+pb['JAC']
     nsw = int(pb.get('NSW', 0)) if os.environ.get('PXG_QUIEBRES', '1') == '1' else 0
+    npk = int(pb.get('NPK', 0))
+    rhs = rhs+'\n#define NPK %d\n#define PKV %d\n#define PKPARA %d\n#define PKVOL %d\n#define PKREP %r\n' % (npk, pb.get('PKV', 0), pb.get('PKPARA', 0), pb.get('PKVOL', -1), float(pb.get('PKREP', 1e-6)))
     rhs = rhs+'\n#define SW_RESTAURA %s\n' % os.environ.get('PXG_SWR','0')+'#define NSW %d\n' % nsw + (pb['SW'] if nsw else '')
     src = plantilla.replace(LINEA_RHS, rhs).replace('@NV@', str(nv)).replace('@NP@', str(pb['NP'])).replace('@T@', T)
     imp = int(os.environ.get('PXG_IMP', '3'))   # motor implicito de la PX: 1 = EXT3, 3 = RADAU IIA
@@ -288,11 +328,12 @@ class GPU:
             m = cp.RawModule(code=fuente(pb, T), options=('-std=c++11',))
             self.cache[k] = (m.get_function('resolver'), [cp.asarray(x) for x in (AM.ravel(), C.B, C.E5, C.E3)])
         f, co = self.cache[k]; Ye = extender(pb, Y0, t0); S = Ye.shape[0]
-        y0 = cp.asarray(Ye, dt); p = cp.asarray(P, dt); yo = cp.zeros_like(y0); st = cp.zeros(4*S, cp.int32)
+        y0 = cp.asarray(Ye, dt); p = cp.asarray(P, dt); yo = cp.zeros_like(y0); st = cp.zeros(4*S, cp.int32); npk = int(pb.get('NPK', 0))
+        pk = cp.zeros(max(1, S*(3+4*npk)), cp.float64)
         rt = cp.asarray(np.broadcast_to(np.asarray(rtol, np.float64), (S,)).copy())
         f(((S+127)//128,), (128,), (np.int32(S), y0, p, np.float64(t0), np.float64(t1), rt, np.float64(1e-3 if atol is None else atol), np.float64(HLX if hl is None else hl), np.int32(PRX if pr is None else pr), np.float64(1.0 if h0 is None else h0),
-                                     np.int32(modo), np.int32(maxpasos), *co, yo, st))
-        cp.cuda.Stream.null.synchronize()
+                                     np.int32(modo), np.int32(maxpasos), *co, yo, st, pk))
+        cp.cuda.Stream.null.synchronize(); self.paquetes = cp.asnumpy(pk).reshape(S, 3+4*npk) if npk else None
         return cp.asnumpy(yo).astype(np.float64)[:, :nv], cp.asnumpy(st).reshape(S, 4)
 
 class CPUC:
@@ -301,19 +342,21 @@ class CPUC:
     def __init__(self): self.cache = {}
     def resolver(self, pb, dt, Y0, P, t0, t1, rtol, atol, modo, maxpasos=200000, hl=None, pr=None, h0=None):
         T = 'float' if dt == np.float32 else 'double'; nv = pb['NV']; src = fuente(pb, T, cuda=False)+r'''
-void drv(int S,const T* Y0,const T* P,double t0,double t1,const double* RT,double atolf,double hlim,int pron,double h0f,int modo,int mp,const double*A,const double*B,const double*E5,const double*E3,T*Yo,int*st){
-  for(int s=0;s<S;s++){ blockIdx.x=s/128; threadIdx.x=s%128; resolver(S,Y0,P,t0,t1,RT,atolf,hlim,pron,h0f,modo,mp,A,B,E5,E3,Yo,st);} }'''
+void drv(int S,const T* Y0,const T* P,double t0,double t1,const double* RT,double atolf,double hlim,int pron,double h0f,int modo,int mp,const double*A,const double*B,const double*E5,const double*E3,T*Yo,int*st,double*PK){
+  for(int s=0;s<S;s++){ blockIdx.x=s/128; threadIdx.x=s%128; resolver(S,Y0,P,t0,t1,RT,atolf,hlim,pron,h0f,modo,mp,A,B,E5,E3,Yo,st,PK);} }'''
         h = hashlib.md5(src.encode()).hexdigest()[:12]; so = f'/tmp/pxg_{h}.so'
         if not os.path.exists(so):
             open(f'/tmp/pxg_{h}.c', 'w').write(src)
             subprocess.check_call(['gcc', '-std=c99', '-O2', '-shared', '-fPIC', '-o', so, f'/tmp/pxg_{h}.c', '-lm'])
         lib = ctypes.CDLL(so); Ye = extender(pb, Y0, t0); S = Ye.shape[0]
         y0 = np.ascontiguousarray(Ye, dt); p = np.ascontiguousarray(P, dt); yo = np.zeros_like(y0); st = np.zeros(4*S, np.int32)
+        npk = int(pb.get('NPK', 0)); pk = np.zeros(max(1, S*(3+4*npk)), np.float64)
         co = [np.ascontiguousarray(x, np.float64) for x in (AM.ravel(), C.B, C.E5, C.E3)]
         Pt = lambda a: ctypes.c_void_p(a.ctypes.data); d = ctypes.c_double
         rt = np.ascontiguousarray(np.broadcast_to(np.asarray(rtol, np.float64), (S,)))
         lib.drv(ctypes.c_int(S), Pt(y0), Pt(p), d(t0), d(t1), Pt(rt), d(1e-3 if atol is None else atol), d(HLX if hl is None else hl), ctypes.c_int(PRX if pr is None else pr), d(1.0 if h0 is None else h0), ctypes.c_int(modo), ctypes.c_int(maxpasos),
-                *[Pt(x) for x in co], Pt(yo), Pt(st))
+                *[Pt(x) for x in co], Pt(yo), Pt(st), Pt(pk))
+        self.paquetes = pk.reshape(S, 3+4*npk) if npk else None
         return yo.astype(np.float64)[:, :nv], st.reshape(S, 4)
 
 def referencia(pb, Y0, P):

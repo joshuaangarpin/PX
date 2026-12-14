@@ -1,0 +1,16 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Dispositivo: NVIDIA GeForce RTX 4050 Laptop GPU
+columnas: problema,sistemas,tol,modo,error_peor_sistema_vs_SciPy,evaluaciones_TOTALES_por_sistema(incluye calibracion),implicitos,no_terminaron,segundos,dictamen,hora_fin
+lorenz,20000,0.0001,PX,2.12e-06,961,0,0,0.029,DENTRO,20:49:16  | precision=16 colchon=0.008 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=5.8e-06 (256 sistemas) DENTRO
+lorenz,20000,1e-06,PX,1.06e-07,1318,0,0,0.031,DENTRO,20:49:16  | precision=16 colchon=0.063 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.7e-07 (256 sistemas) DENTRO
+lorenz,20000,1e-08,PX,1.40e-09,1892,0,0,0.040,DENTRO,20:49:16  | precision=16 colchon=0.187 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=3.9e-09 (256 sistemas) DENTRO
+vanderpol,20000,0.0001,PX,1.07e-06,297,13861,0,0.030,DENTRO,20:49:16  | precision=16 colchon=0.018 (recordado) repeticiones=0 terminan_implicito=13861/20000 cambios_de_motor=18383 reviewer=6.1e-05 (256 sistemas) DENTRO
+vanderpol,20000,1e-06,PX,7.18e-09,505,12508,0,0.033,DENTRO,20:49:16  | precision=16 colchon=0.011 (recordado) repeticiones=0 terminan_implicito=12508/20000 cambios_de_motor=14512 reviewer=3.0e-07 (256 sistemas) DENTRO
+vanderpol,20000,1e-08,PX,9.40e-11,875,11388,0,0.051,DENTRO,20:49:16  | precision=16 colchon=0.023 (recordado) repeticiones=0 terminan_implicito=11388/20000 cambios_de_motor=12764 reviewer=5.0e-09 (256 sistemas) DENTRO
+robertson,20000,0.0001,PX,2.97e-06,275,20000,0,0.029,DENTRO,20:49:16  | subieron_a_16_cifras=0/20000 | precision=7 colchon=1.250 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=7.5e-06 (256 sistemas) DENTRO
+robertson,20000,1e-06,PX,6.37e-09,629,20000,0,0.041,DENTRO,20:49:16  | precision=16 colchon=1.250 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=1.2e-08 (256 sistemas) DENTRO
+robertson,20000,1e-08,PX,1.65e-11,1715,20000,0,0.103,DENTRO,20:49:16  | precision=16 colchon=1.250 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=3.3e-11 (256 sistemas) DENTRO
+prothero,20000,0.0001,PX,1.67e-07,397,20000,0,0.064,DENTRO,20:49:16  | precision=16 colchon=0.002 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=5.6e-07 (256 sistemas) DENTRO
+prothero,20000,1e-06,PX,4.12e-08,513,20000,0,0.095,DENTRO,20:49:16  | precision=16 colchon=0.056 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=2.7e-07 (256 sistemas) DENTRO
+prothero,20000,1e-08,PX,1.03e-09,1334,19913,0,0.230,DENTRO,20:49:16  | precision=16 colchon=0.161 (recordado) repeticiones=0 terminan_implicito=19913/20000 cambios_de_motor=24181 reviewer=5.7e-09 (256 sistemas) DENTRO

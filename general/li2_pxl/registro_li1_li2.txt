@@ -1,0 +1,24 @@
+===== LI-1 =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li1: 5 variables, 20000 sistemas, tolerancia 1e-08, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: DENTRO   |   4.71 s   |   4038 evaluaciones por sistema
+  umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:1664 2.0:1664 3.0:1664 4.0:1664 prueba0:1961 prueba1:2034 h0x1:1664 h0x3:1651 h0x10:1630) | precision=16 colchon=0.016 (nuevo) repeticiones=1 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=7.7e-09 (256 sistemas) DENTRO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li2_pxl\li1_resultado.csv
+===== LI-2 =====
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Problema li2_caida: 4 variables, 20000 sistemas, tolerancia 1e-08, en NVIDIA GeForce RTX 4050 Laptop GPU
+Dictamen: DENTRO   |   2.38 s   |   1296 evaluaciones por sistema
+  umbral_rigidez=3.0 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:1353 2.0:1346 3.0:1345 4.0:1345 prueba0:1405 prueba1:1486 h0x1:1345 h0x3:1273 h0x10:1261) | precision=16 colchon=1.000 (nuevo) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=1.4e-12 (256 sistemas) DENTRO
+Resultados en C:\Users\joshu\dev\px_gpu\general\li2_pxl\li2_caida_resultado.csv
+===== PREGUNTAS =====
+=== LI-2 (una caida, R2 si) ===
+Energia al inicio: 5446 | al final (q + proton + f): media 5446.000000  peor desvio 0.00e+00
+Proton al final: 9 999 687 -0.000000  (deberia volver a 9 999 687)
+Electron al llegar al centro: 3.58e-12  (deberia ser 0, entrego todo)
+Carga del siguiente ciclo (fotones atras, R2): 5446.000000  (deberia ser 5446: el ciclo se repite igual)
+=== LI-1 ===
+20000 sistemas. x final entre -0.665 y 0.872; amplitud a entre 9.99e-08 y 3.95e-06
+LI-1 no tiene una cantidad que se conserve ni numeros fisicos que comparar con lo medido.
+LISTO 

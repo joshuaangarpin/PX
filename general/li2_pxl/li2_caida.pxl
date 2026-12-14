@@ -1,0 +1,20 @@
+# LI-2 v20 (Josh) en PXL: UNA caida del electron con R2 = si, un solo atomo.
+# Traduccion de las reglas por pasos de la simulacion v20 a ecuaciones continuas (1 unidad de tiempo = 1 paso de caida):
+#   C2-C3: por cada paso de caida el electron suelta (1 - rad) y el proton rad; juntos forman 1 foton que queda atras.
+#   P4:    al llegar al centro, el electron entrega al proton lo que le queda.
+#   R2:    la carga del siguiente ciclo = los fotones que dejo atras (f).
+# h = pasos que le quedan por caer (empieza en la carga del electron, 5446)
+# q = carga del electron, pr = carga del proton MENOS 9 999 687 (para no perder decimales), f = fotones dejados atras
+# PROPUESTA DE CLAUDE (no es regla de Josh): la entrega del centro se escribe como un paso rapido c*q
+# (en v20 es instantanea); y el freno g = min(1, max(0, h)) apaga la caida cuando h llega a 0.
+problema li2_caida
+variables  h = 5446, q = 5446, pr = 0, f = 0
+parametro  rad = 0.5
+parametro  c = 1
+tiempo     de 0 a 5480
+d h  = -min(1, max(0, h))
+d q  = -(1 - rad)*min(1, max(0, h)) - c*(1 - min(1, max(0, h)))*q
+d pr = -rad*min(1, max(0, h)) + c*(1 - min(1, max(0, h)))*q
+d f  = min(1, max(0, h))
+tolerancia 1e-8
+tolerancia_absoluta 1e-8

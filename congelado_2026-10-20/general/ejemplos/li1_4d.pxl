@@ -1,0 +1,12 @@
+# LI-1 original (k = 1) con paquetes por medio ciclo y volumen de la nube (v4.6)
+problema li1_4d
+variables  x = 0.1, y = -0.05, u = 0, v = 0, a = 0.0001
+parametro  k entre 0.9 y 1.1
+tiempo     de 0 a 140
+d x = x - x^3 - 0.60*k*y + 0.20*u
+d y = 0.80*x - 0.35*y - 0.15*y^3 + 0.20*v
+d u = 0.25*x - 0.08*u
+d v = 0.25*y - 0.08*v
+d a = 0.5*((1 - 3*x^2) + (-0.35 - 0.45*y^2) + sqrt(max(0, ((1 - 3*x^2) - (-0.35 - 0.45*y^2))^2 - 4*0.60*k*0.80)))*a - a^3
+paquetes x 10
+parar_si_se_repite 1e-6

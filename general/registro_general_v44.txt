@@ -1,0 +1,52 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Dispositivo: NVIDIA GeForce RTX 4050 Laptop GPU
+columnas: problema,sistemas,tol,modo,error_peor_sistema_vs_SciPy,evaluaciones_TOTALES_por_sistema(incluye calibracion),implicitos,no_terminaron,segundos,dictamen
+lorenz,20000,0.0001,explicito,8.11e-03,560,0,0,0.014,-
+lorenz,20000,0.0001,implicito_EXT3,4.79e-03,2102,20000,0,0.080,-
+lorenz,20000,0.0001,implicito_RADAU,1.22e-04,1214,20000,0,0.181,-
+lorenz,20000,0.0001,PX,3.41e-06,1533,0,0,0.059,DENTRO  | umbral_rigidez=3.0 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:767 2.0:649 3.0:564 4.0:564 prueba0:763 prueba1:836 h0x1:564 h0x3:564 h0x10:553) | precision=16 colchon=0.007 (nuevo) repeticiones=1 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=3.3e-06 DENTRO
+lorenz,20000,1e-06,explicito,7.37e-06,957,0,0,0.016,-
+lorenz,20000,1e-06,implicito_EXT3,5.38e-05,9664,20000,0,0.237,-
+lorenz,20000,1e-06,implicito_RADAU,4.27e-07,3318,20000,0,0.281,-
+lorenz,20000,1e-06,PX,2.70e-07,2255,0,0,0.065,DENTRO  | umbral_rigidez=2.0 prueba_por_coste=0 paso_inicial_x1 (muestra: 1.5:987 2.0:979 3.0:979 4.0:979 prueba0:1230 prueba1:1397 h0x1:979 h0x3:978 h0x10:969) | precision=16 colchon=0.069 (nuevo) repeticiones=1 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.7e-07 DENTRO
+lorenz,20000,1e-08,explicito,2.62e-08,1552,0,0,0.025,-
+lorenz,20000,1e-08,implicito_EXT3,5.46e-07,44762,20000,0,1.145,-
+lorenz,20000,1e-08,implicito_RADAU,1.20e-09,10073,20000,0,0.745,-
+lorenz,20000,1e-08,PX,3.72e-09,3415,0,0,0.094,DENTRO  | umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x1 (muestra: 1.5:1576 2.0:1576 3.0:1576 4.0:1576 prueba0:1982 prueba1:2121 h0x1:1576 h0x3:1576 h0x10:1562) | precision=16 colchon=0.205 (nuevo) repeticiones=1 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=3.4e-09 DENTRO
+vanderpol,20000,0.0001,explicito,8.77e-05,5022,0,0,0.337,-
+vanderpol,20000,0.0001,implicito_EXT3,2.73e-03,374,20000,0,0.019,-
+vanderpol,20000,0.0001,implicito_RADAU,1.78e-05,283,20000,0,0.037,-
+vanderpol,20000,0.0001,PX,5.87e-05,210,15309,0,0.044,DENTRO  | umbral_rigidez=2.0 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:240 2.0:234 3.0:249 4.0:261 prueba0:268 prueba1:276 h0x1:234 h0x3:229 h0x10:222) | precision=16 colchon=1.000 (nuevo) repeticiones=0 terminan_implicito=15309/20000 cambios_de_motor=19925 reviewer=8.0e-05 DENTRO
+vanderpol,20000,1e-06,explicito,7.31e-07,5134,0,0,0.258,-
+vanderpol,20000,1e-06,implicito_EXT3,8.53e-05,1577,20000,0,0.067,-
+vanderpol,20000,1e-06,implicito_RADAU,7.83e-08,684,20000,0,0.087,-
+vanderpol,20000,1e-06,PX,1.42e-07,663,13296,0,0.063,DENTRO  | umbral_rigidez=2.0 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:329 2.0:325 3.0:341 4.0:353 prueba0:404 prueba1:432 h0x1:325 h0x3:322 h0x10:313) | precision=16 colchon=0.186 (nuevo) repeticiones=1 terminan_implicito=13296/20000 cambios_de_motor=16982 reviewer=5.3e-07 DENTRO
+vanderpol,20000,1e-08,explicito,6.69e-08,5478,0,0,0.270,-
+vanderpol,20000,1e-08,implicito_EXT3,5.61e-07,7559,20000,0,0.325,-
+vanderpol,20000,1e-08,implicito_RADAU,5.73e-10,1955,20000,0,0.232,-
+vanderpol,20000,1e-08,PX,2.15e-09,1214,11745,0,0.088,DENTRO  | umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:516 2.0:523 3.0:573 4.0:587 prueba0:689 prueba1:742 h0x1:516 h0x3:509 h0x10:503) | precision=16 colchon=0.077 (nuevo) repeticiones=1 terminan_implicito=11745/20000 cambios_de_motor=14047 reviewer=2.0e-09 DENTRO
+robertson,20000,0.0001,explicito,6.66e-03,236672,0,2,4.199,-
+robertson,20000,0.0001,implicito_EXT3,4.50e-05,246,20000,0,0.009,-
+robertson,20000,0.0001,implicito_RADAU,4.42e-06,344,20000,0,0.025,-
+robertson,20000,0.0001,PX,2.97e-06,284,20000,0,0.047,DENTRO  | umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x1 (muestra: 1.5:273 2.0:273 3.0:289 4.0:318 prueba0:414 prueba1:414 h0x1:273 h0x3:273 h0x10:299) | subieron_a_16_cifras=0/20000 | precision=7 colchon=1.000 (nuevo) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=3.0e-06 DENTRO
+robertson,20000,1e-06,explicito,6.41e-05,236725,0,0,3.887,-
+robertson,20000,1e-06,implicito_EXT3,5.71e-07,1075,20000,0,0.031,-
+robertson,20000,1e-06,implicito_RADAU,8.50e-09,812,20000,0,0.044,-
+robertson,20000,1e-06,PX,8.48e-09,657,20000,0,0.077,DENTRO  | umbral_rigidez=2.0 prueba_por_coste=0 paso_inicial_x1 (muestra: 1.5:664 2.0:636 3.0:671 4.0:691 prueba0:1063 prueba1:1063 h0x1:636 h0x3:657 h0x10:681) | precision=16 colchon=1.000 (nuevo) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=8.5e-09 DENTRO
+robertson,20000,1e-08,explicito,8.14e-07,236806,0,0,3.842,-
+robertson,20000,1e-08,implicito_EXT3,2.78e-09,5476,20000,0,0.155,-
+robertson,20000,1e-08,implicito_RADAU,2.79e-11,2241,20000,0,0.128,-
+robertson,20000,1e-08,PX,2.74e-11,1798,20000,0,0.170,DENTRO  | umbral_rigidez=2.0 prueba_por_coste=0 paso_inicial_x1 (muestra: 1.5:1756 2.0:1744 3.0:1778 4.0:1799 prueba0:2956 prueba1:2956 h0x1:1744 h0x3:1754 h0x10:1770) | precision=16 colchon=1.000 (nuevo) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=2.6e-11 DENTRO
+prothero,20000,0.0001,explicito,1.14e-04,186252,0,3314,10.497,-
+prothero,20000,0.0001,implicito_EXT3,1.67e-05,1640,20000,0,0.049,-
+prothero,20000,0.0001,implicito_RADAU,2.79e-04,84,20000,0,0.010,-
+prothero,20000,0.0001,PX,4.59e-05,322,20000,0,0.052,DENTRO  | umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x10 (muestra: 1.5:142 2.0:143 3.0:146 4.0:148 prueba0:169 prueba1:169 h0x1:142 h0x3:138 h0x10:129) | precision=16 colchon=0.147 (nuevo) repeticiones=1 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=4.6e-05 DENTRO
+prothero,20000,1e-06,explicito,8.46e-07,190731,0,3315,10.318,-
+prothero,20000,1e-06,implicito_EXT3,2.61e-07,13714,20000,0,0.450,-
+prothero,20000,1e-06,implicito_RADAU,1.62e-06,212,20000,0,0.029,-
+prothero,20000,1e-06,PX,3.71e-08,1096,19989,0,0.220,DENTRO  | umbral_rigidez=1.5 prueba_por_coste=0 paso_inicial_x3 (muestra: 1.5:242 2.0:242 3.0:245 4.0:246 prueba0:366 prueba1:366 h0x1:242 h0x3:229 h0x10:229) | precision=16 colchon=0.008 (nuevo) repeticiones=1 terminan_implicito=19989/20000 cambios_de_motor=19989 reviewer=3.7e-08 DENTRO
+prothero,20000,1e-08,explicito,1.15e-08,222155,0,3325,12.469,-
+prothero,20000,1e-08,implicito_EXT3,2.35e-08,95645,20000,0,4.407,-
+prothero,20000,1e-08,implicito_RADAU,2.46e-08,705,20000,0,0.094,-
+prothero,20000,1e-08,PX,1.68e-09,3296,19887,0,0.674,DENTRO  | umbral_rigidez=1.5 prueba_por_coste=1 paso_inicial_x10 (muestra: 1.5:602 2.0:1254 3.0:2212 4.0:2714 prueba0:2969 prueba1:1133 h0x1:602 h0x3:596 h0x10:587) | precision=16 colchon=0.114 (nuevo) repeticiones=2 terminan_implicito=19887/20000 cambios_de_motor=29479 reviewer=1.7e-09 DENTRO

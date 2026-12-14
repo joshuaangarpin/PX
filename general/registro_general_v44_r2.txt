@@ -1,0 +1,52 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Dispositivo: NVIDIA GeForce RTX 4050 Laptop GPU
+columnas: problema,sistemas,tol,modo,error_peor_sistema_vs_SciPy,evaluaciones_TOTALES_por_sistema(incluye calibracion),implicitos,no_terminaron,segundos,dictamen
+lorenz,20000,0.0001,explicito,8.11e-03,560,0,0,0.013,-
+lorenz,20000,0.0001,implicito_EXT3,4.79e-03,2102,20000,0,0.079,-
+lorenz,20000,0.0001,implicito_RADAU,1.22e-04,1214,20000,0,0.166,-
+lorenz,20000,0.0001,PX,5.34e-06,947,0,0,0.022,DENTRO  | precision=16 colchon=0.009 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=5.1e-06 DENTRO
+lorenz,20000,1e-06,explicito,7.37e-06,957,0,0,0.016,-
+lorenz,20000,1e-06,implicito_EXT3,5.38e-05,9664,20000,0,0.245,-
+lorenz,20000,1e-06,implicito_RADAU,4.27e-07,3318,20000,0,0.282,-
+lorenz,20000,1e-06,PX,2.70e-07,1282,0,0,0.024,DENTRO  | precision=16 colchon=0.069 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=2.7e-07 DENTRO
+lorenz,20000,1e-08,explicito,2.62e-08,1552,0,0,0.024,-
+lorenz,20000,1e-08,implicito_EXT3,5.46e-07,44762,20000,0,1.082,-
+lorenz,20000,1e-08,implicito_RADAU,1.20e-09,10073,20000,0,0.735,-
+lorenz,20000,1e-08,PX,3.72e-09,1838,0,0,0.034,DENTRO  | precision=16 colchon=0.205 (recordado) repeticiones=0 terminan_implicito=0/20000 cambios_de_motor=0 reviewer=3.4e-09 DENTRO
+vanderpol,20000,0.0001,explicito,8.77e-05,5022,0,0,0.255,-
+vanderpol,20000,0.0001,implicito_EXT3,2.73e-03,374,20000,0,0.018,-
+vanderpol,20000,0.0001,implicito_RADAU,1.78e-05,283,20000,0,0.038,-
+vanderpol,20000,0.0001,PX,5.87e-05,207,15309,0,0.024,DENTRO  | precision=16 colchon=1.000 (recordado) repeticiones=0 terminan_implicito=15309/20000 cambios_de_motor=19925 reviewer=8.0e-05 DENTRO
+vanderpol,20000,1e-06,explicito,7.31e-07,5134,0,0,0.260,-
+vanderpol,20000,1e-06,implicito_EXT3,8.53e-05,1577,20000,0,0.067,-
+vanderpol,20000,1e-06,implicito_RADAU,7.83e-08,684,20000,0,0.087,-
+vanderpol,20000,1e-06,PX,1.42e-07,355,13296,0,0.024,DENTRO  | precision=16 colchon=0.186 (recordado) repeticiones=0 terminan_implicito=13296/20000 cambios_de_motor=16982 reviewer=5.3e-07 DENTRO
+vanderpol,20000,1e-08,explicito,6.69e-08,5478,0,0,0.264,-
+vanderpol,20000,1e-08,implicito_EXT3,5.61e-07,7559,20000,0,0.315,-
+vanderpol,20000,1e-08,implicito_RADAU,5.73e-10,1955,20000,0,0.233,-
+vanderpol,20000,1e-08,PX,1.87e-09,689,11810,0,0.038,DENTRO  | precision=16 colchon=0.096 (recordado) repeticiones=0 terminan_implicito=11810/20000 cambios_de_motor=14420 reviewer=1.6e-09 DENTRO
+robertson,20000,0.0001,explicito,6.66e-03,236672,0,2,3.878,-
+robertson,20000,0.0001,implicito_EXT3,4.50e-05,246,20000,0,0.007,-
+robertson,20000,0.0001,implicito_RADAU,4.42e-06,344,20000,0,0.024,-
+robertson,20000,0.0001,PX,5.35e-06,271,20000,0,0.024,DENTRO  | subieron_a_16_cifras=0/20000 | precision=7 colchon=1.250 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=5.3e-06 DENTRO
+robertson,20000,1e-06,explicito,6.41e-05,236725,0,0,3.843,-
+robertson,20000,1e-06,implicito_EXT3,5.71e-07,1075,20000,0,0.030,-
+robertson,20000,1e-06,implicito_RADAU,8.50e-09,812,20000,0,0.044,-
+robertson,20000,1e-06,PX,1.18e-08,617,20000,0,0.037,DENTRO  | precision=16 colchon=1.250 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=1.2e-08 DENTRO
+robertson,20000,1e-08,explicito,8.14e-07,236806,0,0,3.847,-
+robertson,20000,1e-08,implicito_EXT3,2.78e-09,5476,20000,0,0.154,-
+robertson,20000,1e-08,implicito_RADAU,2.79e-11,2241,20000,0,0.127,-
+robertson,20000,1e-08,PX,3.23e-11,1683,20000,0,0.086,DENTRO  | precision=16 colchon=1.250 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=3.0e-11 DENTRO
+prothero,20000,0.0001,explicito,1.14e-04,186252,0,3314,10.218,-
+prothero,20000,0.0001,implicito_EXT3,1.67e-05,1640,20000,0,0.048,-
+prothero,20000,0.0001,implicito_RADAU,2.79e-04,84,20000,0,0.009,-
+prothero,20000,0.0001,PX,4.59e-05,177,20000,0,0.027,DENTRO  | precision=16 colchon=0.147 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=4.6e-05 DENTRO
+prothero,20000,1e-06,explicito,8.46e-07,190731,0,3315,10.320,-
+prothero,20000,1e-06,implicito_EXT3,2.61e-07,13714,20000,0,0.450,-
+prothero,20000,1e-06,implicito_RADAU,1.62e-06,212,20000,0,0.028,-
+prothero,20000,1e-06,PX,2.88e-08,757,20000,0,0.137,DENTRO  | precision=16 colchon=0.011 (recordado) repeticiones=0 terminan_implicito=20000/20000 cambios_de_motor=20000 reviewer=2.9e-08 DENTRO
+prothero,20000,1e-08,explicito,1.15e-08,222155,0,3325,12.472,-
+prothero,20000,1e-08,implicito_EXT3,2.35e-08,95645,20000,0,4.401,-
+prothero,20000,1e-08,implicito_RADAU,2.46e-08,705,20000,0,0.093,-
+prothero,20000,1e-08,PX,1.08e-09,1352,19896,0,0.225,DENTRO  | precision=16 colchon=0.143 (recordado) repeticiones=0 terminan_implicito=19896/20000 cambios_de_motor=25578 reviewer=1.1e-09 DENTRO

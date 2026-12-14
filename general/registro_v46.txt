@@ -1,0 +1,20 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+LI-1 k=1: paquetes 10 parado 1 en t 127.795
+   1 cruce   21.2710 dura 13.24985 amplitud 0.93912620
+   2 cruce   34.2115 dura 12.94054 amplitud 0.91851755
+   3 cruce   46.1776 dura 11.96605 amplitud 0.90637716
+   4 cruce   57.8722 dura 11.69460 amplitud 0.90291410
+   5 cruce   69.5141 dura 11.64195 amplitud 0.90240196
+   6 cruce   81.1521 dura 11.63792 amplitud 0.90240014
+   7 cruce   92.7904 dura 11.63830 amplitud 0.90240979
+   8 cruce  104.4288 dura 11.63841 amplitud 0.90241093
+   9 cruce  116.0672 dura 11.63842 amplitud 0.90241089
+  10 cruce  127.7056 dura 11.63842 amplitud 0.90241087
+Gauss en k,  32 corridas: periodo promedio 28.9811142950  (0.16 s)  [procesador: 28.98111477]
+Gauss en k,  64 corridas: periodo promedio 28.9811148207  (0.13 s)  [procesador: 28.98111477]
+Gauss en k, 128 corridas: periodo promedio 28.9811147937  (0.17 s)  [procesador: 28.98111477]
+Al azar en 4D, 20000 corridas: 29.008239 +- 9.1e-02  en 1.46 s, paran solos 100%, 22151 evaluaciones por sistema
+LISTO
+LISTO 

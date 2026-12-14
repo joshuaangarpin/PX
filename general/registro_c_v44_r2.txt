@@ -1,0 +1,17 @@
+compilando el conductor C99: zig.exe cc -target x86_64-windows-gnu -std=c99 -O2 -Wall -Wextra -Wpedantic -Werror -shared general -o px.dll px.c
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Dispositivo: NVIDIA GeForce RTX 4050 Laptop GPU | conductor: px.c (C99)
+columnas: problema,sistemas,tol,error_peor_vs_SciPy,evaluaciones_totales_por_sistema,precision,colchon,repeticiones,dictamen,segundos,umbral_rigidez,prueba_por_coste,paso_inicial
+lorenz,20000,0.0001,5.34e-06,948,64,0.009,0,DENTRO,0.111,3,0,10
+lorenz,20000,1e-06,2.70e-07,1282,64,0.069,0,DENTRO,0.032,2,0,1
+lorenz,20000,1e-08,3.72e-09,1838,64,0.205,0,DENTRO,0.045,1.5,0,1
+vanderpol,20000,0.0001,5.87e-05,207,64,1.000,0,DENTRO,0.032,2,0,10
+vanderpol,20000,1e-06,1.42e-07,355,64,0.186,0,DENTRO,0.030,2,0,10
+vanderpol,20000,1e-08,1.87e-09,689,64,0.096,0,DENTRO,0.048,1.5,0,10
+robertson,20000,0.0001,5.35e-06,272,32,1.250,0,DENTRO,0.030,1.5,0,1
+robertson,20000,1e-06,1.18e-08,617,64,1.250,0,DENTRO,0.038,2,0,1
+robertson,20000,1e-08,3.23e-11,1683,64,1.250,0,DENTRO,0.083,2,0,1
+prothero,20000,0.0001,4.59e-05,177,64,0.147,0,DENTRO,0.027,1.5,0,10
+prothero,20000,1e-06,2.88e-08,757,64,0.011,0,DENTRO,0.134,1.5,0,3
+prothero,20000,1e-08,1.08e-09,1352,64,0.143,0,DENTRO,0.219,1.5,1,10

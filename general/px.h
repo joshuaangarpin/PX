@@ -2,7 +2,8 @@
    El calculo lo hace un BACKEND (tarjeta, procesador u otro) que la biblioteca no conoce por dentro,
    igual que li_px_backend_caps en PX v4. Sin memoria dinamica, sin estado global.
 
-   Flujo de px_dirigir() (version general 4.1):
+   Flujo de px_dirigir() (version general 4.3, igual que px_general.py):
+     0. UMBRAL DE RIGIDEZ: con muchos sistemas, prueba la muestra con 1.5 / 2 / 3 / 4 y se queda con el mas barato (y lo recuerda);
      1. elegir PRECISION (7 o 16 cifras) por la regla medida y el colchon recordado (memoria);
      2. UNA corrida: los S sistemas a tol*colchon + una muestra de m sistemas a tol*colchon/10 (referencia interna);
      3. Reviewer: error de la muestra -> dictamen en 3 estados (TraceCore): DENTRO / INDETERMINADO / FUERA;
@@ -24,7 +25,10 @@ typedef struct { unsigned long clave[PX_MEMO_MAX]; double colchon[PX_MEMO_MAX]; 
    Escribe Yout (S x nv) y st (S x 4: evaluaciones, pasos, metodo final o -1 si no termino, cambios de motor).
    Devuelve 0 si fue bien. */
 typedef int (*px_resolver_fn)(void* ctx, int S, const int* idx, const double* rtol, int precision,
-                              int maxpasos, double* Yout, int* st);   /* maxpasos: presupuesto por sistema (atasco) */
+                              int maxpasos, double umbral, int prueba, double h0, double* Yout, int* st);
+/* maxpasos: presupuesto por sistema (atasco). umbral: h*lambda a partir del cual un sistema es rigido (v4.3).
+   prueba: 1 = la PX prueba el motor implicito y se queda con el que cuesta menos por unidad de tiempo (v4.4)
+   h0: factor sobre el paso inicial estimado, aprendido por problema (v4.4) */
 typedef struct {
     const char* nombre;
     px_resolver_fn resolver;
@@ -33,7 +37,7 @@ typedef struct {
 
 typedef struct {
     int dictamen, repeticiones, precision, subieron_a_16;
-    double colchon, error_reviewer;
+    double colchon, error_reviewer, umbral, paso_inicial; int prueba;
     long long evaluaciones;
 } px_resultado;
 

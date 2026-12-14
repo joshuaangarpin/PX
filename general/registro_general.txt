@@ -1,0 +1,40 @@
+C:\Users\joshu\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Dispositivo: NVIDIA GeForce RTX 4050 Laptop GPU
+columnas: problema,sistemas,tol,modo,error_peor_sistema_vs_SciPy,evaluaciones_medias,implicitos,no_terminaron,segundos,dictamen
+lorenz,20000,0.0001,explicito,8.11e-03,560,0,0,0.013,-
+lorenz,20000,0.0001,implicito_ROS2,6.96e-03,17953,20000,0,0.450,-
+lorenz,20000,0.0001,implicito_EXT3,4.79e-03,2102,20000,0,0.052,-
+lorenz,20000,0.0001,PX,1.42e-06,1110,0,0,0.022,DENTRO  | precision=16 colchon=0.002 terminan_implicito=0/20000 cambios_de_motor=0 volvieron_al_explicito=0 reviewer=6.6e-06 DENTRO
+lorenz,20000,1e-06,explicito,7.37e-06,957,0,0,0.016,-
+lorenz,20000,1e-06,implicito_ROS2,6.64e-05,179425,20000,0,3.760,-
+lorenz,20000,1e-06,implicito_EXT3,5.38e-05,9664,20000,0,0.229,-
+lorenz,20000,1e-06,PX,6.40e-08,1396,0,0,0.026,DENTRO  | precision=16 colchon=0.027 terminan_implicito=0/20000 cambios_de_motor=0 volvieron_al_explicito=0 reviewer=5.1e-08 DENTRO
+lorenz,20000,1e-08,explicito,2.62e-08,1552,0,0,0.024,-
+lorenz,20000,1e-08,implicito_ROS2,nan,250013,0,20000,4.778,-
+lorenz,20000,1e-08,implicito_EXT3,5.46e-07,44762,20000,0,1.055,-
+lorenz,20000,1e-08,PX,1.35e-09,2020,0,0,0.037,DENTRO  | precision=16 colchon=0.077 terminan_implicito=0/20000 cambios_de_motor=0 volvieron_al_explicito=0 reviewer=1.2e-09 DENTRO
+vanderpol,20000,0.0001,explicito,8.77e-05,5022,0,0,0.391,-
+vanderpol,20000,0.0001,implicito_ROS2,1.02e-02,2508,20000,0,0.132,-
+vanderpol,20000,0.0001,implicito_EXT3,2.73e-03,374,20000,0,0.021,-
+vanderpol,20000,0.0001,PX,5.36e-05,416,12132,0,0.017,DENTRO  | precision=16 colchon=0.228 terminan_implicito=12132/20000 cambios_de_motor=12132 volvieron_al_explicito=0 reviewer=5.3e-05 DENTRO
+vanderpol,20000,1e-06,explicito,7.31e-07,5134,0,0,0.280,-
+vanderpol,20000,1e-06,implicito_ROS2,6.85e-05,25449,20000,0,1.321,-
+vanderpol,20000,1e-06,implicito_EXT3,8.53e-05,1577,20000,0,0.074,-
+vanderpol,20000,1e-06,PX,2.08e-06,620,10037,0,0.029,INDETERMINADO  | precision=16 colchon=0.308 terminan_implicito=10037/20000 cambios_de_motor=11177 volvieron_al_explicito=570 reviewer=2.0e-06 INDETERMINADO
+vanderpol,20000,1e-08,explicito,6.69e-08,5478,0,0,0.274,-
+vanderpol,20000,1e-08,implicito_ROS2,6.37e-09,132535,14098,5902,3.151,-
+vanderpol,20000,1e-08,implicito_EXT3,5.61e-07,7559,20000,0,0.345,-
+vanderpol,20000,1e-08,PX,6.98e-10,2125,5594,0,0.125,DENTRO  | precision=16 colchon=0.030 terminan_implicito=5594/20000 cambios_de_motor=11348 volvieron_al_explicito=391 reviewer=4.8e-10 DENTRO
+robertson,20000,0.0001,explicito,6.66e-03,236672,0,2,3.797,-
+robertson,20000,0.0001,implicito_ROS2,9.63e-05,1683,20000,0,0.039,-
+robertson,20000,0.0001,implicito_EXT3,4.50e-05,246,20000,0,0.008,-
+robertson,20000,0.0001,PX,3.46e-05,550,20000,0,0.024,DENTRO  | precision=7 colchon=1.000 terminan_implicito=20000/20000 cambios_de_motor=20000 volvieron_al_explicito=0 reviewer=3.4e-05 DENTRO
+robertson,20000,1e-06,explicito,6.41e-05,236725,0,0,3.808,-
+robertson,20000,1e-06,implicito_ROS2,9.45e-07,16813,20000,0,0.372,-
+robertson,20000,1e-06,implicito_EXT3,5.71e-07,1075,20000,0,0.031,-
+robertson,20000,1e-06,PX,1.90e-07,1566,20000,0,0.059,DENTRO  | precision=16 colchon=0.316 terminan_implicito=20000/20000 cambios_de_motor=20000 volvieron_al_explicito=0 reviewer=1.9e-07 DENTRO
+robertson,20000,1e-08,explicito,8.14e-07,236806,0,0,3.821,-
+robertson,20000,1e-08,implicito_ROS2,9.53e-09,168287,20000,0,3.720,-
+robertson,20000,1e-08,implicito_EXT3,2.78e-09,5476,20000,0,0.154,-
+robertson,20000,1e-08,PX,1.72e-09,5222,20000,0,0.261,DENTRO  | precision=16 colchon=0.772 terminan_implicito=20000/20000 cambios_de_motor=20000 volvieron_al_explicito=0 reviewer=1.7e-09 DENTRO

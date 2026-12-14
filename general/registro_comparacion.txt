@@ -1,0 +1,37 @@
+Tarjeta: NVIDIA GeForce RTX 4050 Laptop GPU
+problema | tol | metodo | error_peor_de_32 | dentro_de_tol | evals_por_sistema | no_terminaron | segundos
+lorenz | 1e-06 | PX v4.6 | 1.06e-07 | SI | 1318 | 0 | 0.044
+lorenz | 1e-06 | CuPy DOPRI5 | 1.06e-05 | NO | 1107 | 0 | 9.809
+lorenz | 1e-06 | SciPy LSODA (CPU, estimado) | 2.14e-05 | NO | 807 | 0 | 81.568
+lorenz | 1e-08 | PX v4.6 | 1.40e-09 | SI | 1892 | 0 | 0.160
+lorenz | 1e-08 | CuPy DOPRI5 | 1.02e-07 | NO | 2515 | 0 | 2.204
+lorenz | 1e-08 | SciPy LSODA (CPU, estimado) | 1.92e-07 | NO | 1210 | 0 | 85.052
+vanderpol | 1e-06 | PX v4.6 | 7.18e-09 | SI | 505 | 0 | 0.081
+vanderpol | 1e-06 | CuPy DOPRI5 | 1.83e-06 | NO | 5077 | 0 | 28.061
+vanderpol | 1e-06 | SciPy LSODA (CPU, estimado) | 1.47e-04 | NO | 248 | 0 | 16.653
+vanderpol | 1e-08 | PX v4.6 | 9.40e-11 | SI | 875 | 0 | 0.157
+vanderpol | 1e-08 | CuPy DOPRI5 | 8.85e-09 | SI | 5562 | 0 | 22.923
+vanderpol | 1e-08 | SciPy LSODA (CPU, estimado) | 1.74e-06 | NO | 435 | 0 | 50.098
+robertson | 1e-06 | PX v4.6 | 1.04e-08 | SI | 574 | 0 | 0.122
+robertson | 1e-06 | CuPy DOPRI5 | nan | NO | 56748 | 20000 | 60.003
+robertson | 1e-06 | SciPy LSODA (CPU, estimado) | 3.57e-06 | NO | 310 | 0 | 32.590
+robertson | 1e-08 | PX v4.6 | 1.68e-11 | SI | 1560 | 0 | 0.212
+robertson | 1e-08 | CuPy DOPRI5 | nan | NO | 56796 | 20000 | 60.011
+robertson | 1e-08 | SciPy LSODA (CPU, estimado) | 3.04e-08 | NO | 580 | 0 | 65.047
+prothero | 1e-06 | PX v4.6 | 4.12e-08 | SI | 513 | 0 | 0.140
+prothero | 1e-06 | CuPy DOPRI5 | 2.87e-07 | SI | 52019 | 8963 | 60.001
+prothero | 1e-06 | SciPy LSODA (CPU, estimado) | 2.18e-07 | SI | 604 | 0 | 42.819
+prothero | 1e-08 | PX v4.6 | 1.03e-09 | SI | 1334 | 0 | 0.241
+prothero | 1e-08 | CuPy DOPRI5 | 1.95e-09 | SI | 57668 | 10746 | 60.002
+prothero | 1e-08 | SciPy LSODA (CPU, estimado) | 3.14e-09 | SI | 4815 | 0 | 431.750
+
+RESUMEN (veces mas rapido que la PX; menos de 1 = la PX es mas lenta):
+lorenz 1e-06: CuPy DOPRI5: PX 224x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 1862x mas rapida (y no cumplio la precision)
+lorenz 1e-08: CuPy DOPRI5: PX 14x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 531x mas rapida (y no cumplio la precision)
+vanderpol 1e-06: CuPy DOPRI5: PX 344x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 204x mas rapida (y no cumplio la precision)
+vanderpol 1e-08: CuPy DOPRI5: PX 146x mas rapida, SciPy LSODA (CPU, estimado): PX 319x mas rapida (y no cumplio la precision)
+robertson 1e-06: CuPy DOPRI5: PX 492x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 267x mas rapida (y no cumplio la precision)
+robertson 1e-08: CuPy DOPRI5: PX 282x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 306x mas rapida (y no cumplio la precision)
+prothero 1e-06: CuPy DOPRI5: PX 428x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 306x mas rapida
+prothero 1e-08: CuPy DOPRI5: PX 249x mas rapida (y no cumplio la precision), SciPy LSODA (CPU, estimado): PX 1794x mas rapida
+LISTO 

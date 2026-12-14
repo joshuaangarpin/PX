@@ -1,0 +1,28 @@
+# LTI-FeGuard v0.2 (Josh) traducido a PXL SIN CAMBIAR las ecuaciones. Candidata: FeTrap-L
+# Parametros al azar en los MISMOS rangos que sensitivity() de lti_feguard_model.py
+problema feguard_fetrap_l
+variables  gut = 2, plasma = 2, liver = 18, macro = 10, stores = 30
+parametro  diet entre 0.7 y 1.3
+parametro  bas entre 0.10 y 0.28
+parametro  hf entre 0.15 y 0.60
+parametro  sup entre 1 y 3.5
+parametro  lrel entre 0.008 y 0.03
+parametro  mrel entre 0.02 y 0.07
+parametro  srel entre 0.001 y 0.008
+parametro  ploss = 0.12
+parametro  hb = 0.45
+parametro  gain = 0.7
+parametro  Kh = 8.0
+parametro  cpl = 0.65
+parametro  pl = 0.06
+parametro  pm = 0.05
+parametro  ps = 0.025
+parametro  lcl = 0.001
+parametro  scl = 0.0005
+parametro  mcl = 0.0005
+tiempo     de 0 a 365
+d gut = diet - diet*min(1, max(0, bas*0.55*min(1, max(0.05, 1 - cpl*(1 - min(1, max(0.01, (1/(1 + sup*(hb*hf*(1 + gain*(max(0, liver)/(Kh + max(0, liver))))*1.0)))*1.0))))))) - ploss
+d plasma = diet*min(1, max(0, bas*0.55*min(1, max(0.05, 1 - cpl*(1 - min(1, max(0.01, (1/(1 + sup*(hb*hf*(1 + gain*(max(0, liver)/(Kh + max(0, liver))))*1.0)))*1.0))))))) + (lrel*liver + mrel*macro + srel*stores)*min(1, max(0.01, (1/(1 + sup*(hb*hf*(1 + gain*(max(0, liver)/(Kh + max(0, liver))))*1.0)))*1.0)) - (pl + pm + ps)*plasma
+d liver = pl*plasma - lrel*liver*min(1, max(0.01, (1/(1 + sup*(hb*hf*(1 + gain*(max(0, liver)/(Kh + max(0, liver))))*1.0)))*1.0)) - lcl*liver
+d macro = pm*plasma - mrel*macro*min(1, max(0.01, (1/(1 + sup*(hb*hf*(1 + gain*(max(0, liver)/(Kh + max(0, liver))))*1.0)))*1.0)) - mcl*macro
+d stores = ps*plasma - srel*stores*min(1, max(0.01, (1/(1 + sup*(hb*hf*(1 + gain*(max(0, liver)/(Kh + max(0, liver))))*1.0)))*1.0)) - scl*stores

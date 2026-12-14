@@ -1,0 +1,10 @@
+# escrito por la IA (qwen3:4b-instruct) a partir de: 5=5
+problema igualdad
+variables  x = 1, v = 0
+parametro  k entre 0.5 y 2
+parametro  mu log entre 1 y 1000
+parametro  g = 9.81
+tiempo     de 0 a 10
+d x = v
+d v = -k*x + mu*exp(-g*t) + 9.81*sin(max(0, x))
+tolerancia_absoluta 1e-12

@@ -114,6 +114,8 @@ def deriva(n, x):
         d = {'sin': ('fn', 'cos', a), 'cos': ('neg', ('fn', 'sin', a)), 'exp': n, 'log': ('/', num(1), a),
              'tan': ('+', num(1), ('^', ('fn', 'tan', a), num(2))), 'sqrt': ('/', num(.5), n),
              'tanh': ('-', num(1), ('^', n, num(2))), 'abs': ('/', a, ('fn', 'abs', a))}[f]
+        if f == 'sqrt':   # v4.6: en sqrt(0) la derivada no existe; para u <= 0 se toma 0 (lado de max(0,..)); antes daba NaN
+            return ('si', ('neg', a), num(0), ('*', d, da))
         return ('*', d, da)
     raise ErrorPXL(f'no se derivar {k}')
 
@@ -192,7 +194,8 @@ def expandir(texto, origen='?'):
 
 # ------------------------------------------------------------------ el archivo .pxl
 def leer(texto, origen='?'):
-    d = dict(nombre=None, vars=[], ini=[], params=[], t0=None, t1=None, ecs={}, tol=None, atol=None, importancia='normal', sistemas=None)
+    d = dict(nombre=None, vars=[], ini=[], params=[], t0=None, t1=None, ecs={}, tol=None, atol=None, importancia='normal', sistemas=None,
+             paquetes=None, parar=False, volumen=False)
     lineas = expandir(texto, origen)
     for i, l in lineas:
         p = l.split(None, 1); clave = p[0].lower(); resto = p[1] if len(p) > 1 else ''
@@ -220,6 +223,13 @@ def leer(texto, origen='?'):
         elif clave == 'tolerancia_absoluta': d['atol'] = float(resto)
         elif clave == 'importancia': d['importancia'] = resto.strip().lower()
         elif clave == 'sistemas': d['sistemas'] = int(resto)
+        elif clave == 'paquetes':     # v4.6: "paquetes x 10" -> un paquete por cada MEDIO CICLO de x (de un cruce por cero al siguiente)
+            m = re.fullmatch(r'([A-Za-z_]\w*)\s+(\d+)', resto.strip())
+            if not m: raise ErrorPXL(f'linea {i}: escribe "paquetes x 10" (variable que oscila y cuantos medios ciclos guardar)')
+            d['paquetes'] = (m.group(1), int(m.group(2)))
+        elif clave == 'parar_si_se_repite':   # "parar_si_se_repite" o "parar_si_se_repite 1e-6": dos paquetes seguidos iguales -> listo
+            d['parar'] = float(resto) if resto.strip() else 1e-6
+        elif clave == 'registrar_volumen': d['volumen'] = True
         else: raise ErrorPXL(f'linea {i}: no conozco la palabra "{p[0]}"')
     # comprobaciones antes de correr
     if not d['nombre']: raise ErrorPXL(f'{origen}: falta "problema NOMBRE"')
@@ -234,6 +244,13 @@ def leer(texto, origen='?'):
     rep = [x for x in d['vars']+[p[0] for p in d['params']] if (d['vars']+[p[0] for p in d['params']]).count(x) > 1]
     if rep or 't' in d['vars']: raise ErrorPXL(f'{origen}: nombres repetidos o reservados: {sorted(set(rep)) or ["t"]}')
     d['arb'] = [simp(a_arbol(d['ecs'][v][1], nombres, d['ecs'][v][0])) for v in d['vars']]
+    if d['paquetes'] and d['paquetes'][0] not in d['vars']: raise ErrorPXL(f'{origen}: "paquetes {d["paquetes"][0]}": esa variable no existe')
+    if d['volumen']:
+        # v4.6: volumen de una nube de arranques (Liouville): d lnvol/dt = divergencia = suma de la diagonal de la derivada EXACTA
+        div = None
+        for v, a in zip(d['vars'], d['arb']):
+            q = simp(deriva(a, v)); div = q if div is None else simp(('+', div, q))
+        d['vars'].append('lnvol'); d['ini'].append(0.0); d['arb'].append(div)
     return d
 
 def usa_t(n):
@@ -283,6 +300,9 @@ def traducir(d, jac_exacto=True):
               y0=lambda S: np.tile(d['ini'], (S, 1)), params=params, NOMBRE=d['nombre'],
               TOL=d['tol'], ATOL=d['atol'], IMPORTANCIA=d['importancia'], SISTEMAS=d['sistemas'])
     if dep_t: pb['DEPENDE_T'] = True
+    if d.get('paquetes'):
+        pb['PKV'] = V.index(d['paquetes'][0]); pb['NPK'] = d['paquetes'][1]; pb['PKPARA'] = int(bool(d['parar'])); pb['PKREP'] = float(d['parar'] or 1e-6)
+        pb['PKVOL'] = V.index('lnvol') if 'lnvol' in V else -1
     if quiebres:
         pb['NSW'] = len(quiebres)
         pb['SW'] = ('__device__ __forceinline__ void sw(T t, const T* y, const T* p, double* g){ (void)t; (void)p;\n'
